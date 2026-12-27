@@ -1,0 +1,32 @@
+source_id,issuer_or_authors,pub_year,doi_verified,crossref_status,crossref_year,crossref_title_snippet,pmid,pubmed_status,local_snapshot_status,entry_audit_verdict
+SRC01,NICE,2021,NONE,NO_DOI_APPLICABLE,,,NONE,NOT_PUBMED_INDEXED,LOCAL_SHA256_MATCH,VERIFIED
+SRC02,"SMFM (Combs CA, Einerson BD, Toner LE)",2021,10.1016/j.ajog.2021.07.011,CROSSREF_OK,2021,Society for Maternal-Fetal Medicine Special Statement: Surgical safety checklists for cesarean delivery,NONE,NOT_PUBMED_INDEXED,LOCAL_SHA256_MATCH,VERIFIED
+SRC03,AHRQ,2017,NONE,NO_DOI_APPLICABLE,,,NONE,NOT_PUBMED_INDEXED,LOCAL_SHA256_MATCH,VERIFIED
+SRC04,Royal College of Anaesthetists (RCoA),2024,NONE,NO_DOI_APPLICABLE,,,NONE,NOT_PUBMED_INDEXED,NONE,ACCESS_LIMITED_LOGGED
+SRC05,"Norfolk and Norwich University Hospitals NHS Foundation Trust (Goonetilleke B, Maxey V)",2024,NONE,NO_DOI_APPLICABLE,,,NONE,NOT_PUBMED_INDEXED,LOCAL_SHA256_MATCH,VERIFIED
+SRC06,University Hospitals Sussex NHS Foundation Trust,2023,NONE,NO_DOI_APPLICABLE,,,NONE,NOT_PUBMED_INDEXED,LOCAL_SHA256_MATCH,VERIFIED
+SRC07,"Royal Hospital for Women (SESLHD, NSW Health)",2018,NONE,NO_DOI_APPLICABLE,,,NONE,NOT_PUBMED_INDEXED,LOCAL_SHA256_MATCH,VERIFIED
+SRC08,Te Whatu Ora / Health New Zealand Waitaha Canterbury (Christchurch Women's Hospital),2022,NONE,NO_DOI_APPLICABLE,,,NONE,NOT_PUBMED_INDEXED,LOCAL_SHA256_MATCH,VERIFIED
+SRC09A,Haute Autorite de Sante (HAS) / Hospices Civils de Lyon (HCL),2011,NONE,NO_DOI_APPLICABLE,,,NONE,NOT_PUBMED_INDEXED,LOCAL_SHA256_MATCH,VERIFIED
+SRC09B,HAS / HCL,2011,NONE,NO_DOI_APPLICABLE,,,NONE,NOT_PUBMED_INDEXED,LOCAL_SHA256_MATCH,VERIFIED
+SRC09C,Hopital Antoine-Beclere (AP-HP),UNKNOWN,NONE,NO_DOI_APPLICABLE,,,NONE,NOT_PUBMED_INDEXED,LOCAL_SHA256_MATCH,EXCLUDED_UNVERIFIED_PROVENANCE
+SRC10,"Kuroki M, Okada M, Suzuki H, Kawamae K (Yamagata Univ)",2021,NONE,NO_DOI_APPLICABLE,,,NONE,NOT_PUBMED_INDEXED,LOCAL_SHA256_MATCH,VERIFIED
+SRC11,Sotto KT et al.,2021,10.1371/journal.pone.0252888,CROSSREF_OK,2021,Single-center task analysis and user-centered assessment of physical space impacts on emergency Cesarean delivery,34111177,PUBMED_VERIFIED,LOCAL_SHA256_MATCH,VERIFIED
+SRC12,Mannella P et al.,2023,10.1186/s12884-023-05591-9,CROSSREF_OK,2023,Five actions for five people: emergency cesarean section protocol,37081419,PUBMED_VERIFIED,NONE,VERIFIED
+SRC13,Kinsella SM et al.,2010,10.1111/j.1365-2044.2010.06368.x,CROSSREF_OK,2010,Rapid sequence spinal anaesthesia for category‐1 urgency caesarean section: a case series,20642523,PUBMED_VERIFIED,NONE,VERIFIED
+SRC14,World Health Organization,2009,NONE,NO_DOI_APPLICABLE,,,NONE,NOT_PUBMED_INDEXED,LOCAL_SHA256_MATCH,ACCESS_LIMITED_LOGGED
+SRC15,World Health Organization,2009,NONE,NO_DOI_APPLICABLE,,,NONE,NOT_PUBMED_INDEXED,LOCAL_SHA256_MATCH,ACCESS_LIMITED_LOGGED
+SRC16,American College of Surgeons (ACS),2016,NONE,NO_DOI_APPLICABLE,,,NONE,NOT_PUBMED_INDEXED,LOCAL_SHA256_MATCH,VERIFIED
+SRC17A,Kusuda K et al.,2016,10.1108/IJHCQA-03-2015-0034,CROSSREF_OK,2016,Management of surgical instruments with radio frequency identification tags,26959900,PUBMED_VERIFIED,NONE,VERIFIED
+SRC17B,"Kusuda K, Ota Y, Tanaka S, Yamashita K et al.",2012,NONE,NO_DOI_APPLICABLE,,,NONE,NOT_PUBMED_INDEXED,LOCAL_SHA256_MATCH,VERIFIED
+SRC17C,Yamashita K et al.,2019,10.1089/sur.2019.034,CROSSREF_OK,2019,Corrosion Generation and Cleaning Effect on Surgical Instruments with Attached Radiofrequency Identification Tags in Long-Term Usage,31173540,PUBMED_VERIFIED,LOCAL_SHA256_MATCH,VERIFIED
+SRC17D,Hill I et al.,2022,10.1093/jamiaopen/ooac003,CROSSREF_OK,2022,Measuring intraoperative surgical instrument use with radio-frequency identification,35156004,PUBMED_VERIFIED,LOCAL_SHA256_MATCH,VERIFIED
+SRC18,Abdel-Aleem H et al.,2014,10.1002/14651858.CD010322.pub2,CROSSREF_OK,2014,Indwelling bladder catheterisation as part of intraoperative and postoperative care for caesarean section,24729285,PUBMED_VERIFIED,NONE,VERIFIED
+SRC19,Provenzano DA et al. (ASRA Pain Medicine),2025,10.1136/rapm-2024-105651,CROSSREF_OK,2025,ASRA Pain Medicine consensus practice infection control guidelines for regional anesthesia and pain medicine,39837579,PUBMED_VERIFIED,NONE,VERIFIED
+SRC20,McMullan RD et al.,2021,10.1093/intqhc/mzab068,CROSSREF_OK,2021,"Are operating room distractions, interruptions and disruptions associated with performance and patient safety? A systematic review and meta-analysis",33856028,PUBMED_VERIFIED,NONE,VERIFIED
+SRC21,Koyama AK et al.,2020,10.1136/bmjqs-2019-009552,CROSSREF_OK,2019,Effectiveness of double checking to reduce medication administration errors: a systematic review,31391315,PUBMED_VERIFIED,LOCAL_SHA256_MATCH,VERIFIED
+SRC22,Heller G et al.,2017,10.3238/arztebl.2017.0589,CROSSREF_OK,2017,Decision-to-Delivery Time and Perinatal Complications in Emergency Cesarean Section,28927497,PUBMED_VERIFIED,NONE,VERIFIED
+SRC23,Wildgaard K et al.,2018,10.1111/aas.13009,CROSSREF_OK,2017,"Urgency of caesarean section, grading, alarm chain and intrauterine resuscitation – a survey of Scandinavian practice",29044462,PUBMED_VERIFIED,NONE,VERIFIED
+SRC24,Dubois C et al.,2023,10.1016/j.gofs.2023.04.005,CROSSREF_OK,2023,Césariennes « code rouge » : création d’une grille de pertinence par méthode Delphi permettant l’analyse de pratique,37080295,PUBMED_VERIFIED,NONE,VERIFIED
+SRC25,Shen J et al.,2024,10.1186/s12884-024-06603-y,CROSSREF_OK,2024,Association between decision-to-delivery time and neonatal outcomes: a systematic review and meta-analysis,38849748,PUBMED_VERIFIED,NONE,VERIFIED
+SRC26,Rashid S et al.,2026,10.1007/s11548-026-03800-2,CROSSREF_OK,2026,Introducing FRAM as a tool for surgical process modeling: a case study for understanding surgical scheduling complexity,42802259,PUBMED_VERIFIED,NONE,VERIFIED
