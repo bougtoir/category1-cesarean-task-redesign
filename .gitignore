@@ -1,0 +1,13 @@
+# Do not redistribute third-party PDFs, HTML snapshots, or large raw API dumps in git.
+# Raw files are persisted locally on the VM under data/raw/ and indexed with SHA-256
+# in data/raw/retrieval_ledger.csv and gate0/source_registry.csv.
+data/raw/*.pdf
+data/raw/*.html
+data/raw/*.xml
+data/raw/*.json
+data/raw/pdfs/
+data/raw/html/
+data/raw/pubmed/
+__pycache__/
+*.pyc
+.pytest_cache/

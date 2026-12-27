@@ -1,0 +1,17 @@
+Generic P1 Model,P1 Ret.,|B(s)|,Staffing,Budget,Status,P1 DDI,P4 DDI,Comp.,Function IDs
+Minimal Crash,NONE,7,Day (9u),0.0,Feasible,2.0,2.0,6,"F01, F03, F04, F06, F11, F14"
+Minimal Crash,NONE,7,Day (9u),0.05,Feasible,2.0,2.05,7,"F01, F03, F04, F05, F06, F11, F14"
+Minimal Crash,NONE,7,Lean (7u),0.0,Feasible,2.0,2.0,2,"F03, F04"
+Minimal Crash,NONE,7,Lean (7u),0.05,Feasible,2.0,2.05,3,"F03, F04, F05"
+HAS Code Rouge,F04;F06,5,Day (9u),0.0,Feasible,2.0,2.0,4,"F01, F03, F11, F14"
+HAS Code Rouge,F04;F06,5,Day (9u),0.05,Feasible,2.0,2.05,5,"F01, F03, F05, F11, F14"
+HAS Code Rouge,F04;F06,5,Lean (7u),0.0,Infeasible,NA,NA,NA,—
+HAS Code Rouge,F04;F06,5,Lean (7u),0.05,Infeasible,NA,NA,NA,—
+Waitaha Conc.,F04,6,Day (9u),0.0,Feasible,2.0,2.0,5,"F01, F03, F06, F11, F14"
+Waitaha Conc.,F04,6,Day (9u),0.05,Feasible,2.0,2.05,6,"F01, F03, F05, F06, F11, F14"
+Waitaha Conc.,F04,6,Lean (7u),0.0,Feasible,2.0,2.0,1,F03
+Waitaha Conc.,F04,6,Lean (7u),0.05,Feasible,2.0,2.05,2,"F03, F05"
+UHSussex/SMFM,F04;F11,5,Day (9u),0.0,Feasible,2.0,2.0,4,"F01, F03, F06, F14"
+UHSussex/SMFM,F04;F11,5,Day (9u),0.05,Feasible,2.0,2.05,5,"F01, F03, F05, F06, F14"
+UHSussex/SMFM,F04;F11,5,Lean (7u),0.0,Feasible,2.15,2.15,1,F03
+UHSussex/SMFM,F04;F11,5,Lean (7u),0.05,Feasible,2.15,2.2,2,"F03, F05"

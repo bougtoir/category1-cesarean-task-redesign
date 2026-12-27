@@ -1,0 +1,5 @@
+Scenario,C14 Threshold,Window,Roles with min q_r = 0,Unavailable Roles
+Day Ready,Q_min >= 7,"[0.50, 1.00)","TRANSPORT_ESCORT, SURGEON, MIDWIFE_COORD",—
+Day Ready,Q_min >= 7,"[1.00, 1.50)","ANAESTHETIST, ANAES_ASSISTANT",—
+Offhours Lean,Unconstrained,"[0.50, 1.00)","TRANSPORT_ESCORT, SURGEON, ANAESTHETIST, MIDWIFE_COORD","CIRC_NURSE, ANAES_ASSISTANT"
+Offhours Lean,Unconstrained,"[1.00, 1.50)",ANAESTHETIST,"CIRC_NURSE, ANAES_ASSISTANT"

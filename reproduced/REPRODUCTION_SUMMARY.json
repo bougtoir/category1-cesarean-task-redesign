@@ -1,0 +1,24 @@
+{
+  "provenance_total": 105,
+  "provenance_counts": {
+    "DOCUMENTED_OMITTED": 3,
+    "DOCUMENTED_RETAINED": 11,
+    "UNKNOWN_NOT_STATED_IN_SOURCE": 76,
+    "DOCUMENTED_ABBREVIATED": 9,
+    "DOCUMENTED_RELOCATED_CONCURRENT": 4,
+    "CONDITIONALLY_DEFERRED": 2
+  },
+  "zero_delay_day_p4": 6,
+  "zero_delay_day_p0ops": 2,
+  "zero_delay_lean_p4": 2,
+  "zero_delay_lean_p0ops": 0,
+  "c14_day_q7_p4": 4,
+  "c14_day_q7_p0ops": 1,
+  "c14_lean_q6_p4": 0,
+  "c14_lean_q6_p0ops": 0,
+  "c14_lean_q7_p4_status": "INFEASIBLE",
+  "c14_lean_q7_p0ops_status": "INFEASIBLE",
+  "c14_records_total": 88,
+  "c14_optimal_feasible_schedules": 60,
+  "c14_infeasible_records": 28
+}

@@ -1,0 +1,12 @@
+SHELL := /bin/bash
+.SHELLFLAGS := -euo pipefail -c
+
+.PHONY: reproduce test all
+
+all: reproduce test
+
+reproduce:
+	python3 scripts/reproduce_public_tables_and_figures.py
+
+test:
+	python3 -m pytest -v tests/

@@ -1,0 +1,6636 @@
+{
+  "CMP_ARCH_P1_MINIMAL_CRASH_FULL_DAY_HYPOTHETICAL_d0": {
+    "archetype": "ARCH_P1_MINIMAL_CRASH",
+    "comparability_class": "COMPARABLE_FEASIBLE",
+    "p1_status": "OPTIMAL",
+    "p1_t_incision": 1.6,
+    "p1_t_delivery": 2.0,
+    "p1_violations": [],
+    "p1_schedule": [
+      {
+        "task_id": "BLOOD_READY",
+        "role": "ANAES_ASSISTANT",
+        "start": 0.0,
+        "end": 0.2
+      },
+      {
+        "task_id": "NEONATAL_READY",
+        "role": "NEONATAL_TEAM",
+        "start": 0.0,
+        "end": 0.4
+      },
+      {
+        "task_id": "TRANSFER",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.0,
+        "end": 0.9
+      },
+      {
+        "task_id": "POSITIONING",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "INDUCTION",
+        "role": "ANAESTHETIST",
+        "start": 1.0,
+        "end": 1.5
+      },
+      {
+        "task_id": "ANAES_CONTINUOUS_CARE",
+        "role": "ANAESTHETIST",
+        "start": 1.5,
+        "end": 2.6
+      },
+      {
+        "task_id": "SKIN_PREP_DRAPE",
+        "role": "SURGEON",
+        "start": 1.5,
+        "end": 1.6
+      },
+      {
+        "task_id": "DELIVERY",
+        "role": "SURGEON",
+        "start": 1.6,
+        "end": 2.0
+      },
+      {
+        "task_id": "FINAL_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 2.0,
+        "end": 2.3
+      },
+      {
+        "task_id": "CLOSURE",
+        "role": "SURGEON",
+        "start": 2.3,
+        "end": 2.6
+      },
+      {
+        "task_id": "DEBRIEF_VTE",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 2.6,
+        "end": 2.75
+      },
+      {
+        "task_id": "RADIOGRAPH_FALLBACK",
+        "role": "RADIOLOGY_TECH",
+        "start": 4.1,
+        "end": 4.45
+      }
+    ],
+    "p4_status": "OPTIMAL",
+    "p4_t_incision": 1.6,
+    "p4_t_delivery": 2.0,
+    "p4_delta_ddi": 0.0,
+    "p4_recovered_count": 6,
+    "p4_denominator_count": 7,
+    "p4_recovered_functions": [
+      "F01",
+      "F03",
+      "F04",
+      "F06",
+      "F11",
+      "F14"
+    ],
+    "p4_objective_bound": 6.0,
+    "p4_mip_gap": 0.0,
+    "p4_grid_resolution": 0.05,
+    "p4_violations": [],
+    "p4_schedule": [
+      {
+        "task_id": "ABX_PREP",
+        "role": "ANAESTHETIST",
+        "start": 0.0,
+        "end": 0.05
+      },
+      {
+        "task_id": "INIT_COUNT_CIRC",
+        "role": "CIRC_NURSE",
+        "start": 0.0,
+        "end": 0.6
+      },
+      {
+        "task_id": "INIT_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 0.0,
+        "end": 0.6
+      },
+      {
+        "task_id": "NEONATAL_READY",
+        "role": "NEONATAL_TEAM",
+        "start": 0.0,
+        "end": 0.4
+      },
+      {
+        "task_id": "SCRUB",
+        "role": "SURGEON",
+        "start": 0.0,
+        "end": 0.8
+      },
+      {
+        "task_id": "TRANSFER",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.0,
+        "end": 0.9
+      },
+      {
+        "task_id": "BLOOD_READY",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 0.05,
+        "end": 0.25
+      },
+      {
+        "task_id": "PRE_HANDOVER_RECV",
+        "role": "ANAES_ASSISTANT",
+        "start": 0.25,
+        "end": 0.5
+      },
+      {
+        "task_id": "PRE_HANDOVER_SEND",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 0.25,
+        "end": 0.5
+      },
+      {
+        "task_id": "DELTA_RECHECK",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "POSITIONING",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "SIGNIN_ANAES",
+        "role": "ANAES_ASSISTANT",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "SIGNIN_COORD",
+        "role": "CIRC_NURSE",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "INDUCTION",
+        "role": "ANAESTHETIST",
+        "start": 1.0,
+        "end": 1.5
+      },
+      {
+        "task_id": "WARMING",
+        "role": "ANAES_ASSISTANT",
+        "start": 1.1,
+        "end": 1.3
+      },
+      {
+        "task_id": "ABX_ALLERGY_CHECK",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 1.2,
+        "end": 1.25
+      },
+      {
+        "task_id": "ABX_ADMIN",
+        "role": "ANAES_ASSISTANT",
+        "start": 1.4,
+        "end": 1.5
+      },
+      {
+        "task_id": "ANAES_CONTINUOUS_CARE",
+        "role": "ANAESTHETIST",
+        "start": 1.5,
+        "end": 2.6
+      },
+      {
+        "task_id": "SKIN_PREP_DRAPE",
+        "role": "SURGEON",
+        "start": 1.5,
+        "end": 1.6
+      },
+      {
+        "task_id": "DELIVERY",
+        "role": "SURGEON",
+        "start": 1.6,
+        "end": 2.0
+      },
+      {
+        "task_id": "FINAL_COUNT_CIRC",
+        "role": "CIRC_NURSE",
+        "start": 2.0,
+        "end": 2.3
+      },
+      {
+        "task_id": "FINAL_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 2.0,
+        "end": 2.3
+      },
+      {
+        "task_id": "CLOSURE",
+        "role": "SURGEON",
+        "start": 2.3,
+        "end": 2.6
+      },
+      {
+        "task_id": "DEBRIEF_VTE",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 2.6,
+        "end": 2.75
+      }
+    ],
+    "attention_vs_p1": {
+      "common_horizon_start": 0.0,
+      "common_horizon_end": 4.45,
+      "p1_available_person_time": 40.05,
+      "p1_used_person_time": 4.8,
+      "p1_unused_qualified_capacity": 35.25,
+      "p4_available_person_time": 40.05,
+      "p4_used_person_time": 7.95,
+      "p4_unused_qualified_capacity": 32.1,
+      "delta_used_person_time": 3.15,
+      "delta_unused_qualified_capacity": -3.15,
+      "p1_pre_induction_reserve": 8.0,
+      "p4_pre_induction_reserve": 5.0,
+      "delta_pre_induction_reserve": -3.0,
+      "p1_pre_incision_reserve": 7.0,
+      "p4_pre_incision_reserve": 7.0,
+      "delta_pre_incision_reserve": 0.0,
+      "p4_pre_decision_used": 0.0,
+      "p4_ddi_window_used": 6.3,
+      "p4_post_birth_used": 1.65,
+      "role_unused_delta": {
+        "TRANSPORT_ESCORT": 0.0,
+        "SURGEON": -0.8,
+        "SCRUB_NURSE": -0.6,
+        "CIRC_NURSE": -1.0,
+        "ANAESTHETIST": -0.05,
+        "ANAES_ASSISTANT": -0.45,
+        "MIDWIFE_COORDINATOR": -0.6,
+        "NEONATAL_TEAM": 0.0,
+        "RADIOLOGY_TECH": 0.35
+      },
+      "matched_reserve_regime": "ZERO_DELAY_RESERVE_LOSS"
+    }
+  },
+  "CMP_ARCH_P1_MINIMAL_CRASH_LEAN_OFFHOURS_HYPOTHETICAL_d0": {
+    "archetype": "ARCH_P1_MINIMAL_CRASH",
+    "comparability_class": "COMPARABLE_FEASIBLE",
+    "p1_status": "OPTIMAL",
+    "p1_t_incision": 1.6,
+    "p1_t_delivery": 2.0,
+    "p1_violations": [],
+    "p1_schedule": [
+      {
+        "task_id": "BLOOD_READY",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 0.0,
+        "end": 0.2
+      },
+      {
+        "task_id": "NEONATAL_READY",
+        "role": "NEONATAL_TEAM",
+        "start": 0.0,
+        "end": 0.4
+      },
+      {
+        "task_id": "TRANSFER",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.0,
+        "end": 0.9
+      },
+      {
+        "task_id": "POSITIONING",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "INDUCTION",
+        "role": "ANAESTHETIST",
+        "start": 1.0,
+        "end": 1.5
+      },
+      {
+        "task_id": "ANAES_CONTINUOUS_CARE",
+        "role": "ANAESTHETIST",
+        "start": 1.5,
+        "end": 2.6
+      },
+      {
+        "task_id": "SKIN_PREP_DRAPE",
+        "role": "SURGEON",
+        "start": 1.5,
+        "end": 1.6
+      },
+      {
+        "task_id": "DELIVERY",
+        "role": "SURGEON",
+        "start": 1.6,
+        "end": 2.0
+      },
+      {
+        "task_id": "FINAL_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 2.0,
+        "end": 2.3
+      },
+      {
+        "task_id": "CLOSURE",
+        "role": "SURGEON",
+        "start": 2.3,
+        "end": 2.6
+      },
+      {
+        "task_id": "DEBRIEF_VTE",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 2.6,
+        "end": 2.75
+      },
+      {
+        "task_id": "RADIOGRAPH_FALLBACK",
+        "role": "RADIOLOGY_TECH",
+        "start": 3.95,
+        "end": 4.3
+      }
+    ],
+    "p4_status": "OPTIMAL",
+    "p4_t_incision": 1.6,
+    "p4_t_delivery": 2.0,
+    "p4_delta_ddi": 0.0,
+    "p4_recovered_count": 2,
+    "p4_denominator_count": 7,
+    "p4_recovered_functions": [
+      "F03",
+      "F04"
+    ],
+    "p4_objective_bound": 2.0,
+    "p4_mip_gap": 0.0,
+    "p4_grid_resolution": 0.05,
+    "p4_violations": [],
+    "p4_schedule": [
+      {
+        "task_id": "NEONATAL_READY",
+        "role": "NEONATAL_TEAM",
+        "start": 0.0,
+        "end": 0.4
+      },
+      {
+        "task_id": "SCRUB",
+        "role": "SURGEON",
+        "start": 0.0,
+        "end": 0.8
+      },
+      {
+        "task_id": "TRANSFER",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.0,
+        "end": 0.9
+      },
+      {
+        "task_id": "BLOOD_READY",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 0.05,
+        "end": 0.25
+      },
+      {
+        "task_id": "POSITIONING",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "SIGNIN_ANAES",
+        "role": "ANAESTHETIST",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "SIGNIN_COORD",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "INDUCTION",
+        "role": "ANAESTHETIST",
+        "start": 1.0,
+        "end": 1.5
+      },
+      {
+        "task_id": "ANAES_CONTINUOUS_CARE",
+        "role": "ANAESTHETIST",
+        "start": 1.5,
+        "end": 2.6
+      },
+      {
+        "task_id": "SKIN_PREP_DRAPE",
+        "role": "SURGEON",
+        "start": 1.5,
+        "end": 1.6
+      },
+      {
+        "task_id": "DELIVERY",
+        "role": "SURGEON",
+        "start": 1.6,
+        "end": 2.0
+      },
+      {
+        "task_id": "FINAL_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 2.0,
+        "end": 2.3
+      },
+      {
+        "task_id": "CLOSURE",
+        "role": "SURGEON",
+        "start": 2.3,
+        "end": 2.6
+      },
+      {
+        "task_id": "DEBRIEF_VTE",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 2.6,
+        "end": 2.75
+      },
+      {
+        "task_id": "RADIOGRAPH_FALLBACK",
+        "role": "RADIOLOGY_TECH",
+        "start": 2.9,
+        "end": 3.25
+      }
+    ],
+    "attention_vs_p1": {
+      "common_horizon_start": 0.0,
+      "common_horizon_end": 4.3,
+      "p1_available_person_time": 30.1,
+      "p1_used_person_time": 4.8,
+      "p1_unused_qualified_capacity": 25.3,
+      "p4_available_person_time": 30.1,
+      "p4_used_person_time": 5.8,
+      "p4_unused_qualified_capacity": 24.3,
+      "delta_used_person_time": 1.0,
+      "delta_unused_qualified_capacity": -1.0,
+      "p1_pre_induction_reserve": 6.0,
+      "p4_pre_induction_reserve": 4.0,
+      "delta_pre_induction_reserve": -2.0,
+      "p1_pre_incision_reserve": 5.0,
+      "p4_pre_incision_reserve": 5.0,
+      "delta_pre_incision_reserve": 0.0,
+      "p4_pre_decision_used": 0.0,
+      "p4_ddi_window_used": 4.1,
+      "p4_post_birth_used": 1.7,
+      "role_unused_delta": {
+        "TRANSPORT_ESCORT": 0.0,
+        "SURGEON": -0.8,
+        "SCRUB_NURSE": 0.0,
+        "CIRC_NURSE": 0.0,
+        "ANAESTHETIST": -0.1,
+        "ANAES_ASSISTANT": 0.0,
+        "MIDWIFE_COORDINATOR": -0.1,
+        "NEONATAL_TEAM": 0.0,
+        "RADIOLOGY_TECH": 0.0
+      },
+      "matched_reserve_regime": "ZERO_DELAY_RESERVE_LOSS"
+    }
+  },
+  "CMP_ARCH_P1_HAS_CODE_ROUGE_FULL_DAY_HYPOTHETICAL_d0": {
+    "archetype": "ARCH_P1_HAS_CODE_ROUGE",
+    "comparability_class": "COMPARABLE_FEASIBLE",
+    "p1_status": "OPTIMAL",
+    "p1_t_incision": 1.6,
+    "p1_t_delivery": 2.0,
+    "p1_violations": [],
+    "p1_schedule": [
+      {
+        "task_id": "NEONATAL_READY",
+        "role": "NEONATAL_TEAM",
+        "start": 0.0,
+        "end": 0.4
+      },
+      {
+        "task_id": "TRANSFER",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.0,
+        "end": 0.9
+      },
+      {
+        "task_id": "BLOOD_READY",
+        "role": "CIRC_NURSE",
+        "start": 0.05,
+        "end": 0.25
+      },
+      {
+        "task_id": "INIT_COUNT_CIRC",
+        "role": "CIRC_NURSE",
+        "start": 0.3,
+        "end": 0.9
+      },
+      {
+        "task_id": "INIT_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 0.3,
+        "end": 0.9
+      },
+      {
+        "task_id": "POSITIONING",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "SIGNIN_ANAES",
+        "role": "ANAES_ASSISTANT",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "SIGNIN_COORD",
+        "role": "CIRC_NURSE",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "INDUCTION",
+        "role": "ANAESTHETIST",
+        "start": 1.0,
+        "end": 1.5
+      },
+      {
+        "task_id": "ANAES_CONTINUOUS_CARE",
+        "role": "ANAESTHETIST",
+        "start": 1.5,
+        "end": 2.6
+      },
+      {
+        "task_id": "SKIN_PREP_DRAPE",
+        "role": "SURGEON",
+        "start": 1.5,
+        "end": 1.6
+      },
+      {
+        "task_id": "DELIVERY",
+        "role": "SURGEON",
+        "start": 1.6,
+        "end": 2.0
+      },
+      {
+        "task_id": "FINAL_COUNT_CIRC",
+        "role": "CIRC_NURSE",
+        "start": 2.0,
+        "end": 2.3
+      },
+      {
+        "task_id": "FINAL_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 2.0,
+        "end": 2.3
+      },
+      {
+        "task_id": "CLOSURE",
+        "role": "SURGEON",
+        "start": 2.3,
+        "end": 2.6
+      },
+      {
+        "task_id": "DEBRIEF_VTE",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 2.6,
+        "end": 2.75
+      }
+    ],
+    "p4_status": "OPTIMAL",
+    "p4_t_incision": 1.6,
+    "p4_t_delivery": 2.0,
+    "p4_delta_ddi": 0.0,
+    "p4_recovered_count": 4,
+    "p4_denominator_count": 5,
+    "p4_recovered_functions": [
+      "F01",
+      "F03",
+      "F11",
+      "F14"
+    ],
+    "p4_objective_bound": 4.0,
+    "p4_mip_gap": 0.0,
+    "p4_grid_resolution": 0.05,
+    "p4_violations": [],
+    "p4_schedule": [
+      {
+        "task_id": "ABX_PREP",
+        "role": "ANAESTHETIST",
+        "start": 0.0,
+        "end": 0.05
+      },
+      {
+        "task_id": "NEONATAL_READY",
+        "role": "NEONATAL_TEAM",
+        "start": 0.0,
+        "end": 0.4
+      },
+      {
+        "task_id": "SCRUB",
+        "role": "SURGEON",
+        "start": 0.0,
+        "end": 0.8
+      },
+      {
+        "task_id": "TRANSFER",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.0,
+        "end": 0.9
+      },
+      {
+        "task_id": "BLOOD_READY",
+        "role": "ANAES_ASSISTANT",
+        "start": 0.05,
+        "end": 0.25
+      },
+      {
+        "task_id": "PRE_HANDOVER_RECV",
+        "role": "CIRC_NURSE",
+        "start": 0.05,
+        "end": 0.3
+      },
+      {
+        "task_id": "PRE_HANDOVER_SEND",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 0.05,
+        "end": 0.3
+      },
+      {
+        "task_id": "DELTA_RECHECK",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "POSITIONING",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "SIGNIN_ANAES",
+        "role": "ANAES_ASSISTANT",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "SIGNIN_COORD",
+        "role": "CIRC_NURSE",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "INDUCTION",
+        "role": "ANAESTHETIST",
+        "start": 1.0,
+        "end": 1.5
+      },
+      {
+        "task_id": "INIT_COUNT_CIRC",
+        "role": "CIRC_NURSE",
+        "start": 1.0,
+        "end": 1.6
+      },
+      {
+        "task_id": "INIT_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 1.0,
+        "end": 1.6
+      },
+      {
+        "task_id": "ABX_ALLERGY_CHECK",
+        "role": "ANAES_ASSISTANT",
+        "start": 1.05,
+        "end": 1.1
+      },
+      {
+        "task_id": "ABX_ADMIN",
+        "role": "ANAES_ASSISTANT",
+        "start": 1.3,
+        "end": 1.4
+      },
+      {
+        "task_id": "WARMING",
+        "role": "ANAES_ASSISTANT",
+        "start": 1.4,
+        "end": 1.6
+      },
+      {
+        "task_id": "ANAES_CONTINUOUS_CARE",
+        "role": "ANAESTHETIST",
+        "start": 1.5,
+        "end": 2.6
+      },
+      {
+        "task_id": "SKIN_PREP_DRAPE",
+        "role": "SURGEON",
+        "start": 1.5,
+        "end": 1.6
+      },
+      {
+        "task_id": "DELIVERY",
+        "role": "SURGEON",
+        "start": 1.6,
+        "end": 2.0
+      },
+      {
+        "task_id": "FINAL_COUNT_CIRC",
+        "role": "CIRC_NURSE",
+        "start": 2.0,
+        "end": 2.3
+      },
+      {
+        "task_id": "FINAL_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 2.0,
+        "end": 2.3
+      },
+      {
+        "task_id": "CLOSURE",
+        "role": "SURGEON",
+        "start": 2.3,
+        "end": 2.6
+      },
+      {
+        "task_id": "DEBRIEF_VTE",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 2.6,
+        "end": 2.75
+      }
+    ],
+    "attention_vs_p1": {
+      "common_horizon_start": 0.0,
+      "common_horizon_end": 2.75,
+      "p1_available_person_time": 24.75,
+      "p1_used_person_time": 6.15,
+      "p1_unused_qualified_capacity": 18.6,
+      "p4_available_person_time": 24.75,
+      "p4_used_person_time": 7.95,
+      "p4_unused_qualified_capacity": 16.8,
+      "delta_used_person_time": 1.8,
+      "delta_unused_qualified_capacity": -1.8,
+      "p1_pre_induction_reserve": 6.0,
+      "p4_pre_induction_reserve": 5.0,
+      "delta_pre_induction_reserve": -1.0,
+      "p1_pre_incision_reserve": 7.0,
+      "p4_pre_incision_reserve": 4.0,
+      "delta_pre_incision_reserve": -3.0,
+      "p4_pre_decision_used": 0.0,
+      "p4_ddi_window_used": 6.3,
+      "p4_post_birth_used": 1.65,
+      "role_unused_delta": {
+        "TRANSPORT_ESCORT": 0.0,
+        "SURGEON": -0.8,
+        "SCRUB_NURSE": 0.0,
+        "CIRC_NURSE": -0.05,
+        "ANAESTHETIST": -0.05,
+        "ANAES_ASSISTANT": -0.55,
+        "MIDWIFE_COORDINATOR": -0.35,
+        "NEONATAL_TEAM": 0.0,
+        "RADIOLOGY_TECH": 0.0
+      },
+      "matched_reserve_regime": "ZERO_DELAY_RESERVE_LOSS"
+    }
+  },
+  "CMP_ARCH_P1_HAS_CODE_ROUGE_LEAN_OFFHOURS_HYPOTHETICAL_d0": {
+    "archetype": "ARCH_P1_HAS_CODE_ROUGE",
+    "comparability_class": "UNCHANGED_INFEASIBLE",
+    "p1_status": "INFEASIBLE",
+    "p1_t_incision": null,
+    "p1_t_delivery": null,
+    "p1_violations": [],
+    "p1_schedule": [],
+    "p4_status": "INFEASIBLE",
+    "p4_t_incision": null,
+    "p4_t_delivery": null,
+    "p4_delta_ddi": null,
+    "p4_recovered_count": 0,
+    "p4_denominator_count": 0,
+    "p4_recovered_functions": [],
+    "p4_objective_bound": null,
+    "p4_mip_gap": null,
+    "p4_grid_resolution": 0.05,
+    "p4_violations": [],
+    "p4_schedule": [],
+    "attention_vs_p1": null
+  },
+  "CMP_ARCH_P1_WAITAHA_CONCURRENT_FULL_DAY_HYPOTHETICAL_d0": {
+    "archetype": "ARCH_P1_WAITAHA_CONCURRENT",
+    "comparability_class": "COMPARABLE_FEASIBLE",
+    "p1_status": "OPTIMAL",
+    "p1_t_incision": 1.6,
+    "p1_t_delivery": 2.0,
+    "p1_violations": [],
+    "p1_schedule": [
+      {
+        "task_id": "NEONATAL_READY",
+        "role": "NEONATAL_TEAM",
+        "start": 0.0,
+        "end": 0.4
+      },
+      {
+        "task_id": "TRANSFER",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.0,
+        "end": 0.9
+      },
+      {
+        "task_id": "BLOOD_READY",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 0.75,
+        "end": 0.95
+      },
+      {
+        "task_id": "POSITIONING",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "SIGNIN_ANAES",
+        "role": "ANAES_ASSISTANT",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "SIGNIN_COORD",
+        "role": "CIRC_NURSE",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "INDUCTION",
+        "role": "ANAESTHETIST",
+        "start": 1.0,
+        "end": 1.5
+      },
+      {
+        "task_id": "ANAES_CONTINUOUS_CARE",
+        "role": "ANAESTHETIST",
+        "start": 1.5,
+        "end": 2.6
+      },
+      {
+        "task_id": "SKIN_PREP_DRAPE",
+        "role": "SURGEON",
+        "start": 1.5,
+        "end": 1.6
+      },
+      {
+        "task_id": "DELIVERY",
+        "role": "SURGEON",
+        "start": 1.6,
+        "end": 2.0
+      },
+      {
+        "task_id": "FINAL_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 2.0,
+        "end": 2.3
+      },
+      {
+        "task_id": "CLOSURE",
+        "role": "SURGEON",
+        "start": 2.3,
+        "end": 2.6
+      },
+      {
+        "task_id": "DEBRIEF_VTE",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 2.6,
+        "end": 2.75
+      },
+      {
+        "task_id": "RADIOGRAPH_FALLBACK",
+        "role": "RADIOLOGY_TECH",
+        "start": 3.9,
+        "end": 4.25
+      }
+    ],
+    "p4_status": "OPTIMAL",
+    "p4_t_incision": 1.6,
+    "p4_t_delivery": 2.0,
+    "p4_delta_ddi": 0.0,
+    "p4_recovered_count": 5,
+    "p4_denominator_count": 6,
+    "p4_recovered_functions": [
+      "F01",
+      "F03",
+      "F06",
+      "F11",
+      "F14"
+    ],
+    "p4_objective_bound": 5.0,
+    "p4_mip_gap": 0.0,
+    "p4_grid_resolution": 0.05,
+    "p4_violations": [],
+    "p4_schedule": [
+      {
+        "task_id": "ABX_PREP",
+        "role": "ANAESTHETIST",
+        "start": 0.0,
+        "end": 0.05
+      },
+      {
+        "task_id": "INIT_COUNT_CIRC",
+        "role": "CIRC_NURSE",
+        "start": 0.0,
+        "end": 0.6
+      },
+      {
+        "task_id": "INIT_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 0.0,
+        "end": 0.6
+      },
+      {
+        "task_id": "NEONATAL_READY",
+        "role": "NEONATAL_TEAM",
+        "start": 0.0,
+        "end": 0.4
+      },
+      {
+        "task_id": "SCRUB",
+        "role": "SURGEON",
+        "start": 0.0,
+        "end": 0.8
+      },
+      {
+        "task_id": "TRANSFER",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.0,
+        "end": 0.9
+      },
+      {
+        "task_id": "BLOOD_READY",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 0.05,
+        "end": 0.25
+      },
+      {
+        "task_id": "PRE_HANDOVER_RECV",
+        "role": "ANAES_ASSISTANT",
+        "start": 0.25,
+        "end": 0.5
+      },
+      {
+        "task_id": "PRE_HANDOVER_SEND",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 0.25,
+        "end": 0.5
+      },
+      {
+        "task_id": "DELTA_RECHECK",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "POSITIONING",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "SIGNIN_ANAES",
+        "role": "ANAES_ASSISTANT",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "SIGNIN_COORD",
+        "role": "CIRC_NURSE",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "INDUCTION",
+        "role": "ANAESTHETIST",
+        "start": 1.0,
+        "end": 1.5
+      },
+      {
+        "task_id": "WARMING",
+        "role": "ANAES_ASSISTANT",
+        "start": 1.1,
+        "end": 1.3
+      },
+      {
+        "task_id": "ABX_ALLERGY_CHECK",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 1.2,
+        "end": 1.25
+      },
+      {
+        "task_id": "ABX_ADMIN",
+        "role": "ANAES_ASSISTANT",
+        "start": 1.4,
+        "end": 1.5
+      },
+      {
+        "task_id": "ANAES_CONTINUOUS_CARE",
+        "role": "ANAESTHETIST",
+        "start": 1.5,
+        "end": 2.6
+      },
+      {
+        "task_id": "SKIN_PREP_DRAPE",
+        "role": "SURGEON",
+        "start": 1.5,
+        "end": 1.6
+      },
+      {
+        "task_id": "DELIVERY",
+        "role": "SURGEON",
+        "start": 1.6,
+        "end": 2.0
+      },
+      {
+        "task_id": "FINAL_COUNT_CIRC",
+        "role": "CIRC_NURSE",
+        "start": 2.0,
+        "end": 2.3
+      },
+      {
+        "task_id": "FINAL_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 2.0,
+        "end": 2.3
+      },
+      {
+        "task_id": "CLOSURE",
+        "role": "SURGEON",
+        "start": 2.3,
+        "end": 2.6
+      },
+      {
+        "task_id": "DEBRIEF_VTE",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 2.6,
+        "end": 2.75
+      }
+    ],
+    "attention_vs_p1": {
+      "common_horizon_start": 0.0,
+      "common_horizon_end": 4.25,
+      "p1_available_person_time": 38.25,
+      "p1_used_person_time": 5.0,
+      "p1_unused_qualified_capacity": 33.25,
+      "p4_available_person_time": 38.25,
+      "p4_used_person_time": 7.95,
+      "p4_unused_qualified_capacity": 30.3,
+      "delta_used_person_time": 2.95,
+      "delta_unused_qualified_capacity": -2.95,
+      "p1_pre_induction_reserve": 6.0,
+      "p4_pre_induction_reserve": 5.0,
+      "delta_pre_induction_reserve": -1.0,
+      "p1_pre_incision_reserve": 7.0,
+      "p4_pre_incision_reserve": 7.0,
+      "delta_pre_incision_reserve": 0.0,
+      "p4_pre_decision_used": 0.0,
+      "p4_ddi_window_used": 6.3,
+      "p4_post_birth_used": 1.65,
+      "role_unused_delta": {
+        "TRANSPORT_ESCORT": 0.0,
+        "SURGEON": -0.8,
+        "SCRUB_NURSE": -0.6,
+        "CIRC_NURSE": -0.9,
+        "ANAESTHETIST": -0.05,
+        "ANAES_ASSISTANT": -0.55,
+        "MIDWIFE_COORDINATOR": -0.4,
+        "NEONATAL_TEAM": 0.0,
+        "RADIOLOGY_TECH": 0.35
+      },
+      "matched_reserve_regime": "ZERO_DELAY_RESERVE_LOSS"
+    }
+  },
+  "CMP_ARCH_P1_WAITAHA_CONCURRENT_LEAN_OFFHOURS_HYPOTHETICAL_d0": {
+    "archetype": "ARCH_P1_WAITAHA_CONCURRENT",
+    "comparability_class": "COMPARABLE_FEASIBLE",
+    "p1_status": "OPTIMAL",
+    "p1_t_incision": 1.6,
+    "p1_t_delivery": 2.0,
+    "p1_violations": [],
+    "p1_schedule": [
+      {
+        "task_id": "BLOOD_READY",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 0.0,
+        "end": 0.2
+      },
+      {
+        "task_id": "NEONATAL_READY",
+        "role": "NEONATAL_TEAM",
+        "start": 0.0,
+        "end": 0.4
+      },
+      {
+        "task_id": "TRANSFER",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.0,
+        "end": 0.9
+      },
+      {
+        "task_id": "POSITIONING",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "SIGNIN_ANAES",
+        "role": "ANAESTHETIST",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "SIGNIN_COORD",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "INDUCTION",
+        "role": "ANAESTHETIST",
+        "start": 1.0,
+        "end": 1.5
+      },
+      {
+        "task_id": "ANAES_CONTINUOUS_CARE",
+        "role": "ANAESTHETIST",
+        "start": 1.5,
+        "end": 2.6
+      },
+      {
+        "task_id": "SKIN_PREP_DRAPE",
+        "role": "SURGEON",
+        "start": 1.5,
+        "end": 1.6
+      },
+      {
+        "task_id": "DELIVERY",
+        "role": "SURGEON",
+        "start": 1.6,
+        "end": 2.0
+      },
+      {
+        "task_id": "FINAL_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 2.0,
+        "end": 2.3
+      },
+      {
+        "task_id": "CLOSURE",
+        "role": "SURGEON",
+        "start": 2.3,
+        "end": 2.6
+      },
+      {
+        "task_id": "DEBRIEF_VTE",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 2.6,
+        "end": 2.75
+      },
+      {
+        "task_id": "RADIOGRAPH_FALLBACK",
+        "role": "RADIOLOGY_TECH",
+        "start": 4.1,
+        "end": 4.45
+      }
+    ],
+    "p4_status": "OPTIMAL",
+    "p4_t_incision": 1.6,
+    "p4_t_delivery": 2.0,
+    "p4_delta_ddi": 0.0,
+    "p4_recovered_count": 1,
+    "p4_denominator_count": 6,
+    "p4_recovered_functions": [
+      "F03"
+    ],
+    "p4_objective_bound": 1.0,
+    "p4_mip_gap": 0.0,
+    "p4_grid_resolution": 0.05,
+    "p4_violations": [],
+    "p4_schedule": [
+      {
+        "task_id": "NEONATAL_READY",
+        "role": "NEONATAL_TEAM",
+        "start": 0.0,
+        "end": 0.4
+      },
+      {
+        "task_id": "SCRUB",
+        "role": "SURGEON",
+        "start": 0.0,
+        "end": 0.8
+      },
+      {
+        "task_id": "TRANSFER",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.0,
+        "end": 0.9
+      },
+      {
+        "task_id": "BLOOD_READY",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 0.05,
+        "end": 0.25
+      },
+      {
+        "task_id": "POSITIONING",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "SIGNIN_ANAES",
+        "role": "ANAESTHETIST",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "SIGNIN_COORD",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "INDUCTION",
+        "role": "ANAESTHETIST",
+        "start": 1.0,
+        "end": 1.5
+      },
+      {
+        "task_id": "ANAES_CONTINUOUS_CARE",
+        "role": "ANAESTHETIST",
+        "start": 1.5,
+        "end": 2.6
+      },
+      {
+        "task_id": "SKIN_PREP_DRAPE",
+        "role": "SURGEON",
+        "start": 1.5,
+        "end": 1.6
+      },
+      {
+        "task_id": "DELIVERY",
+        "role": "SURGEON",
+        "start": 1.6,
+        "end": 2.0
+      },
+      {
+        "task_id": "FINAL_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 2.0,
+        "end": 2.3
+      },
+      {
+        "task_id": "CLOSURE",
+        "role": "SURGEON",
+        "start": 2.3,
+        "end": 2.6
+      },
+      {
+        "task_id": "DEBRIEF_VTE",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 2.6,
+        "end": 2.75
+      },
+      {
+        "task_id": "RADIOGRAPH_FALLBACK",
+        "role": "RADIOLOGY_TECH",
+        "start": 2.9,
+        "end": 3.25
+      }
+    ],
+    "attention_vs_p1": {
+      "common_horizon_start": 0.0,
+      "common_horizon_end": 4.45,
+      "p1_available_person_time": 31.15,
+      "p1_used_person_time": 5.0,
+      "p1_unused_qualified_capacity": 26.15,
+      "p4_available_person_time": 31.15,
+      "p4_used_person_time": 5.8,
+      "p4_unused_qualified_capacity": 25.35,
+      "delta_used_person_time": 0.8,
+      "delta_unused_qualified_capacity": -0.8,
+      "p1_pre_induction_reserve": 4.0,
+      "p4_pre_induction_reserve": 4.0,
+      "delta_pre_induction_reserve": 0.0,
+      "p1_pre_incision_reserve": 5.0,
+      "p4_pre_incision_reserve": 5.0,
+      "delta_pre_incision_reserve": 0.0,
+      "p4_pre_decision_used": 0.0,
+      "p4_ddi_window_used": 4.1,
+      "p4_post_birth_used": 1.7,
+      "role_unused_delta": {
+        "TRANSPORT_ESCORT": 0.0,
+        "SURGEON": -0.8,
+        "SCRUB_NURSE": 0.0,
+        "CIRC_NURSE": 0.0,
+        "ANAESTHETIST": 0.0,
+        "ANAES_ASSISTANT": 0.0,
+        "MIDWIFE_COORDINATOR": 0.0,
+        "NEONATAL_TEAM": 0.0,
+        "RADIOLOGY_TECH": 0.0
+      },
+      "matched_reserve_regime": "ZERO_DELAY_RESERVE_LOSS"
+    }
+  },
+  "CMP_ARCH_P1_UHSUSSEX_RED_ABX_FULL_DAY_HYPOTHETICAL_d0": {
+    "archetype": "ARCH_P1_UHSUSSEX_RED_ABX",
+    "comparability_class": "COMPARABLE_FEASIBLE",
+    "p1_status": "OPTIMAL",
+    "p1_t_incision": 1.6,
+    "p1_t_delivery": 2.0,
+    "p1_violations": [],
+    "p1_schedule": [
+      {
+        "task_id": "NEONATAL_READY",
+        "role": "NEONATAL_TEAM",
+        "start": 0.0,
+        "end": 0.4
+      },
+      {
+        "task_id": "TRANSFER",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.0,
+        "end": 0.9
+      },
+      {
+        "task_id": "ABX_PREP",
+        "role": "CIRC_NURSE",
+        "start": 0.05,
+        "end": 0.1
+      },
+      {
+        "task_id": "BLOOD_READY",
+        "role": "ANAES_ASSISTANT",
+        "start": 0.05,
+        "end": 0.25
+      },
+      {
+        "task_id": "POSITIONING",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "SIGNIN_ANAES",
+        "role": "ANAES_ASSISTANT",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "SIGNIN_COORD",
+        "role": "CIRC_NURSE",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "ABX_ALLERGY_CHECK",
+        "role": "ANAESTHETIST",
+        "start": 0.95,
+        "end": 1.0
+      },
+      {
+        "task_id": "INDUCTION",
+        "role": "ANAESTHETIST",
+        "start": 1.0,
+        "end": 1.5
+      },
+      {
+        "task_id": "ABX_ADMIN",
+        "role": "ANAES_ASSISTANT",
+        "start": 1.45,
+        "end": 1.55
+      },
+      {
+        "task_id": "ANAES_CONTINUOUS_CARE",
+        "role": "ANAESTHETIST",
+        "start": 1.5,
+        "end": 2.6
+      },
+      {
+        "task_id": "SKIN_PREP_DRAPE",
+        "role": "SURGEON",
+        "start": 1.5,
+        "end": 1.6
+      },
+      {
+        "task_id": "DELIVERY",
+        "role": "SURGEON",
+        "start": 1.6,
+        "end": 2.0
+      },
+      {
+        "task_id": "FINAL_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 2.0,
+        "end": 2.3
+      },
+      {
+        "task_id": "CLOSURE",
+        "role": "SURGEON",
+        "start": 2.3,
+        "end": 2.6
+      },
+      {
+        "task_id": "DEBRIEF_VTE",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 2.6,
+        "end": 2.75
+      },
+      {
+        "task_id": "RADIOGRAPH_FALLBACK",
+        "role": "RADIOLOGY_TECH",
+        "start": 3.95,
+        "end": 4.3
+      }
+    ],
+    "p4_status": "OPTIMAL",
+    "p4_t_incision": 1.6,
+    "p4_t_delivery": 2.0,
+    "p4_delta_ddi": 0.0,
+    "p4_recovered_count": 4,
+    "p4_denominator_count": 5,
+    "p4_recovered_functions": [
+      "F01",
+      "F03",
+      "F06",
+      "F14"
+    ],
+    "p4_objective_bound": 4.0,
+    "p4_mip_gap": 0.0,
+    "p4_grid_resolution": 0.05,
+    "p4_violations": [],
+    "p4_schedule": [
+      {
+        "task_id": "NEONATAL_READY",
+        "role": "NEONATAL_TEAM",
+        "start": 0.0,
+        "end": 0.4
+      },
+      {
+        "task_id": "SCRUB",
+        "role": "SURGEON",
+        "start": 0.0,
+        "end": 0.8
+      },
+      {
+        "task_id": "TRANSFER",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.0,
+        "end": 0.9
+      },
+      {
+        "task_id": "ABX_PREP",
+        "role": "ANAES_ASSISTANT",
+        "start": 0.05,
+        "end": 0.1
+      },
+      {
+        "task_id": "BLOOD_READY",
+        "role": "CIRC_NURSE",
+        "start": 0.05,
+        "end": 0.25
+      },
+      {
+        "task_id": "INIT_COUNT_CIRC",
+        "role": "CIRC_NURSE",
+        "start": 0.25,
+        "end": 0.85
+      },
+      {
+        "task_id": "INIT_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 0.25,
+        "end": 0.85
+      },
+      {
+        "task_id": "PRE_HANDOVER_RECV",
+        "role": "ANAES_ASSISTANT",
+        "start": 0.25,
+        "end": 0.5
+      },
+      {
+        "task_id": "PRE_HANDOVER_SEND",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 0.25,
+        "end": 0.5
+      },
+      {
+        "task_id": "DELTA_RECHECK",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "POSITIONING",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "SIGNIN_ANAES",
+        "role": "ANAES_ASSISTANT",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "SIGNIN_COORD",
+        "role": "CIRC_NURSE",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "INDUCTION",
+        "role": "ANAESTHETIST",
+        "start": 1.0,
+        "end": 1.5
+      },
+      {
+        "task_id": "ABX_ALLERGY_CHECK",
+        "role": "ANAES_ASSISTANT",
+        "start": 1.05,
+        "end": 1.1
+      },
+      {
+        "task_id": "ABX_ADMIN",
+        "role": "ANAES_ASSISTANT",
+        "start": 1.2,
+        "end": 1.3
+      },
+      {
+        "task_id": "WARMING",
+        "role": "ANAES_ASSISTANT",
+        "start": 1.3,
+        "end": 1.5
+      },
+      {
+        "task_id": "ANAES_CONTINUOUS_CARE",
+        "role": "ANAESTHETIST",
+        "start": 1.5,
+        "end": 2.6
+      },
+      {
+        "task_id": "SKIN_PREP_DRAPE",
+        "role": "SURGEON",
+        "start": 1.5,
+        "end": 1.6
+      },
+      {
+        "task_id": "DELIVERY",
+        "role": "SURGEON",
+        "start": 1.6,
+        "end": 2.0
+      },
+      {
+        "task_id": "FINAL_COUNT_CIRC",
+        "role": "CIRC_NURSE",
+        "start": 2.0,
+        "end": 2.3
+      },
+      {
+        "task_id": "FINAL_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 2.0,
+        "end": 2.3
+      },
+      {
+        "task_id": "CLOSURE",
+        "role": "SURGEON",
+        "start": 2.3,
+        "end": 2.6
+      },
+      {
+        "task_id": "DEBRIEF_VTE",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 2.6,
+        "end": 2.75
+      }
+    ],
+    "attention_vs_p1": {
+      "common_horizon_start": 0.0,
+      "common_horizon_end": 4.3,
+      "p1_available_person_time": 38.7,
+      "p1_used_person_time": 5.2,
+      "p1_unused_qualified_capacity": 33.5,
+      "p4_available_person_time": 38.7,
+      "p4_used_person_time": 7.95,
+      "p4_unused_qualified_capacity": 30.75,
+      "delta_used_person_time": 2.75,
+      "delta_unused_qualified_capacity": -2.75,
+      "p1_pre_induction_reserve": 5.0,
+      "p4_pre_induction_reserve": 5.0,
+      "delta_pre_induction_reserve": 0.0,
+      "p1_pre_incision_reserve": 7.0,
+      "p4_pre_incision_reserve": 7.0,
+      "delta_pre_incision_reserve": 0.0,
+      "p4_pre_decision_used": 0.0,
+      "p4_ddi_window_used": 6.3,
+      "p4_post_birth_used": 1.65,
+      "role_unused_delta": {
+        "TRANSPORT_ESCORT": 0.0,
+        "SURGEON": -0.8,
+        "SCRUB_NURSE": -0.6,
+        "CIRC_NURSE": -1.05,
+        "ANAESTHETIST": 0.05,
+        "ANAES_ASSISTANT": -0.35,
+        "MIDWIFE_COORDINATOR": -0.35,
+        "NEONATAL_TEAM": 0.0,
+        "RADIOLOGY_TECH": 0.35
+      },
+      "matched_reserve_regime": "ZERO_DELAY_RESERVE_LOSS"
+    }
+  },
+  "CMP_ARCH_P1_UHSUSSEX_RED_ABX_LEAN_OFFHOURS_HYPOTHETICAL_d0": {
+    "archetype": "ARCH_P1_UHSUSSEX_RED_ABX",
+    "comparability_class": "COMPARABLE_FEASIBLE",
+    "p1_status": "OPTIMAL",
+    "p1_t_incision": 1.75,
+    "p1_t_delivery": 2.15,
+    "p1_violations": [],
+    "p1_schedule": [
+      {
+        "task_id": "BLOOD_READY",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 0.0,
+        "end": 0.2
+      },
+      {
+        "task_id": "NEONATAL_READY",
+        "role": "NEONATAL_TEAM",
+        "start": 0.0,
+        "end": 0.4
+      },
+      {
+        "task_id": "TRANSFER",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.0,
+        "end": 0.9
+      },
+      {
+        "task_id": "ABX_ALLERGY_CHECK",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 0.9,
+        "end": 0.95
+      },
+      {
+        "task_id": "ABX_PREP",
+        "role": "ANAESTHETIST",
+        "start": 0.9,
+        "end": 0.95
+      },
+      {
+        "task_id": "ABX_ADMIN",
+        "role": "ANAESTHETIST",
+        "start": 0.95,
+        "end": 1.05
+      },
+      {
+        "task_id": "POSITIONING",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.95,
+        "end": 1.05
+      },
+      {
+        "task_id": "SIGNIN_ANAES",
+        "role": "ANAESTHETIST",
+        "start": 1.05,
+        "end": 1.15
+      },
+      {
+        "task_id": "SIGNIN_COORD",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 1.05,
+        "end": 1.15
+      },
+      {
+        "task_id": "INDUCTION",
+        "role": "ANAESTHETIST",
+        "start": 1.15,
+        "end": 1.65
+      },
+      {
+        "task_id": "ANAES_CONTINUOUS_CARE",
+        "role": "ANAESTHETIST",
+        "start": 1.65,
+        "end": 2.75
+      },
+      {
+        "task_id": "SKIN_PREP_DRAPE",
+        "role": "SURGEON",
+        "start": 1.65,
+        "end": 1.75
+      },
+      {
+        "task_id": "DELIVERY",
+        "role": "SURGEON",
+        "start": 1.75,
+        "end": 2.15
+      },
+      {
+        "task_id": "FINAL_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 2.15,
+        "end": 2.45
+      },
+      {
+        "task_id": "CLOSURE",
+        "role": "SURGEON",
+        "start": 2.45,
+        "end": 2.75
+      },
+      {
+        "task_id": "DEBRIEF_VTE",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 2.75,
+        "end": 2.9
+      },
+      {
+        "task_id": "RADIOGRAPH_FALLBACK",
+        "role": "RADIOLOGY_TECH",
+        "start": 4.05,
+        "end": 4.4
+      }
+    ],
+    "p4_status": "OPTIMAL",
+    "p4_t_incision": 1.75,
+    "p4_t_delivery": 2.15,
+    "p4_delta_ddi": 0.0,
+    "p4_recovered_count": 1,
+    "p4_denominator_count": 5,
+    "p4_recovered_functions": [
+      "F03"
+    ],
+    "p4_objective_bound": 1.0,
+    "p4_mip_gap": 0.0,
+    "p4_grid_resolution": 0.05,
+    "p4_violations": [],
+    "p4_schedule": [
+      {
+        "task_id": "NEONATAL_READY",
+        "role": "NEONATAL_TEAM",
+        "start": 0.0,
+        "end": 0.4
+      },
+      {
+        "task_id": "SCRUB",
+        "role": "SURGEON",
+        "start": 0.0,
+        "end": 0.8
+      },
+      {
+        "task_id": "TRANSFER",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.0,
+        "end": 0.9
+      },
+      {
+        "task_id": "BLOOD_READY",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 0.1,
+        "end": 0.3
+      },
+      {
+        "task_id": "ABX_ALLERGY_CHECK",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 0.9,
+        "end": 0.95
+      },
+      {
+        "task_id": "ABX_PREP",
+        "role": "ANAESTHETIST",
+        "start": 0.9,
+        "end": 0.95
+      },
+      {
+        "task_id": "ABX_ADMIN",
+        "role": "ANAESTHETIST",
+        "start": 0.95,
+        "end": 1.05
+      },
+      {
+        "task_id": "POSITIONING",
+        "role": "TRANSPORT_ESCORT",
+        "start": 1.0,
+        "end": 1.1
+      },
+      {
+        "task_id": "SIGNIN_ANAES",
+        "role": "ANAESTHETIST",
+        "start": 1.05,
+        "end": 1.15
+      },
+      {
+        "task_id": "SIGNIN_COORD",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 1.05,
+        "end": 1.15
+      },
+      {
+        "task_id": "INDUCTION",
+        "role": "ANAESTHETIST",
+        "start": 1.15,
+        "end": 1.65
+      },
+      {
+        "task_id": "ANAES_CONTINUOUS_CARE",
+        "role": "ANAESTHETIST",
+        "start": 1.65,
+        "end": 2.75
+      },
+      {
+        "task_id": "SKIN_PREP_DRAPE",
+        "role": "SURGEON",
+        "start": 1.65,
+        "end": 1.75
+      },
+      {
+        "task_id": "DELIVERY",
+        "role": "SURGEON",
+        "start": 1.75,
+        "end": 2.15
+      },
+      {
+        "task_id": "FINAL_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 2.15,
+        "end": 2.45
+      },
+      {
+        "task_id": "CLOSURE",
+        "role": "SURGEON",
+        "start": 2.45,
+        "end": 2.75
+      },
+      {
+        "task_id": "DEBRIEF_VTE",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 2.75,
+        "end": 2.9
+      },
+      {
+        "task_id": "RADIOGRAPH_FALLBACK",
+        "role": "RADIOLOGY_TECH",
+        "start": 3.05,
+        "end": 3.4
+      }
+    ],
+    "attention_vs_p1": {
+      "common_horizon_start": 0.0,
+      "common_horizon_end": 4.4,
+      "p1_available_person_time": 30.8,
+      "p1_used_person_time": 5.2,
+      "p1_unused_qualified_capacity": 25.6,
+      "p4_available_person_time": 30.8,
+      "p4_used_person_time": 6.0,
+      "p4_unused_qualified_capacity": 24.8,
+      "delta_used_person_time": 0.8,
+      "delta_unused_qualified_capacity": -0.8,
+      "p1_pre_induction_reserve": 5.0,
+      "p4_pre_induction_reserve": 5.0,
+      "delta_pre_induction_reserve": 0.0,
+      "p1_pre_incision_reserve": 5.0,
+      "p4_pre_incision_reserve": 5.0,
+      "delta_pre_incision_reserve": 0.0,
+      "p4_pre_decision_used": 0.0,
+      "p4_ddi_window_used": 4.3,
+      "p4_post_birth_used": 1.7,
+      "role_unused_delta": {
+        "TRANSPORT_ESCORT": 0.0,
+        "SURGEON": -0.8,
+        "SCRUB_NURSE": 0.0,
+        "CIRC_NURSE": 0.0,
+        "ANAESTHETIST": 0.0,
+        "ANAES_ASSISTANT": 0.0,
+        "MIDWIFE_COORDINATOR": 0.0,
+        "NEONATAL_TEAM": 0.0,
+        "RADIOLOGY_TECH": 0.0
+      },
+      "matched_reserve_regime": "ZERO_DELAY_RESERVE_LOSS"
+    }
+  },
+  "PAR_DAY_READY_PREALERT_EQRES_d0": {
+    "archetype": "ARCH_P1_MINIMAL_CRASH",
+    "comparability_class": "COMPARABLE_FEASIBLE",
+    "p1_status": "OPTIMAL",
+    "p1_t_incision": 1.6,
+    "p1_t_delivery": 2.0,
+    "p1_violations": [],
+    "p1_schedule": [
+      {
+        "task_id": "BLOOD_READY",
+        "role": "ANAES_ASSISTANT",
+        "start": 0.0,
+        "end": 0.2
+      },
+      {
+        "task_id": "NEONATAL_READY",
+        "role": "NEONATAL_TEAM",
+        "start": 0.0,
+        "end": 0.4
+      },
+      {
+        "task_id": "TRANSFER",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.0,
+        "end": 0.9
+      },
+      {
+        "task_id": "POSITIONING",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "INDUCTION",
+        "role": "ANAESTHETIST",
+        "start": 1.0,
+        "end": 1.5
+      },
+      {
+        "task_id": "ANAES_CONTINUOUS_CARE",
+        "role": "ANAESTHETIST",
+        "start": 1.5,
+        "end": 2.6
+      },
+      {
+        "task_id": "SKIN_PREP_DRAPE",
+        "role": "SURGEON",
+        "start": 1.5,
+        "end": 1.6
+      },
+      {
+        "task_id": "DELIVERY",
+        "role": "SURGEON",
+        "start": 1.6,
+        "end": 2.0
+      },
+      {
+        "task_id": "FINAL_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 2.0,
+        "end": 2.3
+      },
+      {
+        "task_id": "CLOSURE",
+        "role": "SURGEON",
+        "start": 2.3,
+        "end": 2.6
+      },
+      {
+        "task_id": "DEBRIEF_VTE",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 2.6,
+        "end": 2.75
+      },
+      {
+        "task_id": "RADIOGRAPH_FALLBACK",
+        "role": "RADIOLOGY_TECH",
+        "start": 2.8,
+        "end": 3.15
+      }
+    ],
+    "p4_status": "OPTIMAL",
+    "p4_t_incision": 1.6,
+    "p4_t_delivery": 2.0,
+    "p4_delta_ddi": 0.0,
+    "p4_recovered_count": 6,
+    "p4_denominator_count": 7,
+    "p4_recovered_functions": [
+      "F01",
+      "F03",
+      "F04",
+      "F06",
+      "F11",
+      "F14"
+    ],
+    "p4_objective_bound": 6.0,
+    "p4_mip_gap": 0.0,
+    "p4_grid_resolution": 0.05,
+    "p4_violations": [],
+    "p4_schedule": [
+      {
+        "task_id": "NEONATAL_READY",
+        "role": "NEONATAL_TEAM",
+        "start": 0.0,
+        "end": 0.4
+      },
+      {
+        "task_id": "SCRUB",
+        "role": "SURGEON",
+        "start": 0.0,
+        "end": 0.8
+      },
+      {
+        "task_id": "TRANSFER",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.0,
+        "end": 0.9
+      },
+      {
+        "task_id": "ABX_PREP",
+        "role": "ANAES_ASSISTANT",
+        "start": 0.05,
+        "end": 0.1
+      },
+      {
+        "task_id": "BLOOD_READY",
+        "role": "CIRC_NURSE",
+        "start": 0.05,
+        "end": 0.25
+      },
+      {
+        "task_id": "PRE_HANDOVER_RECV",
+        "role": "ANAES_ASSISTANT",
+        "start": 0.1,
+        "end": 0.35
+      },
+      {
+        "task_id": "PRE_HANDOVER_SEND",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 0.1,
+        "end": 0.35
+      },
+      {
+        "task_id": "INIT_COUNT_CIRC",
+        "role": "CIRC_NURSE",
+        "start": 0.3,
+        "end": 0.9
+      },
+      {
+        "task_id": "INIT_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 0.3,
+        "end": 0.9
+      },
+      {
+        "task_id": "DELTA_RECHECK",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "POSITIONING",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "SIGNIN_ANAES",
+        "role": "ANAES_ASSISTANT",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "SIGNIN_COORD",
+        "role": "CIRC_NURSE",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "INDUCTION",
+        "role": "ANAESTHETIST",
+        "start": 1.0,
+        "end": 1.5
+      },
+      {
+        "task_id": "WARMING",
+        "role": "ANAES_ASSISTANT",
+        "start": 1.05,
+        "end": 1.25
+      },
+      {
+        "task_id": "ABX_ALLERGY_CHECK",
+        "role": "ANAES_ASSISTANT",
+        "start": 1.3,
+        "end": 1.35
+      },
+      {
+        "task_id": "ABX_ADMIN",
+        "role": "ANAES_ASSISTANT",
+        "start": 1.4,
+        "end": 1.5
+      },
+      {
+        "task_id": "ANAES_CONTINUOUS_CARE",
+        "role": "ANAESTHETIST",
+        "start": 1.5,
+        "end": 2.6
+      },
+      {
+        "task_id": "SKIN_PREP_DRAPE",
+        "role": "SURGEON",
+        "start": 1.5,
+        "end": 1.6
+      },
+      {
+        "task_id": "DELIVERY",
+        "role": "SURGEON",
+        "start": 1.6,
+        "end": 2.0
+      },
+      {
+        "task_id": "FINAL_COUNT_CIRC",
+        "role": "CIRC_NURSE",
+        "start": 2.0,
+        "end": 2.3
+      },
+      {
+        "task_id": "FINAL_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 2.0,
+        "end": 2.3
+      },
+      {
+        "task_id": "CLOSURE",
+        "role": "SURGEON",
+        "start": 2.3,
+        "end": 2.6
+      },
+      {
+        "task_id": "DEBRIEF_VTE",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 2.6,
+        "end": 2.75
+      }
+    ],
+    "attention_vs_p1": {
+      "common_horizon_start": -1.0,
+      "common_horizon_end": 3.15,
+      "p1_available_person_time": 37.35,
+      "p1_used_person_time": 4.8,
+      "p1_unused_qualified_capacity": 32.55,
+      "p4_available_person_time": 37.35,
+      "p4_used_person_time": 7.95,
+      "p4_unused_qualified_capacity": 29.4,
+      "delta_used_person_time": 3.15,
+      "delta_unused_qualified_capacity": -3.15,
+      "p1_pre_induction_reserve": 8.0,
+      "p4_pre_induction_reserve": 5.0,
+      "delta_pre_induction_reserve": -3.0,
+      "p1_pre_incision_reserve": 7.0,
+      "p4_pre_incision_reserve": 7.0,
+      "delta_pre_incision_reserve": 0.0,
+      "p4_pre_decision_used": 0.0,
+      "p4_ddi_window_used": 6.3,
+      "p4_post_birth_used": 1.65,
+      "role_unused_delta": {
+        "TRANSPORT_ESCORT": 0.0,
+        "SURGEON": -0.8,
+        "SCRUB_NURSE": -0.6,
+        "CIRC_NURSE": -1.2,
+        "ANAESTHETIST": 0.0,
+        "ANAES_ASSISTANT": -0.55,
+        "MIDWIFE_COORDINATOR": -0.35,
+        "NEONATAL_TEAM": 0.0,
+        "RADIOLOGY_TECH": 0.35
+      },
+      "matched_reserve_regime": "ZERO_DELAY_RESERVE_LOSS"
+    }
+  },
+  "PAR_DAY_READY_PREALERT_EQRES_d5": {
+    "archetype": "ARCH_P1_MINIMAL_CRASH",
+    "comparability_class": "COMPARABLE_FEASIBLE",
+    "p1_status": "OPTIMAL",
+    "p1_t_incision": 1.6,
+    "p1_t_delivery": 2.0,
+    "p1_violations": [],
+    "p1_schedule": [
+      {
+        "task_id": "BLOOD_READY",
+        "role": "ANAES_ASSISTANT",
+        "start": 0.0,
+        "end": 0.2
+      },
+      {
+        "task_id": "NEONATAL_READY",
+        "role": "NEONATAL_TEAM",
+        "start": 0.0,
+        "end": 0.4
+      },
+      {
+        "task_id": "TRANSFER",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.0,
+        "end": 0.9
+      },
+      {
+        "task_id": "POSITIONING",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "INDUCTION",
+        "role": "ANAESTHETIST",
+        "start": 1.0,
+        "end": 1.5
+      },
+      {
+        "task_id": "ANAES_CONTINUOUS_CARE",
+        "role": "ANAESTHETIST",
+        "start": 1.5,
+        "end": 2.6
+      },
+      {
+        "task_id": "SKIN_PREP_DRAPE",
+        "role": "SURGEON",
+        "start": 1.5,
+        "end": 1.6
+      },
+      {
+        "task_id": "DELIVERY",
+        "role": "SURGEON",
+        "start": 1.6,
+        "end": 2.0
+      },
+      {
+        "task_id": "FINAL_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 2.0,
+        "end": 2.3
+      },
+      {
+        "task_id": "CLOSURE",
+        "role": "SURGEON",
+        "start": 2.3,
+        "end": 2.6
+      },
+      {
+        "task_id": "DEBRIEF_VTE",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 2.6,
+        "end": 2.75
+      },
+      {
+        "task_id": "RADIOGRAPH_FALLBACK",
+        "role": "RADIOLOGY_TECH",
+        "start": 2.8,
+        "end": 3.15
+      }
+    ],
+    "p4_status": "OPTIMAL",
+    "p4_t_incision": 1.65,
+    "p4_t_delivery": 2.05,
+    "p4_delta_ddi": 0.05,
+    "p4_recovered_count": 7,
+    "p4_denominator_count": 7,
+    "p4_recovered_functions": [
+      "F01",
+      "F03",
+      "F04",
+      "F05",
+      "F06",
+      "F11",
+      "F14"
+    ],
+    "p4_objective_bound": 7.0,
+    "p4_mip_gap": 0.0,
+    "p4_grid_resolution": 0.05,
+    "p4_violations": [],
+    "p4_schedule": [
+      {
+        "task_id": "PRE_HANDOVER_RECV",
+        "role": "CIRC_NURSE",
+        "start": -0.2,
+        "end": 0.05
+      },
+      {
+        "task_id": "PRE_HANDOVER_SEND",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": -0.2,
+        "end": 0.05
+      },
+      {
+        "task_id": "NEONATAL_READY",
+        "role": "NEONATAL_TEAM",
+        "start": 0.0,
+        "end": 0.4
+      },
+      {
+        "task_id": "SCRUB",
+        "role": "SURGEON",
+        "start": 0.0,
+        "end": 0.8
+      },
+      {
+        "task_id": "TRANSFER",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.0,
+        "end": 0.9
+      },
+      {
+        "task_id": "ABX_PREP",
+        "role": "ANAES_ASSISTANT",
+        "start": 0.05,
+        "end": 0.1
+      },
+      {
+        "task_id": "BLOOD_READY",
+        "role": "CIRC_NURSE",
+        "start": 0.05,
+        "end": 0.25
+      },
+      {
+        "task_id": "INIT_COUNT_CIRC",
+        "role": "CIRC_NURSE",
+        "start": 0.3,
+        "end": 0.9
+      },
+      {
+        "task_id": "INIT_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 0.3,
+        "end": 0.9
+      },
+      {
+        "task_id": "ABX_ALLERGY_CHECK",
+        "role": "ANAESTHETIST",
+        "start": 0.9,
+        "end": 0.95
+      },
+      {
+        "task_id": "DELTA_RECHECK",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "POSITIONING",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "SIGNIN_ANAES",
+        "role": "ANAES_ASSISTANT",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "SIGNIN_COORD",
+        "role": "CIRC_NURSE",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "ABX_ADMIN",
+        "role": "ANAES_ASSISTANT",
+        "start": 1.0,
+        "end": 1.1
+      },
+      {
+        "task_id": "INDUCTION",
+        "role": "ANAESTHETIST",
+        "start": 1.0,
+        "end": 1.5
+      },
+      {
+        "task_id": "WARMING",
+        "role": "ANAES_ASSISTANT",
+        "start": 1.3,
+        "end": 1.5
+      },
+      {
+        "task_id": "ANAES_CONTINUOUS_CARE",
+        "role": "ANAESTHETIST",
+        "start": 1.5,
+        "end": 2.65
+      },
+      {
+        "task_id": "SKIN_PREP_DRAPE",
+        "role": "SURGEON",
+        "start": 1.5,
+        "end": 1.6
+      },
+      {
+        "task_id": "TIMEOUT_ANAES",
+        "role": "ANAESTHETIST",
+        "start": 1.6,
+        "end": 1.65
+      },
+      {
+        "task_id": "TIMEOUT_COORD",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 1.6,
+        "end": 1.65
+      },
+      {
+        "task_id": "TIMEOUT_SURG",
+        "role": "SURGEON",
+        "start": 1.6,
+        "end": 1.65
+      },
+      {
+        "task_id": "DELIVERY",
+        "role": "SURGEON",
+        "start": 1.65,
+        "end": 2.05
+      },
+      {
+        "task_id": "FINAL_COUNT_CIRC",
+        "role": "CIRC_NURSE",
+        "start": 2.05,
+        "end": 2.35
+      },
+      {
+        "task_id": "FINAL_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 2.05,
+        "end": 2.35
+      },
+      {
+        "task_id": "CLOSURE",
+        "role": "SURGEON",
+        "start": 2.35,
+        "end": 2.65
+      },
+      {
+        "task_id": "DEBRIEF_VTE",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 2.65,
+        "end": 2.8
+      }
+    ],
+    "attention_vs_p1": {
+      "common_horizon_start": -1.0,
+      "common_horizon_end": 3.15,
+      "p1_available_person_time": 37.35,
+      "p1_used_person_time": 4.8,
+      "p1_unused_qualified_capacity": 32.55,
+      "p4_available_person_time": 37.35,
+      "p4_used_person_time": 8.1,
+      "p4_unused_qualified_capacity": 29.25,
+      "delta_used_person_time": 3.3,
+      "delta_unused_qualified_capacity": -3.3,
+      "p1_pre_induction_reserve": 8.0,
+      "p4_pre_induction_reserve": 5.0,
+      "delta_pre_induction_reserve": -3.0,
+      "p1_pre_incision_reserve": 7.0,
+      "p4_pre_incision_reserve": 6.0,
+      "delta_pre_incision_reserve": -1.0,
+      "p4_pre_decision_used": 0.4,
+      "p4_ddi_window_used": 6.05,
+      "p4_post_birth_used": 1.65,
+      "role_unused_delta": {
+        "TRANSPORT_ESCORT": 0.0,
+        "SURGEON": -0.85,
+        "SCRUB_NURSE": -0.6,
+        "CIRC_NURSE": -1.45,
+        "ANAESTHETIST": -0.1,
+        "ANAES_ASSISTANT": -0.25,
+        "MIDWIFE_COORDINATOR": -0.4,
+        "NEONATAL_TEAM": 0.0,
+        "RADIOLOGY_TECH": 0.35
+      },
+      "matched_reserve_regime": "DELAY_PRODUCING"
+    }
+  },
+  "PAR_DAY_READY_SUDDEN_EQRES_d0": {
+    "archetype": "ARCH_P1_MINIMAL_CRASH",
+    "comparability_class": "COMPARABLE_FEASIBLE",
+    "p1_status": "OPTIMAL",
+    "p1_t_incision": 1.6,
+    "p1_t_delivery": 2.0,
+    "p1_violations": [],
+    "p1_schedule": [
+      {
+        "task_id": "BLOOD_READY",
+        "role": "ANAES_ASSISTANT",
+        "start": 0.0,
+        "end": 0.2
+      },
+      {
+        "task_id": "NEONATAL_READY",
+        "role": "NEONATAL_TEAM",
+        "start": 0.0,
+        "end": 0.4
+      },
+      {
+        "task_id": "TRANSFER",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.0,
+        "end": 0.9
+      },
+      {
+        "task_id": "POSITIONING",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "INDUCTION",
+        "role": "ANAESTHETIST",
+        "start": 1.0,
+        "end": 1.5
+      },
+      {
+        "task_id": "ANAES_CONTINUOUS_CARE",
+        "role": "ANAESTHETIST",
+        "start": 1.5,
+        "end": 2.6
+      },
+      {
+        "task_id": "SKIN_PREP_DRAPE",
+        "role": "SURGEON",
+        "start": 1.5,
+        "end": 1.6
+      },
+      {
+        "task_id": "DELIVERY",
+        "role": "SURGEON",
+        "start": 1.6,
+        "end": 2.0
+      },
+      {
+        "task_id": "FINAL_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 2.0,
+        "end": 2.3
+      },
+      {
+        "task_id": "CLOSURE",
+        "role": "SURGEON",
+        "start": 2.3,
+        "end": 2.6
+      },
+      {
+        "task_id": "DEBRIEF_VTE",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 2.6,
+        "end": 2.75
+      },
+      {
+        "task_id": "RADIOGRAPH_FALLBACK",
+        "role": "RADIOLOGY_TECH",
+        "start": 4.1,
+        "end": 4.45
+      }
+    ],
+    "p4_status": "OPTIMAL",
+    "p4_t_incision": 1.6,
+    "p4_t_delivery": 2.0,
+    "p4_delta_ddi": 0.0,
+    "p4_recovered_count": 6,
+    "p4_denominator_count": 7,
+    "p4_recovered_functions": [
+      "F01",
+      "F03",
+      "F04",
+      "F06",
+      "F11",
+      "F14"
+    ],
+    "p4_objective_bound": 6.0,
+    "p4_mip_gap": 0.0,
+    "p4_grid_resolution": 0.05,
+    "p4_violations": [],
+    "p4_schedule": [
+      {
+        "task_id": "ABX_PREP",
+        "role": "ANAESTHETIST",
+        "start": 0.0,
+        "end": 0.05
+      },
+      {
+        "task_id": "INIT_COUNT_CIRC",
+        "role": "CIRC_NURSE",
+        "start": 0.0,
+        "end": 0.6
+      },
+      {
+        "task_id": "INIT_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 0.0,
+        "end": 0.6
+      },
+      {
+        "task_id": "NEONATAL_READY",
+        "role": "NEONATAL_TEAM",
+        "start": 0.0,
+        "end": 0.4
+      },
+      {
+        "task_id": "SCRUB",
+        "role": "SURGEON",
+        "start": 0.0,
+        "end": 0.8
+      },
+      {
+        "task_id": "TRANSFER",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.0,
+        "end": 0.9
+      },
+      {
+        "task_id": "BLOOD_READY",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 0.05,
+        "end": 0.25
+      },
+      {
+        "task_id": "PRE_HANDOVER_RECV",
+        "role": "ANAES_ASSISTANT",
+        "start": 0.25,
+        "end": 0.5
+      },
+      {
+        "task_id": "PRE_HANDOVER_SEND",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 0.25,
+        "end": 0.5
+      },
+      {
+        "task_id": "DELTA_RECHECK",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "POSITIONING",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "SIGNIN_ANAES",
+        "role": "ANAES_ASSISTANT",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "SIGNIN_COORD",
+        "role": "CIRC_NURSE",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "INDUCTION",
+        "role": "ANAESTHETIST",
+        "start": 1.0,
+        "end": 1.5
+      },
+      {
+        "task_id": "WARMING",
+        "role": "ANAES_ASSISTANT",
+        "start": 1.1,
+        "end": 1.3
+      },
+      {
+        "task_id": "ABX_ALLERGY_CHECK",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 1.2,
+        "end": 1.25
+      },
+      {
+        "task_id": "ABX_ADMIN",
+        "role": "ANAES_ASSISTANT",
+        "start": 1.4,
+        "end": 1.5
+      },
+      {
+        "task_id": "ANAES_CONTINUOUS_CARE",
+        "role": "ANAESTHETIST",
+        "start": 1.5,
+        "end": 2.6
+      },
+      {
+        "task_id": "SKIN_PREP_DRAPE",
+        "role": "SURGEON",
+        "start": 1.5,
+        "end": 1.6
+      },
+      {
+        "task_id": "DELIVERY",
+        "role": "SURGEON",
+        "start": 1.6,
+        "end": 2.0
+      },
+      {
+        "task_id": "FINAL_COUNT_CIRC",
+        "role": "CIRC_NURSE",
+        "start": 2.0,
+        "end": 2.3
+      },
+      {
+        "task_id": "FINAL_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 2.0,
+        "end": 2.3
+      },
+      {
+        "task_id": "CLOSURE",
+        "role": "SURGEON",
+        "start": 2.3,
+        "end": 2.6
+      },
+      {
+        "task_id": "DEBRIEF_VTE",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 2.6,
+        "end": 2.75
+      }
+    ],
+    "attention_vs_p1": {
+      "common_horizon_start": 0.0,
+      "common_horizon_end": 4.45,
+      "p1_available_person_time": 40.05,
+      "p1_used_person_time": 4.8,
+      "p1_unused_qualified_capacity": 35.25,
+      "p4_available_person_time": 40.05,
+      "p4_used_person_time": 7.95,
+      "p4_unused_qualified_capacity": 32.1,
+      "delta_used_person_time": 3.15,
+      "delta_unused_qualified_capacity": -3.15,
+      "p1_pre_induction_reserve": 8.0,
+      "p4_pre_induction_reserve": 5.0,
+      "delta_pre_induction_reserve": -3.0,
+      "p1_pre_incision_reserve": 7.0,
+      "p4_pre_incision_reserve": 7.0,
+      "delta_pre_incision_reserve": 0.0,
+      "p4_pre_decision_used": 0.0,
+      "p4_ddi_window_used": 6.3,
+      "p4_post_birth_used": 1.65,
+      "role_unused_delta": {
+        "TRANSPORT_ESCORT": 0.0,
+        "SURGEON": -0.8,
+        "SCRUB_NURSE": -0.6,
+        "CIRC_NURSE": -1.0,
+        "ANAESTHETIST": -0.05,
+        "ANAES_ASSISTANT": -0.45,
+        "MIDWIFE_COORDINATOR": -0.6,
+        "NEONATAL_TEAM": 0.0,
+        "RADIOLOGY_TECH": 0.35
+      },
+      "matched_reserve_regime": "ZERO_DELAY_RESERVE_LOSS"
+    }
+  },
+  "PAR_DAY_READY_SUDDEN_EQRES_d5": {
+    "archetype": "ARCH_P1_MINIMAL_CRASH",
+    "comparability_class": "COMPARABLE_FEASIBLE",
+    "p1_status": "OPTIMAL",
+    "p1_t_incision": 1.6,
+    "p1_t_delivery": 2.0,
+    "p1_violations": [],
+    "p1_schedule": [
+      {
+        "task_id": "BLOOD_READY",
+        "role": "ANAES_ASSISTANT",
+        "start": 0.0,
+        "end": 0.2
+      },
+      {
+        "task_id": "NEONATAL_READY",
+        "role": "NEONATAL_TEAM",
+        "start": 0.0,
+        "end": 0.4
+      },
+      {
+        "task_id": "TRANSFER",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.0,
+        "end": 0.9
+      },
+      {
+        "task_id": "POSITIONING",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "INDUCTION",
+        "role": "ANAESTHETIST",
+        "start": 1.0,
+        "end": 1.5
+      },
+      {
+        "task_id": "ANAES_CONTINUOUS_CARE",
+        "role": "ANAESTHETIST",
+        "start": 1.5,
+        "end": 2.6
+      },
+      {
+        "task_id": "SKIN_PREP_DRAPE",
+        "role": "SURGEON",
+        "start": 1.5,
+        "end": 1.6
+      },
+      {
+        "task_id": "DELIVERY",
+        "role": "SURGEON",
+        "start": 1.6,
+        "end": 2.0
+      },
+      {
+        "task_id": "FINAL_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 2.0,
+        "end": 2.3
+      },
+      {
+        "task_id": "CLOSURE",
+        "role": "SURGEON",
+        "start": 2.3,
+        "end": 2.6
+      },
+      {
+        "task_id": "DEBRIEF_VTE",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 2.6,
+        "end": 2.75
+      },
+      {
+        "task_id": "RADIOGRAPH_FALLBACK",
+        "role": "RADIOLOGY_TECH",
+        "start": 4.1,
+        "end": 4.45
+      }
+    ],
+    "p4_status": "OPTIMAL",
+    "p4_t_incision": 1.65,
+    "p4_t_delivery": 2.05,
+    "p4_delta_ddi": 0.05,
+    "p4_recovered_count": 7,
+    "p4_denominator_count": 7,
+    "p4_recovered_functions": [
+      "F01",
+      "F03",
+      "F04",
+      "F05",
+      "F06",
+      "F11",
+      "F14"
+    ],
+    "p4_objective_bound": 7.0,
+    "p4_mip_gap": 0.0,
+    "p4_grid_resolution": 0.05,
+    "p4_violations": [],
+    "p4_schedule": [
+      {
+        "task_id": "INIT_COUNT_CIRC",
+        "role": "CIRC_NURSE",
+        "start": 0.0,
+        "end": 0.6
+      },
+      {
+        "task_id": "INIT_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 0.0,
+        "end": 0.6
+      },
+      {
+        "task_id": "NEONATAL_READY",
+        "role": "NEONATAL_TEAM",
+        "start": 0.0,
+        "end": 0.4
+      },
+      {
+        "task_id": "SCRUB",
+        "role": "SURGEON",
+        "start": 0.0,
+        "end": 0.8
+      },
+      {
+        "task_id": "TRANSFER",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.0,
+        "end": 0.9
+      },
+      {
+        "task_id": "BLOOD_READY",
+        "role": "ANAES_ASSISTANT",
+        "start": 0.05,
+        "end": 0.25
+      },
+      {
+        "task_id": "ABX_PREP",
+        "role": "ANAES_ASSISTANT",
+        "start": 0.6,
+        "end": 0.65
+      },
+      {
+        "task_id": "PRE_HANDOVER_RECV",
+        "role": "CIRC_NURSE",
+        "start": 0.6,
+        "end": 0.85
+      },
+      {
+        "task_id": "PRE_HANDOVER_SEND",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 0.6,
+        "end": 0.85
+      },
+      {
+        "task_id": "DELTA_RECHECK",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "POSITIONING",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "SIGNIN_ANAES",
+        "role": "ANAES_ASSISTANT",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "SIGNIN_COORD",
+        "role": "CIRC_NURSE",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "INDUCTION",
+        "role": "ANAESTHETIST",
+        "start": 1.0,
+        "end": 1.5
+      },
+      {
+        "task_id": "WARMING",
+        "role": "CIRC_NURSE",
+        "start": 1.05,
+        "end": 1.25
+      },
+      {
+        "task_id": "ABX_ALLERGY_CHECK",
+        "role": "ANAES_ASSISTANT",
+        "start": 1.45,
+        "end": 1.5
+      },
+      {
+        "task_id": "ABX_ADMIN",
+        "role": "ANAES_ASSISTANT",
+        "start": 1.5,
+        "end": 1.6
+      },
+      {
+        "task_id": "ANAES_CONTINUOUS_CARE",
+        "role": "ANAESTHETIST",
+        "start": 1.5,
+        "end": 2.65
+      },
+      {
+        "task_id": "SKIN_PREP_DRAPE",
+        "role": "SURGEON",
+        "start": 1.5,
+        "end": 1.6
+      },
+      {
+        "task_id": "TIMEOUT_ANAES",
+        "role": "ANAESTHETIST",
+        "start": 1.6,
+        "end": 1.65
+      },
+      {
+        "task_id": "TIMEOUT_COORD",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 1.6,
+        "end": 1.65
+      },
+      {
+        "task_id": "TIMEOUT_SURG",
+        "role": "SURGEON",
+        "start": 1.6,
+        "end": 1.65
+      },
+      {
+        "task_id": "DELIVERY",
+        "role": "SURGEON",
+        "start": 1.65,
+        "end": 2.05
+      },
+      {
+        "task_id": "FINAL_COUNT_CIRC",
+        "role": "CIRC_NURSE",
+        "start": 2.05,
+        "end": 2.35
+      },
+      {
+        "task_id": "FINAL_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 2.05,
+        "end": 2.35
+      },
+      {
+        "task_id": "CLOSURE",
+        "role": "SURGEON",
+        "start": 2.35,
+        "end": 2.65
+      },
+      {
+        "task_id": "DEBRIEF_VTE",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 2.65,
+        "end": 2.8
+      }
+    ],
+    "attention_vs_p1": {
+      "common_horizon_start": 0.0,
+      "common_horizon_end": 4.45,
+      "p1_available_person_time": 40.05,
+      "p1_used_person_time": 4.8,
+      "p1_unused_qualified_capacity": 35.25,
+      "p4_available_person_time": 40.05,
+      "p4_used_person_time": 8.1,
+      "p4_unused_qualified_capacity": 31.95,
+      "delta_used_person_time": 3.3,
+      "delta_unused_qualified_capacity": -3.3,
+      "p1_pre_induction_reserve": 8.0,
+      "p4_pre_induction_reserve": 5.0,
+      "delta_pre_induction_reserve": -3.0,
+      "p1_pre_incision_reserve": 7.0,
+      "p4_pre_incision_reserve": 6.0,
+      "delta_pre_incision_reserve": -1.0,
+      "p4_pre_decision_used": 0.0,
+      "p4_ddi_window_used": 6.45,
+      "p4_post_birth_used": 1.65,
+      "role_unused_delta": {
+        "TRANSPORT_ESCORT": 0.0,
+        "SURGEON": -0.85,
+        "SCRUB_NURSE": -0.6,
+        "CIRC_NURSE": -1.45,
+        "ANAESTHETIST": -0.05,
+        "ANAES_ASSISTANT": -0.3,
+        "MIDWIFE_COORDINATOR": -0.4,
+        "NEONATAL_TEAM": 0.0,
+        "RADIOLOGY_TECH": 0.35
+      },
+      "matched_reserve_regime": "DELAY_PRODUCING"
+    }
+  },
+  "PAR_OFFHOURS_LEAN_SUDDEN_EQRES_d0": {
+    "archetype": "ARCH_P1_MINIMAL_CRASH",
+    "comparability_class": "COMPARABLE_FEASIBLE",
+    "p1_status": "OPTIMAL",
+    "p1_t_incision": 1.6,
+    "p1_t_delivery": 2.0,
+    "p1_violations": [],
+    "p1_schedule": [
+      {
+        "task_id": "BLOOD_READY",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 0.0,
+        "end": 0.2
+      },
+      {
+        "task_id": "NEONATAL_READY",
+        "role": "NEONATAL_TEAM",
+        "start": 0.0,
+        "end": 0.4
+      },
+      {
+        "task_id": "TRANSFER",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.0,
+        "end": 0.9
+      },
+      {
+        "task_id": "POSITIONING",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "INDUCTION",
+        "role": "ANAESTHETIST",
+        "start": 1.0,
+        "end": 1.5
+      },
+      {
+        "task_id": "ANAES_CONTINUOUS_CARE",
+        "role": "ANAESTHETIST",
+        "start": 1.5,
+        "end": 2.6
+      },
+      {
+        "task_id": "SKIN_PREP_DRAPE",
+        "role": "SURGEON",
+        "start": 1.5,
+        "end": 1.6
+      },
+      {
+        "task_id": "DELIVERY",
+        "role": "SURGEON",
+        "start": 1.6,
+        "end": 2.0
+      },
+      {
+        "task_id": "FINAL_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 2.0,
+        "end": 2.3
+      },
+      {
+        "task_id": "CLOSURE",
+        "role": "SURGEON",
+        "start": 2.3,
+        "end": 2.6
+      },
+      {
+        "task_id": "DEBRIEF_VTE",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 2.6,
+        "end": 2.75
+      },
+      {
+        "task_id": "RADIOGRAPH_FALLBACK",
+        "role": "RADIOLOGY_TECH",
+        "start": 3.95,
+        "end": 4.3
+      }
+    ],
+    "p4_status": "OPTIMAL",
+    "p4_t_incision": 1.6,
+    "p4_t_delivery": 2.0,
+    "p4_delta_ddi": 0.0,
+    "p4_recovered_count": 2,
+    "p4_denominator_count": 7,
+    "p4_recovered_functions": [
+      "F03",
+      "F04"
+    ],
+    "p4_objective_bound": 2.0,
+    "p4_mip_gap": 0.0,
+    "p4_grid_resolution": 0.05,
+    "p4_violations": [],
+    "p4_schedule": [
+      {
+        "task_id": "NEONATAL_READY",
+        "role": "NEONATAL_TEAM",
+        "start": 0.0,
+        "end": 0.4
+      },
+      {
+        "task_id": "SCRUB",
+        "role": "SURGEON",
+        "start": 0.0,
+        "end": 0.8
+      },
+      {
+        "task_id": "TRANSFER",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.0,
+        "end": 0.9
+      },
+      {
+        "task_id": "BLOOD_READY",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 0.05,
+        "end": 0.25
+      },
+      {
+        "task_id": "POSITIONING",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "SIGNIN_ANAES",
+        "role": "ANAESTHETIST",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "SIGNIN_COORD",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "INDUCTION",
+        "role": "ANAESTHETIST",
+        "start": 1.0,
+        "end": 1.5
+      },
+      {
+        "task_id": "ANAES_CONTINUOUS_CARE",
+        "role": "ANAESTHETIST",
+        "start": 1.5,
+        "end": 2.6
+      },
+      {
+        "task_id": "SKIN_PREP_DRAPE",
+        "role": "SURGEON",
+        "start": 1.5,
+        "end": 1.6
+      },
+      {
+        "task_id": "DELIVERY",
+        "role": "SURGEON",
+        "start": 1.6,
+        "end": 2.0
+      },
+      {
+        "task_id": "FINAL_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 2.0,
+        "end": 2.3
+      },
+      {
+        "task_id": "CLOSURE",
+        "role": "SURGEON",
+        "start": 2.3,
+        "end": 2.6
+      },
+      {
+        "task_id": "DEBRIEF_VTE",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 2.6,
+        "end": 2.75
+      },
+      {
+        "task_id": "RADIOGRAPH_FALLBACK",
+        "role": "RADIOLOGY_TECH",
+        "start": 2.9,
+        "end": 3.25
+      }
+    ],
+    "attention_vs_p1": {
+      "common_horizon_start": 0.0,
+      "common_horizon_end": 4.3,
+      "p1_available_person_time": 30.1,
+      "p1_used_person_time": 4.8,
+      "p1_unused_qualified_capacity": 25.3,
+      "p4_available_person_time": 30.1,
+      "p4_used_person_time": 5.8,
+      "p4_unused_qualified_capacity": 24.3,
+      "delta_used_person_time": 1.0,
+      "delta_unused_qualified_capacity": -1.0,
+      "p1_pre_induction_reserve": 6.0,
+      "p4_pre_induction_reserve": 4.0,
+      "delta_pre_induction_reserve": -2.0,
+      "p1_pre_incision_reserve": 5.0,
+      "p4_pre_incision_reserve": 5.0,
+      "delta_pre_incision_reserve": 0.0,
+      "p4_pre_decision_used": 0.0,
+      "p4_ddi_window_used": 4.1,
+      "p4_post_birth_used": 1.7,
+      "role_unused_delta": {
+        "TRANSPORT_ESCORT": 0.0,
+        "SURGEON": -0.8,
+        "SCRUB_NURSE": 0.0,
+        "CIRC_NURSE": 0.0,
+        "ANAESTHETIST": -0.1,
+        "ANAES_ASSISTANT": 0.0,
+        "MIDWIFE_COORDINATOR": -0.1,
+        "NEONATAL_TEAM": 0.0,
+        "RADIOLOGY_TECH": 0.0
+      },
+      "matched_reserve_regime": "ZERO_DELAY_RESERVE_LOSS"
+    }
+  },
+  "PAR_OFFHOURS_LEAN_SUDDEN_EQRES_d5": {
+    "archetype": "ARCH_P1_MINIMAL_CRASH",
+    "comparability_class": "COMPARABLE_FEASIBLE",
+    "p1_status": "OPTIMAL",
+    "p1_t_incision": 1.6,
+    "p1_t_delivery": 2.0,
+    "p1_violations": [],
+    "p1_schedule": [
+      {
+        "task_id": "BLOOD_READY",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 0.0,
+        "end": 0.2
+      },
+      {
+        "task_id": "NEONATAL_READY",
+        "role": "NEONATAL_TEAM",
+        "start": 0.0,
+        "end": 0.4
+      },
+      {
+        "task_id": "TRANSFER",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.0,
+        "end": 0.9
+      },
+      {
+        "task_id": "POSITIONING",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "INDUCTION",
+        "role": "ANAESTHETIST",
+        "start": 1.0,
+        "end": 1.5
+      },
+      {
+        "task_id": "ANAES_CONTINUOUS_CARE",
+        "role": "ANAESTHETIST",
+        "start": 1.5,
+        "end": 2.6
+      },
+      {
+        "task_id": "SKIN_PREP_DRAPE",
+        "role": "SURGEON",
+        "start": 1.5,
+        "end": 1.6
+      },
+      {
+        "task_id": "DELIVERY",
+        "role": "SURGEON",
+        "start": 1.6,
+        "end": 2.0
+      },
+      {
+        "task_id": "FINAL_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 2.0,
+        "end": 2.3
+      },
+      {
+        "task_id": "CLOSURE",
+        "role": "SURGEON",
+        "start": 2.3,
+        "end": 2.6
+      },
+      {
+        "task_id": "DEBRIEF_VTE",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 2.6,
+        "end": 2.75
+      },
+      {
+        "task_id": "RADIOGRAPH_FALLBACK",
+        "role": "RADIOLOGY_TECH",
+        "start": 3.95,
+        "end": 4.3
+      }
+    ],
+    "p4_status": "OPTIMAL",
+    "p4_t_incision": 1.65,
+    "p4_t_delivery": 2.05,
+    "p4_delta_ddi": 0.05,
+    "p4_recovered_count": 3,
+    "p4_denominator_count": 7,
+    "p4_recovered_functions": [
+      "F03",
+      "F04",
+      "F05"
+    ],
+    "p4_objective_bound": 3.0,
+    "p4_mip_gap": 0.0,
+    "p4_grid_resolution": 0.05,
+    "p4_violations": [],
+    "p4_schedule": [
+      {
+        "task_id": "NEONATAL_READY",
+        "role": "NEONATAL_TEAM",
+        "start": 0.0,
+        "end": 0.4
+      },
+      {
+        "task_id": "TRANSFER",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.0,
+        "end": 0.9
+      },
+      {
+        "task_id": "BLOOD_READY",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 0.05,
+        "end": 0.25
+      },
+      {
+        "task_id": "SCRUB",
+        "role": "SURGEON",
+        "start": 0.7,
+        "end": 1.5
+      },
+      {
+        "task_id": "POSITIONING",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "SIGNIN_ANAES",
+        "role": "ANAESTHETIST",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "SIGNIN_COORD",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "INDUCTION",
+        "role": "ANAESTHETIST",
+        "start": 1.0,
+        "end": 1.5
+      },
+      {
+        "task_id": "ANAES_CONTINUOUS_CARE",
+        "role": "ANAESTHETIST",
+        "start": 1.5,
+        "end": 2.65
+      },
+      {
+        "task_id": "SKIN_PREP_DRAPE",
+        "role": "SURGEON",
+        "start": 1.5,
+        "end": 1.6
+      },
+      {
+        "task_id": "TIMEOUT_ANAES",
+        "role": "ANAESTHETIST",
+        "start": 1.6,
+        "end": 1.65
+      },
+      {
+        "task_id": "TIMEOUT_COORD",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 1.6,
+        "end": 1.65
+      },
+      {
+        "task_id": "TIMEOUT_SURG",
+        "role": "SURGEON",
+        "start": 1.6,
+        "end": 1.65
+      },
+      {
+        "task_id": "DELIVERY",
+        "role": "SURGEON",
+        "start": 1.65,
+        "end": 2.05
+      },
+      {
+        "task_id": "FINAL_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 2.05,
+        "end": 2.35
+      },
+      {
+        "task_id": "CLOSURE",
+        "role": "SURGEON",
+        "start": 2.35,
+        "end": 2.65
+      },
+      {
+        "task_id": "DEBRIEF_VTE",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 2.65,
+        "end": 2.8
+      },
+      {
+        "task_id": "RADIOGRAPH_FALLBACK",
+        "role": "RADIOLOGY_TECH",
+        "start": 2.95,
+        "end": 3.3
+      }
+    ],
+    "attention_vs_p1": {
+      "common_horizon_start": 0.0,
+      "common_horizon_end": 4.3,
+      "p1_available_person_time": 30.1,
+      "p1_used_person_time": 4.8,
+      "p1_unused_qualified_capacity": 25.3,
+      "p4_available_person_time": 30.1,
+      "p4_used_person_time": 5.95,
+      "p4_unused_qualified_capacity": 24.15,
+      "delta_used_person_time": 1.15,
+      "delta_unused_qualified_capacity": -1.15,
+      "p1_pre_induction_reserve": 6.0,
+      "p4_pre_induction_reserve": 3.0,
+      "delta_pre_induction_reserve": -3.0,
+      "p1_pre_incision_reserve": 5.0,
+      "p4_pre_incision_reserve": 4.0,
+      "delta_pre_incision_reserve": -1.0,
+      "p4_pre_decision_used": 0.0,
+      "p4_ddi_window_used": 4.25,
+      "p4_post_birth_used": 1.7,
+      "role_unused_delta": {
+        "TRANSPORT_ESCORT": 0.0,
+        "SURGEON": -0.85,
+        "SCRUB_NURSE": 0.0,
+        "CIRC_NURSE": 0.0,
+        "ANAESTHETIST": -0.15,
+        "ANAES_ASSISTANT": 0.0,
+        "MIDWIFE_COORDINATOR": -0.15,
+        "NEONATAL_TEAM": 0.0,
+        "RADIOLOGY_TECH": 0.0
+      },
+      "matched_reserve_regime": "DELAY_PRODUCING"
+    }
+  },
+  "PAR_SURGEON_LOCKED_SUDDEN_EQRES_d0": {
+    "archetype": "ARCH_P1_MINIMAL_CRASH",
+    "comparability_class": "COMPARABLE_FEASIBLE",
+    "p1_status": "OPTIMAL",
+    "p1_t_incision": 1.6,
+    "p1_t_delivery": 2.0,
+    "p1_violations": [],
+    "p1_schedule": [
+      {
+        "task_id": "BLOOD_READY",
+        "role": "ANAES_ASSISTANT",
+        "start": 0.0,
+        "end": 0.2
+      },
+      {
+        "task_id": "NEONATAL_READY",
+        "role": "NEONATAL_TEAM",
+        "start": 0.0,
+        "end": 0.4
+      },
+      {
+        "task_id": "TRANSFER",
+        "role": "SURGEON",
+        "start": 0.0,
+        "end": 0.9
+      },
+      {
+        "task_id": "POSITIONING",
+        "role": "SURGEON",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "INDUCTION",
+        "role": "ANAESTHETIST",
+        "start": 1.0,
+        "end": 1.5
+      },
+      {
+        "task_id": "ANAES_CONTINUOUS_CARE",
+        "role": "ANAESTHETIST",
+        "start": 1.5,
+        "end": 2.6
+      },
+      {
+        "task_id": "SKIN_PREP_DRAPE",
+        "role": "SURGEON",
+        "start": 1.5,
+        "end": 1.6
+      },
+      {
+        "task_id": "DELIVERY",
+        "role": "SURGEON",
+        "start": 1.6,
+        "end": 2.0
+      },
+      {
+        "task_id": "FINAL_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 2.0,
+        "end": 2.3
+      },
+      {
+        "task_id": "CLOSURE",
+        "role": "SURGEON",
+        "start": 2.3,
+        "end": 2.6
+      },
+      {
+        "task_id": "DEBRIEF_VTE",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 2.6,
+        "end": 2.75
+      },
+      {
+        "task_id": "RADIOGRAPH_FALLBACK",
+        "role": "RADIOLOGY_TECH",
+        "start": 3.95,
+        "end": 4.3
+      }
+    ],
+    "p4_status": "OPTIMAL",
+    "p4_t_incision": 1.6,
+    "p4_t_delivery": 2.0,
+    "p4_delta_ddi": 0.0,
+    "p4_recovered_count": 5,
+    "p4_denominator_count": 7,
+    "p4_recovered_functions": [
+      "F01",
+      "F04",
+      "F06",
+      "F11",
+      "F14"
+    ],
+    "p4_objective_bound": 5.0,
+    "p4_mip_gap": 0.0,
+    "p4_grid_resolution": 0.05,
+    "p4_violations": [],
+    "p4_schedule": [
+      {
+        "task_id": "INIT_COUNT_CIRC",
+        "role": "CIRC_NURSE",
+        "start": 0.0,
+        "end": 0.6
+      },
+      {
+        "task_id": "INIT_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 0.0,
+        "end": 0.6
+      },
+      {
+        "task_id": "NEONATAL_READY",
+        "role": "NEONATAL_TEAM",
+        "start": 0.0,
+        "end": 0.4
+      },
+      {
+        "task_id": "TRANSFER",
+        "role": "SURGEON",
+        "start": 0.0,
+        "end": 0.9
+      },
+      {
+        "task_id": "BLOOD_READY",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 0.05,
+        "end": 0.25
+      },
+      {
+        "task_id": "ABX_PREP",
+        "role": "ANAES_ASSISTANT",
+        "start": 0.1,
+        "end": 0.15
+      },
+      {
+        "task_id": "PRE_HANDOVER_RECV",
+        "role": "ANAES_ASSISTANT",
+        "start": 0.25,
+        "end": 0.5
+      },
+      {
+        "task_id": "PRE_HANDOVER_SEND",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 0.25,
+        "end": 0.5
+      },
+      {
+        "task_id": "DELTA_RECHECK",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "POSITIONING",
+        "role": "SURGEON",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "SIGNIN_ANAES",
+        "role": "ANAES_ASSISTANT",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "SIGNIN_COORD",
+        "role": "CIRC_NURSE",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "INDUCTION",
+        "role": "ANAESTHETIST",
+        "start": 1.0,
+        "end": 1.5
+      },
+      {
+        "task_id": "ABX_ALLERGY_CHECK",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 1.05,
+        "end": 1.1
+      },
+      {
+        "task_id": "WARMING",
+        "role": "CIRC_NURSE",
+        "start": 1.05,
+        "end": 1.25
+      },
+      {
+        "task_id": "ABX_ADMIN",
+        "role": "ANAES_ASSISTANT",
+        "start": 1.45,
+        "end": 1.55
+      },
+      {
+        "task_id": "ANAES_CONTINUOUS_CARE",
+        "role": "ANAESTHETIST",
+        "start": 1.5,
+        "end": 2.6
+      },
+      {
+        "task_id": "SKIN_PREP_DRAPE",
+        "role": "SURGEON",
+        "start": 1.5,
+        "end": 1.6
+      },
+      {
+        "task_id": "DELIVERY",
+        "role": "SURGEON",
+        "start": 1.6,
+        "end": 2.0
+      },
+      {
+        "task_id": "FINAL_COUNT_CIRC",
+        "role": "CIRC_NURSE",
+        "start": 2.0,
+        "end": 2.3
+      },
+      {
+        "task_id": "FINAL_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 2.0,
+        "end": 2.3
+      },
+      {
+        "task_id": "CLOSURE",
+        "role": "SURGEON",
+        "start": 2.3,
+        "end": 2.6
+      },
+      {
+        "task_id": "DEBRIEF_VTE",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 2.6,
+        "end": 2.75
+      }
+    ],
+    "attention_vs_p1": {
+      "common_horizon_start": 0.0,
+      "common_horizon_end": 4.3,
+      "p1_available_person_time": 34.4,
+      "p1_used_person_time": 4.8,
+      "p1_unused_qualified_capacity": 29.6,
+      "p4_available_person_time": 34.4,
+      "p4_used_person_time": 7.15,
+      "p4_unused_qualified_capacity": 27.25,
+      "delta_used_person_time": 2.35,
+      "delta_unused_qualified_capacity": -2.35,
+      "p1_pre_induction_reserve": 7.0,
+      "p4_pre_induction_reserve": 4.0,
+      "delta_pre_induction_reserve": -3.0,
+      "p1_pre_incision_reserve": 6.0,
+      "p4_pre_incision_reserve": 6.0,
+      "delta_pre_incision_reserve": 0.0,
+      "p4_pre_decision_used": 0.0,
+      "p4_ddi_window_used": 5.5,
+      "p4_post_birth_used": 1.65,
+      "role_unused_delta": {
+        "TRANSPORT_ESCORT": 0.0,
+        "SURGEON": 0.0,
+        "SCRUB_NURSE": -0.6,
+        "CIRC_NURSE": -1.2,
+        "ANAESTHETIST": 0.0,
+        "ANAES_ASSISTANT": -0.3,
+        "MIDWIFE_COORDINATOR": -0.6,
+        "NEONATAL_TEAM": 0.0,
+        "RADIOLOGY_TECH": 0.35
+      },
+      "matched_reserve_regime": "ZERO_DELAY_RESERVE_LOSS"
+    }
+  },
+  "PAR_SURGEON_LOCKED_SUDDEN_EQRES_d5": {
+    "archetype": "ARCH_P1_MINIMAL_CRASH",
+    "comparability_class": "COMPARABLE_FEASIBLE",
+    "p1_status": "OPTIMAL",
+    "p1_t_incision": 1.6,
+    "p1_t_delivery": 2.0,
+    "p1_violations": [],
+    "p1_schedule": [
+      {
+        "task_id": "BLOOD_READY",
+        "role": "ANAES_ASSISTANT",
+        "start": 0.0,
+        "end": 0.2
+      },
+      {
+        "task_id": "NEONATAL_READY",
+        "role": "NEONATAL_TEAM",
+        "start": 0.0,
+        "end": 0.4
+      },
+      {
+        "task_id": "TRANSFER",
+        "role": "SURGEON",
+        "start": 0.0,
+        "end": 0.9
+      },
+      {
+        "task_id": "POSITIONING",
+        "role": "SURGEON",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "INDUCTION",
+        "role": "ANAESTHETIST",
+        "start": 1.0,
+        "end": 1.5
+      },
+      {
+        "task_id": "ANAES_CONTINUOUS_CARE",
+        "role": "ANAESTHETIST",
+        "start": 1.5,
+        "end": 2.6
+      },
+      {
+        "task_id": "SKIN_PREP_DRAPE",
+        "role": "SURGEON",
+        "start": 1.5,
+        "end": 1.6
+      },
+      {
+        "task_id": "DELIVERY",
+        "role": "SURGEON",
+        "start": 1.6,
+        "end": 2.0
+      },
+      {
+        "task_id": "FINAL_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 2.0,
+        "end": 2.3
+      },
+      {
+        "task_id": "CLOSURE",
+        "role": "SURGEON",
+        "start": 2.3,
+        "end": 2.6
+      },
+      {
+        "task_id": "DEBRIEF_VTE",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 2.6,
+        "end": 2.75
+      },
+      {
+        "task_id": "RADIOGRAPH_FALLBACK",
+        "role": "RADIOLOGY_TECH",
+        "start": 3.95,
+        "end": 4.3
+      }
+    ],
+    "p4_status": "OPTIMAL",
+    "p4_t_incision": 1.65,
+    "p4_t_delivery": 2.05,
+    "p4_delta_ddi": 0.05,
+    "p4_recovered_count": 6,
+    "p4_denominator_count": 7,
+    "p4_recovered_functions": [
+      "F01",
+      "F04",
+      "F05",
+      "F06",
+      "F11",
+      "F14"
+    ],
+    "p4_objective_bound": 6.0,
+    "p4_mip_gap": 0.0,
+    "p4_grid_resolution": 0.05,
+    "p4_violations": [],
+    "p4_schedule": [
+      {
+        "task_id": "ABX_PREP",
+        "role": "ANAES_ASSISTANT",
+        "start": 0.0,
+        "end": 0.05
+      },
+      {
+        "task_id": "NEONATAL_READY",
+        "role": "NEONATAL_TEAM",
+        "start": 0.0,
+        "end": 0.4
+      },
+      {
+        "task_id": "TRANSFER",
+        "role": "SURGEON",
+        "start": 0.0,
+        "end": 0.9
+      },
+      {
+        "task_id": "BLOOD_READY",
+        "role": "CIRC_NURSE",
+        "start": 0.05,
+        "end": 0.25
+      },
+      {
+        "task_id": "PRE_HANDOVER_RECV",
+        "role": "ANAES_ASSISTANT",
+        "start": 0.05,
+        "end": 0.3
+      },
+      {
+        "task_id": "PRE_HANDOVER_SEND",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 0.05,
+        "end": 0.3
+      },
+      {
+        "task_id": "INIT_COUNT_CIRC",
+        "role": "CIRC_NURSE",
+        "start": 0.3,
+        "end": 0.9
+      },
+      {
+        "task_id": "INIT_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 0.3,
+        "end": 0.9
+      },
+      {
+        "task_id": "DELTA_RECHECK",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "POSITIONING",
+        "role": "SURGEON",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "SIGNIN_ANAES",
+        "role": "ANAES_ASSISTANT",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "SIGNIN_COORD",
+        "role": "CIRC_NURSE",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "INDUCTION",
+        "role": "ANAESTHETIST",
+        "start": 1.0,
+        "end": 1.5
+      },
+      {
+        "task_id": "WARMING",
+        "role": "ANAES_ASSISTANT",
+        "start": 1.2,
+        "end": 1.4
+      },
+      {
+        "task_id": "ABX_ALLERGY_CHECK",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 1.25,
+        "end": 1.3
+      },
+      {
+        "task_id": "ABX_ADMIN",
+        "role": "ANAES_ASSISTANT",
+        "start": 1.5,
+        "end": 1.6
+      },
+      {
+        "task_id": "ANAES_CONTINUOUS_CARE",
+        "role": "ANAESTHETIST",
+        "start": 1.5,
+        "end": 2.65
+      },
+      {
+        "task_id": "SKIN_PREP_DRAPE",
+        "role": "SURGEON",
+        "start": 1.5,
+        "end": 1.6
+      },
+      {
+        "task_id": "TIMEOUT_ANAES",
+        "role": "ANAESTHETIST",
+        "start": 1.6,
+        "end": 1.65
+      },
+      {
+        "task_id": "TIMEOUT_COORD",
+        "role": "CIRC_NURSE",
+        "start": 1.6,
+        "end": 1.65
+      },
+      {
+        "task_id": "TIMEOUT_SURG",
+        "role": "SURGEON",
+        "start": 1.6,
+        "end": 1.65
+      },
+      {
+        "task_id": "DELIVERY",
+        "role": "SURGEON",
+        "start": 1.65,
+        "end": 2.05
+      },
+      {
+        "task_id": "FINAL_COUNT_CIRC",
+        "role": "CIRC_NURSE",
+        "start": 2.05,
+        "end": 2.35
+      },
+      {
+        "task_id": "FINAL_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 2.05,
+        "end": 2.35
+      },
+      {
+        "task_id": "CLOSURE",
+        "role": "SURGEON",
+        "start": 2.35,
+        "end": 2.65
+      },
+      {
+        "task_id": "DEBRIEF_VTE",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 2.65,
+        "end": 2.8
+      }
+    ],
+    "attention_vs_p1": {
+      "common_horizon_start": 0.0,
+      "common_horizon_end": 4.3,
+      "p1_available_person_time": 34.4,
+      "p1_used_person_time": 4.8,
+      "p1_unused_qualified_capacity": 29.6,
+      "p4_available_person_time": 34.4,
+      "p4_used_person_time": 7.3,
+      "p4_unused_qualified_capacity": 27.1,
+      "delta_used_person_time": 2.5,
+      "delta_unused_qualified_capacity": -2.5,
+      "p1_pre_induction_reserve": 7.0,
+      "p4_pre_induction_reserve": 4.0,
+      "delta_pre_induction_reserve": -3.0,
+      "p1_pre_incision_reserve": 6.0,
+      "p4_pre_incision_reserve": 5.0,
+      "delta_pre_incision_reserve": -1.0,
+      "p4_pre_decision_used": 0.0,
+      "p4_ddi_window_used": 5.65,
+      "p4_post_birth_used": 1.65,
+      "role_unused_delta": {
+        "TRANSPORT_ESCORT": 0.0,
+        "SURGEON": -0.05,
+        "SCRUB_NURSE": -0.6,
+        "CIRC_NURSE": -1.25,
+        "ANAESTHETIST": -0.05,
+        "ANAES_ASSISTANT": -0.5,
+        "MIDWIFE_COORDINATOR": -0.4,
+        "NEONATAL_TEAM": 0.0,
+        "RADIOLOGY_TECH": 0.35
+      },
+      "matched_reserve_regime": "DELAY_PRODUCING"
+    }
+  },
+  "PAR_DAY_RESET_SUDDEN_EQRES_d0": {
+    "archetype": "ARCH_P1_MINIMAL_CRASH",
+    "comparability_class": "COMPARABLE_FEASIBLE",
+    "p1_status": "OPTIMAL",
+    "p1_t_incision": 1.6,
+    "p1_t_delivery": 2.0,
+    "p1_violations": [],
+    "p1_schedule": [
+      {
+        "task_id": "BLOOD_READY",
+        "role": "ANAES_ASSISTANT",
+        "start": 0.0,
+        "end": 0.2
+      },
+      {
+        "task_id": "TRANSFER",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.0,
+        "end": 0.9
+      },
+      {
+        "task_id": "NEONATAL_READY",
+        "role": "NEONATAL_TEAM",
+        "start": 0.5,
+        "end": 0.9
+      },
+      {
+        "task_id": "POSITIONING",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "INDUCTION",
+        "role": "ANAESTHETIST",
+        "start": 1.0,
+        "end": 1.5
+      },
+      {
+        "task_id": "ANAES_CONTINUOUS_CARE",
+        "role": "ANAESTHETIST",
+        "start": 1.5,
+        "end": 2.6
+      },
+      {
+        "task_id": "SKIN_PREP_DRAPE",
+        "role": "SURGEON",
+        "start": 1.5,
+        "end": 1.6
+      },
+      {
+        "task_id": "DELIVERY",
+        "role": "SURGEON",
+        "start": 1.6,
+        "end": 2.0
+      },
+      {
+        "task_id": "FINAL_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 2.0,
+        "end": 2.3
+      },
+      {
+        "task_id": "CLOSURE",
+        "role": "SURGEON",
+        "start": 2.3,
+        "end": 2.6
+      },
+      {
+        "task_id": "DEBRIEF_VTE",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 2.6,
+        "end": 2.75
+      },
+      {
+        "task_id": "RADIOGRAPH_FALLBACK",
+        "role": "RADIOLOGY_TECH",
+        "start": 3.85,
+        "end": 4.2
+      }
+    ],
+    "p4_status": "OPTIMAL",
+    "p4_t_incision": 1.6,
+    "p4_t_delivery": 2.0,
+    "p4_delta_ddi": 0.0,
+    "p4_recovered_count": 6,
+    "p4_denominator_count": 7,
+    "p4_recovered_functions": [
+      "F01",
+      "F03",
+      "F04",
+      "F06",
+      "F11",
+      "F14"
+    ],
+    "p4_objective_bound": 6.0,
+    "p4_mip_gap": 0.0,
+    "p4_grid_resolution": 0.05,
+    "p4_violations": [],
+    "p4_schedule": [
+      {
+        "task_id": "SCRUB",
+        "role": "SURGEON",
+        "start": 0.0,
+        "end": 0.8
+      },
+      {
+        "task_id": "TRANSFER",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.0,
+        "end": 0.9
+      },
+      {
+        "task_id": "BLOOD_READY",
+        "role": "ANAES_ASSISTANT",
+        "start": 0.05,
+        "end": 0.25
+      },
+      {
+        "task_id": "ABX_PREP",
+        "role": "CIRC_NURSE",
+        "start": 0.1,
+        "end": 0.15
+      },
+      {
+        "task_id": "PRE_HANDOVER_RECV",
+        "role": "CIRC_NURSE",
+        "start": 0.15,
+        "end": 0.4
+      },
+      {
+        "task_id": "PRE_HANDOVER_SEND",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 0.15,
+        "end": 0.4
+      },
+      {
+        "task_id": "NEONATAL_READY",
+        "role": "NEONATAL_TEAM",
+        "start": 0.5,
+        "end": 0.9
+      },
+      {
+        "task_id": "DELTA_RECHECK",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "POSITIONING",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "SIGNIN_ANAES",
+        "role": "ANAES_ASSISTANT",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "SIGNIN_COORD",
+        "role": "CIRC_NURSE",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "INDUCTION",
+        "role": "ANAESTHETIST",
+        "start": 1.0,
+        "end": 1.5
+      },
+      {
+        "task_id": "INIT_COUNT_CIRC",
+        "role": "CIRC_NURSE",
+        "start": 1.0,
+        "end": 1.6
+      },
+      {
+        "task_id": "INIT_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 1.0,
+        "end": 1.6
+      },
+      {
+        "task_id": "WARMING",
+        "role": "ANAES_ASSISTANT",
+        "start": 1.05,
+        "end": 1.25
+      },
+      {
+        "task_id": "ABX_ALLERGY_CHECK",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 1.2,
+        "end": 1.25
+      },
+      {
+        "task_id": "ABX_ADMIN",
+        "role": "ANAES_ASSISTANT",
+        "start": 1.4,
+        "end": 1.5
+      },
+      {
+        "task_id": "ANAES_CONTINUOUS_CARE",
+        "role": "ANAESTHETIST",
+        "start": 1.5,
+        "end": 2.6
+      },
+      {
+        "task_id": "SKIN_PREP_DRAPE",
+        "role": "SURGEON",
+        "start": 1.5,
+        "end": 1.6
+      },
+      {
+        "task_id": "DELIVERY",
+        "role": "SURGEON",
+        "start": 1.6,
+        "end": 2.0
+      },
+      {
+        "task_id": "FINAL_COUNT_CIRC",
+        "role": "CIRC_NURSE",
+        "start": 2.0,
+        "end": 2.3
+      },
+      {
+        "task_id": "FINAL_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 2.0,
+        "end": 2.3
+      },
+      {
+        "task_id": "CLOSURE",
+        "role": "SURGEON",
+        "start": 2.3,
+        "end": 2.6
+      },
+      {
+        "task_id": "DEBRIEF_VTE",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 2.6,
+        "end": 2.75
+      }
+    ],
+    "attention_vs_p1": {
+      "common_horizon_start": 0.0,
+      "common_horizon_end": 4.2,
+      "p1_available_person_time": 37.8,
+      "p1_used_person_time": 4.8,
+      "p1_unused_qualified_capacity": 33.0,
+      "p4_available_person_time": 37.8,
+      "p4_used_person_time": 7.95,
+      "p4_unused_qualified_capacity": 29.85,
+      "delta_used_person_time": 3.15,
+      "delta_unused_qualified_capacity": -3.15,
+      "p1_pre_induction_reserve": 8.0,
+      "p4_pre_induction_reserve": 5.0,
+      "delta_pre_induction_reserve": -3.0,
+      "p1_pre_incision_reserve": 7.0,
+      "p4_pre_incision_reserve": 5.0,
+      "delta_pre_incision_reserve": -2.0,
+      "p4_pre_decision_used": 0.0,
+      "p4_ddi_window_used": 6.3,
+      "p4_post_birth_used": 1.65,
+      "role_unused_delta": {
+        "TRANSPORT_ESCORT": 0.0,
+        "SURGEON": -0.8,
+        "SCRUB_NURSE": -0.6,
+        "CIRC_NURSE": -1.3,
+        "ANAESTHETIST": 0.0,
+        "ANAES_ASSISTANT": -0.4,
+        "MIDWIFE_COORDINATOR": -0.4,
+        "NEONATAL_TEAM": 0.0,
+        "RADIOLOGY_TECH": 0.35
+      },
+      "matched_reserve_regime": "ZERO_DELAY_RESERVE_LOSS"
+    }
+  },
+  "PAR_DAY_RESET_SUDDEN_EQRES_d5": {
+    "archetype": "ARCH_P1_MINIMAL_CRASH",
+    "comparability_class": "COMPARABLE_FEASIBLE",
+    "p1_status": "OPTIMAL",
+    "p1_t_incision": 1.6,
+    "p1_t_delivery": 2.0,
+    "p1_violations": [],
+    "p1_schedule": [
+      {
+        "task_id": "BLOOD_READY",
+        "role": "ANAES_ASSISTANT",
+        "start": 0.0,
+        "end": 0.2
+      },
+      {
+        "task_id": "TRANSFER",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.0,
+        "end": 0.9
+      },
+      {
+        "task_id": "NEONATAL_READY",
+        "role": "NEONATAL_TEAM",
+        "start": 0.5,
+        "end": 0.9
+      },
+      {
+        "task_id": "POSITIONING",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "INDUCTION",
+        "role": "ANAESTHETIST",
+        "start": 1.0,
+        "end": 1.5
+      },
+      {
+        "task_id": "ANAES_CONTINUOUS_CARE",
+        "role": "ANAESTHETIST",
+        "start": 1.5,
+        "end": 2.6
+      },
+      {
+        "task_id": "SKIN_PREP_DRAPE",
+        "role": "SURGEON",
+        "start": 1.5,
+        "end": 1.6
+      },
+      {
+        "task_id": "DELIVERY",
+        "role": "SURGEON",
+        "start": 1.6,
+        "end": 2.0
+      },
+      {
+        "task_id": "FINAL_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 2.0,
+        "end": 2.3
+      },
+      {
+        "task_id": "CLOSURE",
+        "role": "SURGEON",
+        "start": 2.3,
+        "end": 2.6
+      },
+      {
+        "task_id": "DEBRIEF_VTE",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 2.6,
+        "end": 2.75
+      },
+      {
+        "task_id": "RADIOGRAPH_FALLBACK",
+        "role": "RADIOLOGY_TECH",
+        "start": 3.85,
+        "end": 4.2
+      }
+    ],
+    "p4_status": "OPTIMAL",
+    "p4_t_incision": 1.65,
+    "p4_t_delivery": 2.05,
+    "p4_delta_ddi": 0.05,
+    "p4_recovered_count": 7,
+    "p4_denominator_count": 7,
+    "p4_recovered_functions": [
+      "F01",
+      "F03",
+      "F04",
+      "F05",
+      "F06",
+      "F11",
+      "F14"
+    ],
+    "p4_objective_bound": 7.0,
+    "p4_mip_gap": 0.0,
+    "p4_grid_resolution": 0.05,
+    "p4_violations": [],
+    "p4_schedule": [
+      {
+        "task_id": "SCRUB",
+        "role": "SURGEON",
+        "start": 0.0,
+        "end": 0.8
+      },
+      {
+        "task_id": "TRANSFER",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.0,
+        "end": 0.9
+      },
+      {
+        "task_id": "ABX_PREP",
+        "role": "CIRC_NURSE",
+        "start": 0.05,
+        "end": 0.1
+      },
+      {
+        "task_id": "BLOOD_READY",
+        "role": "ANAES_ASSISTANT",
+        "start": 0.05,
+        "end": 0.25
+      },
+      {
+        "task_id": "PRE_HANDOVER_RECV",
+        "role": "CIRC_NURSE",
+        "start": 0.25,
+        "end": 0.5
+      },
+      {
+        "task_id": "PRE_HANDOVER_SEND",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 0.25,
+        "end": 0.5
+      },
+      {
+        "task_id": "NEONATAL_READY",
+        "role": "NEONATAL_TEAM",
+        "start": 0.5,
+        "end": 0.9
+      },
+      {
+        "task_id": "ABX_ALLERGY_CHECK",
+        "role": "ANAESTHETIST",
+        "start": 0.9,
+        "end": 0.95
+      },
+      {
+        "task_id": "DELTA_RECHECK",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "POSITIONING",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "SIGNIN_ANAES",
+        "role": "ANAES_ASSISTANT",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "SIGNIN_COORD",
+        "role": "CIRC_NURSE",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "INDUCTION",
+        "role": "ANAESTHETIST",
+        "start": 1.0,
+        "end": 1.5
+      },
+      {
+        "task_id": "INIT_COUNT_CIRC",
+        "role": "CIRC_NURSE",
+        "start": 1.05,
+        "end": 1.65
+      },
+      {
+        "task_id": "INIT_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 1.05,
+        "end": 1.65
+      },
+      {
+        "task_id": "WARMING",
+        "role": "ANAES_ASSISTANT",
+        "start": 1.15,
+        "end": 1.35
+      },
+      {
+        "task_id": "ABX_ADMIN",
+        "role": "ANAES_ASSISTANT",
+        "start": 1.5,
+        "end": 1.6
+      },
+      {
+        "task_id": "ANAES_CONTINUOUS_CARE",
+        "role": "ANAESTHETIST",
+        "start": 1.5,
+        "end": 2.65
+      },
+      {
+        "task_id": "SKIN_PREP_DRAPE",
+        "role": "SURGEON",
+        "start": 1.5,
+        "end": 1.6
+      },
+      {
+        "task_id": "TIMEOUT_ANAES",
+        "role": "ANAESTHETIST",
+        "start": 1.6,
+        "end": 1.65
+      },
+      {
+        "task_id": "TIMEOUT_COORD",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 1.6,
+        "end": 1.65
+      },
+      {
+        "task_id": "TIMEOUT_SURG",
+        "role": "SURGEON",
+        "start": 1.6,
+        "end": 1.65
+      },
+      {
+        "task_id": "DELIVERY",
+        "role": "SURGEON",
+        "start": 1.65,
+        "end": 2.05
+      },
+      {
+        "task_id": "FINAL_COUNT_CIRC",
+        "role": "CIRC_NURSE",
+        "start": 2.05,
+        "end": 2.35
+      },
+      {
+        "task_id": "FINAL_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 2.05,
+        "end": 2.35
+      },
+      {
+        "task_id": "CLOSURE",
+        "role": "SURGEON",
+        "start": 2.35,
+        "end": 2.65
+      },
+      {
+        "task_id": "DEBRIEF_VTE",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 2.65,
+        "end": 2.8
+      }
+    ],
+    "attention_vs_p1": {
+      "common_horizon_start": 0.0,
+      "common_horizon_end": 4.2,
+      "p1_available_person_time": 37.8,
+      "p1_used_person_time": 4.8,
+      "p1_unused_qualified_capacity": 33.0,
+      "p4_available_person_time": 37.8,
+      "p4_used_person_time": 8.1,
+      "p4_unused_qualified_capacity": 29.7,
+      "delta_used_person_time": 3.3,
+      "delta_unused_qualified_capacity": -3.3,
+      "p1_pre_induction_reserve": 8.0,
+      "p4_pre_induction_reserve": 5.0,
+      "delta_pre_induction_reserve": -3.0,
+      "p1_pre_incision_reserve": 7.0,
+      "p4_pre_incision_reserve": 4.0,
+      "delta_pre_incision_reserve": -3.0,
+      "p4_pre_decision_used": 0.0,
+      "p4_ddi_window_used": 6.45,
+      "p4_post_birth_used": 1.65,
+      "role_unused_delta": {
+        "TRANSPORT_ESCORT": 0.0,
+        "SURGEON": -0.85,
+        "SCRUB_NURSE": -0.6,
+        "CIRC_NURSE": -1.3,
+        "ANAESTHETIST": -0.1,
+        "ANAES_ASSISTANT": -0.4,
+        "MIDWIFE_COORDINATOR": -0.4,
+        "NEONATAL_TEAM": 0.0,
+        "RADIOLOGY_TECH": 0.35
+      },
+      "matched_reserve_regime": "DELAY_PRODUCING"
+    }
+  },
+  "PAR_DAY_NOTREADY_SUDDEN_EQRES_d0": {
+    "archetype": "ARCH_P1_MINIMAL_CRASH",
+    "comparability_class": "UNCHANGED_INFEASIBLE",
+    "p1_status": "INFEASIBLE",
+    "p1_t_incision": null,
+    "p1_t_delivery": null,
+    "p1_violations": [],
+    "p1_schedule": [],
+    "p4_status": "INFEASIBLE",
+    "p4_t_incision": null,
+    "p4_t_delivery": null,
+    "p4_delta_ddi": null,
+    "p4_recovered_count": 0,
+    "p4_denominator_count": 0,
+    "p4_recovered_functions": [],
+    "p4_objective_bound": null,
+    "p4_mip_gap": null,
+    "p4_grid_resolution": 0.05,
+    "p4_violations": [],
+    "p4_schedule": [],
+    "attention_vs_p1": null
+  },
+  "PAR_DAY_NOTREADY_SUDDEN_EQRES_d5": {
+    "archetype": "ARCH_P1_MINIMAL_CRASH",
+    "comparability_class": "UNCHANGED_INFEASIBLE",
+    "p1_status": "INFEASIBLE",
+    "p1_t_incision": null,
+    "p1_t_delivery": null,
+    "p1_violations": [],
+    "p1_schedule": [],
+    "p4_status": "INFEASIBLE",
+    "p4_t_incision": null,
+    "p4_t_delivery": null,
+    "p4_delta_ddi": null,
+    "p4_recovered_count": 0,
+    "p4_denominator_count": 0,
+    "p4_recovered_functions": [],
+    "p4_objective_bound": null,
+    "p4_mip_gap": null,
+    "p4_grid_resolution": 0.05,
+    "p4_violations": [],
+    "p4_schedule": [],
+    "attention_vs_p1": null
+  },
+  "PAR_ADDITIONAL_RESOURCE_SUDDEN_d0": {
+    "archetype": "ARCH_P1_MINIMAL_CRASH",
+    "comparability_class": "COMPARABLE_FEASIBLE",
+    "p1_status": "OPTIMAL",
+    "p1_t_incision": 1.6,
+    "p1_t_delivery": 2.0,
+    "p1_violations": [],
+    "p1_schedule": [
+      {
+        "task_id": "NEONATAL_READY",
+        "role": "NEONATAL_TEAM",
+        "start": 0.0,
+        "end": 0.4
+      },
+      {
+        "task_id": "TRANSFER",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.0,
+        "end": 0.9
+      },
+      {
+        "task_id": "BLOOD_READY",
+        "role": "CIRC_NURSE",
+        "start": 0.05,
+        "end": 0.25
+      },
+      {
+        "task_id": "POSITIONING",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "INDUCTION",
+        "role": "ANAESTHETIST",
+        "start": 1.0,
+        "end": 1.5
+      },
+      {
+        "task_id": "ANAES_CONTINUOUS_CARE",
+        "role": "ANAESTHETIST",
+        "start": 1.5,
+        "end": 2.6
+      },
+      {
+        "task_id": "SKIN_PREP_DRAPE",
+        "role": "SURGEON",
+        "start": 1.5,
+        "end": 1.6
+      },
+      {
+        "task_id": "DELIVERY",
+        "role": "SURGEON",
+        "start": 1.6,
+        "end": 2.0
+      },
+      {
+        "task_id": "FINAL_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 2.0,
+        "end": 2.3
+      },
+      {
+        "task_id": "CLOSURE",
+        "role": "SURGEON",
+        "start": 2.3,
+        "end": 2.6
+      },
+      {
+        "task_id": "DEBRIEF_VTE",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 2.6,
+        "end": 2.75
+      },
+      {
+        "task_id": "RADIOGRAPH_FALLBACK",
+        "role": "RADIOLOGY_TECH",
+        "start": 4.0,
+        "end": 4.35
+      }
+    ],
+    "p4_status": "OPTIMAL",
+    "p4_t_incision": 1.6,
+    "p4_t_delivery": 2.0,
+    "p4_delta_ddi": 0.0,
+    "p4_recovered_count": 6,
+    "p4_denominator_count": 7,
+    "p4_recovered_functions": [
+      "F01",
+      "F03",
+      "F04",
+      "F06",
+      "F11",
+      "F14"
+    ],
+    "p4_objective_bound": 6.0,
+    "p4_mip_gap": 0.0,
+    "p4_grid_resolution": 0.05,
+    "p4_violations": [],
+    "p4_schedule": [
+      {
+        "task_id": "ABX_PREP",
+        "role": "ANAESTHETIST",
+        "start": 0.0,
+        "end": 0.05
+      },
+      {
+        "task_id": "NEONATAL_READY",
+        "role": "NEONATAL_TEAM",
+        "start": 0.0,
+        "end": 0.4
+      },
+      {
+        "task_id": "SCRUB",
+        "role": "SURGEON",
+        "start": 0.0,
+        "end": 0.8
+      },
+      {
+        "task_id": "TRANSFER",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.0,
+        "end": 0.9
+      },
+      {
+        "task_id": "BLOOD_READY",
+        "role": "CIRC_NURSE",
+        "start": 0.05,
+        "end": 0.25
+      },
+      {
+        "task_id": "INIT_COUNT_CIRC",
+        "role": "CIRC_NURSE",
+        "start": 0.1,
+        "end": 0.7
+      },
+      {
+        "task_id": "INIT_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 0.1,
+        "end": 0.7
+      },
+      {
+        "task_id": "PRE_HANDOVER_RECV",
+        "role": "ANAES_ASSISTANT",
+        "start": 0.2,
+        "end": 0.45
+      },
+      {
+        "task_id": "PRE_HANDOVER_SEND",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 0.2,
+        "end": 0.45
+      },
+      {
+        "task_id": "DELTA_RECHECK",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "POSITIONING",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "SIGNIN_ANAES",
+        "role": "ANAES_ASSISTANT",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "SIGNIN_COORD",
+        "role": "CIRC_NURSE",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "INDUCTION",
+        "role": "ANAESTHETIST",
+        "start": 1.0,
+        "end": 1.5
+      },
+      {
+        "task_id": "ABX_ALLERGY_CHECK",
+        "role": "ANAES_ASSISTANT",
+        "start": 1.2,
+        "end": 1.25
+      },
+      {
+        "task_id": "WARMING",
+        "role": "ANAES_ASSISTANT",
+        "start": 1.35,
+        "end": 1.55
+      },
+      {
+        "task_id": "ABX_ADMIN",
+        "role": "ANAES_ASSISTANT",
+        "start": 1.4,
+        "end": 1.5
+      },
+      {
+        "task_id": "ANAES_CONTINUOUS_CARE",
+        "role": "ANAESTHETIST",
+        "start": 1.5,
+        "end": 2.6
+      },
+      {
+        "task_id": "SKIN_PREP_DRAPE",
+        "role": "SURGEON",
+        "start": 1.5,
+        "end": 1.6
+      },
+      {
+        "task_id": "DELIVERY",
+        "role": "SURGEON",
+        "start": 1.6,
+        "end": 2.0
+      },
+      {
+        "task_id": "FINAL_COUNT_CIRC",
+        "role": "CIRC_NURSE",
+        "start": 2.0,
+        "end": 2.3
+      },
+      {
+        "task_id": "FINAL_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 2.0,
+        "end": 2.3
+      },
+      {
+        "task_id": "CLOSURE",
+        "role": "SURGEON",
+        "start": 2.3,
+        "end": 2.6
+      },
+      {
+        "task_id": "DEBRIEF_VTE",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 2.6,
+        "end": 2.75
+      }
+    ],
+    "attention_vs_p1": {
+      "common_horizon_start": 0.0,
+      "common_horizon_end": 4.35,
+      "p1_available_person_time": 47.85,
+      "p1_used_person_time": 4.8,
+      "p1_unused_qualified_capacity": 43.05,
+      "p4_available_person_time": 47.85,
+      "p4_used_person_time": 7.95,
+      "p4_unused_qualified_capacity": 39.9,
+      "delta_used_person_time": 3.15,
+      "delta_unused_qualified_capacity": -3.15,
+      "p1_pre_induction_reserve": 10.0,
+      "p4_pre_induction_reserve": 7.0,
+      "delta_pre_induction_reserve": -3.0,
+      "p1_pre_incision_reserve": 9.0,
+      "p4_pre_incision_reserve": 9.0,
+      "delta_pre_incision_reserve": 0.0,
+      "p4_pre_decision_used": 0.0,
+      "p4_ddi_window_used": 6.3,
+      "p4_post_birth_used": 1.65,
+      "role_unused_delta": {
+        "TRANSPORT_ESCORT": 0.0,
+        "SURGEON": -0.8,
+        "SCRUB_NURSE": -0.6,
+        "CIRC_NURSE": -1.0,
+        "ANAESTHETIST": -0.05,
+        "ANAES_ASSISTANT": -0.7,
+        "MIDWIFE_COORDINATOR": -0.35,
+        "NEONATAL_TEAM": 0.0,
+        "RADIOLOGY_TECH": 0.35
+      },
+      "matched_reserve_regime": "ZERO_DELAY_RESERVE_LOSS"
+    }
+  },
+  "PAR_ADDITIONAL_RESOURCE_SUDDEN_d5": {
+    "archetype": "ARCH_P1_MINIMAL_CRASH",
+    "comparability_class": "COMPARABLE_FEASIBLE",
+    "p1_status": "OPTIMAL",
+    "p1_t_incision": 1.6,
+    "p1_t_delivery": 2.0,
+    "p1_violations": [],
+    "p1_schedule": [
+      {
+        "task_id": "NEONATAL_READY",
+        "role": "NEONATAL_TEAM",
+        "start": 0.0,
+        "end": 0.4
+      },
+      {
+        "task_id": "TRANSFER",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.0,
+        "end": 0.9
+      },
+      {
+        "task_id": "BLOOD_READY",
+        "role": "CIRC_NURSE",
+        "start": 0.05,
+        "end": 0.25
+      },
+      {
+        "task_id": "POSITIONING",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "INDUCTION",
+        "role": "ANAESTHETIST",
+        "start": 1.0,
+        "end": 1.5
+      },
+      {
+        "task_id": "ANAES_CONTINUOUS_CARE",
+        "role": "ANAESTHETIST",
+        "start": 1.5,
+        "end": 2.6
+      },
+      {
+        "task_id": "SKIN_PREP_DRAPE",
+        "role": "SURGEON",
+        "start": 1.5,
+        "end": 1.6
+      },
+      {
+        "task_id": "DELIVERY",
+        "role": "SURGEON",
+        "start": 1.6,
+        "end": 2.0
+      },
+      {
+        "task_id": "FINAL_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 2.0,
+        "end": 2.3
+      },
+      {
+        "task_id": "CLOSURE",
+        "role": "SURGEON",
+        "start": 2.3,
+        "end": 2.6
+      },
+      {
+        "task_id": "DEBRIEF_VTE",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 2.6,
+        "end": 2.75
+      },
+      {
+        "task_id": "RADIOGRAPH_FALLBACK",
+        "role": "RADIOLOGY_TECH",
+        "start": 4.0,
+        "end": 4.35
+      }
+    ],
+    "p4_status": "OPTIMAL",
+    "p4_t_incision": 1.65,
+    "p4_t_delivery": 2.05,
+    "p4_delta_ddi": 0.05,
+    "p4_recovered_count": 7,
+    "p4_denominator_count": 7,
+    "p4_recovered_functions": [
+      "F01",
+      "F03",
+      "F04",
+      "F05",
+      "F06",
+      "F11",
+      "F14"
+    ],
+    "p4_objective_bound": 7.0,
+    "p4_mip_gap": 0.0,
+    "p4_grid_resolution": 0.05,
+    "p4_violations": [],
+    "p4_schedule": [
+      {
+        "task_id": "NEONATAL_READY",
+        "role": "NEONATAL_TEAM",
+        "start": 0.0,
+        "end": 0.4
+      },
+      {
+        "task_id": "SCRUB",
+        "role": "SURGEON",
+        "start": 0.0,
+        "end": 0.8
+      },
+      {
+        "task_id": "TRANSFER",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.0,
+        "end": 0.9
+      },
+      {
+        "task_id": "ABX_PREP",
+        "role": "CIRC_NURSE",
+        "start": 0.05,
+        "end": 0.1
+      },
+      {
+        "task_id": "BLOOD_READY",
+        "role": "CIRC_NURSE",
+        "start": 0.05,
+        "end": 0.25
+      },
+      {
+        "task_id": "PRE_HANDOVER_RECV",
+        "role": "ANAES_ASSISTANT",
+        "start": 0.1,
+        "end": 0.35
+      },
+      {
+        "task_id": "PRE_HANDOVER_SEND",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 0.1,
+        "end": 0.35
+      },
+      {
+        "task_id": "INIT_COUNT_CIRC",
+        "role": "CIRC_NURSE",
+        "start": 0.65,
+        "end": 1.25
+      },
+      {
+        "task_id": "INIT_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 0.65,
+        "end": 1.25
+      },
+      {
+        "task_id": "DELTA_RECHECK",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "POSITIONING",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "SIGNIN_ANAES",
+        "role": "ANAES_ASSISTANT",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "SIGNIN_COORD",
+        "role": "CIRC_NURSE",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "INDUCTION",
+        "role": "ANAESTHETIST",
+        "start": 1.0,
+        "end": 1.5
+      },
+      {
+        "task_id": "ABX_ALLERGY_CHECK",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 1.1,
+        "end": 1.15
+      },
+      {
+        "task_id": "WARMING",
+        "role": "CIRC_NURSE",
+        "start": 1.25,
+        "end": 1.45
+      },
+      {
+        "task_id": "ANAES_CONTINUOUS_CARE",
+        "role": "ANAESTHETIST",
+        "start": 1.5,
+        "end": 2.65
+      },
+      {
+        "task_id": "SKIN_PREP_DRAPE",
+        "role": "SURGEON",
+        "start": 1.5,
+        "end": 1.6
+      },
+      {
+        "task_id": "ABX_ADMIN",
+        "role": "ANAES_ASSISTANT",
+        "start": 1.55,
+        "end": 1.65
+      },
+      {
+        "task_id": "TIMEOUT_ANAES",
+        "role": "ANAESTHETIST",
+        "start": 1.6,
+        "end": 1.65
+      },
+      {
+        "task_id": "TIMEOUT_COORD",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 1.6,
+        "end": 1.65
+      },
+      {
+        "task_id": "TIMEOUT_SURG",
+        "role": "SURGEON",
+        "start": 1.6,
+        "end": 1.65
+      },
+      {
+        "task_id": "DELIVERY",
+        "role": "SURGEON",
+        "start": 1.65,
+        "end": 2.05
+      },
+      {
+        "task_id": "FINAL_COUNT_CIRC",
+        "role": "CIRC_NURSE",
+        "start": 2.05,
+        "end": 2.35
+      },
+      {
+        "task_id": "FINAL_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 2.05,
+        "end": 2.35
+      },
+      {
+        "task_id": "CLOSURE",
+        "role": "SURGEON",
+        "start": 2.35,
+        "end": 2.65
+      },
+      {
+        "task_id": "DEBRIEF_VTE",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 2.65,
+        "end": 2.8
+      }
+    ],
+    "attention_vs_p1": {
+      "common_horizon_start": 0.0,
+      "common_horizon_end": 4.35,
+      "p1_available_person_time": 47.85,
+      "p1_used_person_time": 4.8,
+      "p1_unused_qualified_capacity": 43.05,
+      "p4_available_person_time": 47.85,
+      "p4_used_person_time": 8.1,
+      "p4_unused_qualified_capacity": 39.75,
+      "delta_used_person_time": 3.3,
+      "delta_unused_qualified_capacity": -3.3,
+      "p1_pre_induction_reserve": 10.0,
+      "p4_pre_induction_reserve": 5.0,
+      "delta_pre_induction_reserve": -5.0,
+      "p1_pre_incision_reserve": 9.0,
+      "p4_pre_incision_reserve": 7.0,
+      "delta_pre_incision_reserve": -2.0,
+      "p4_pre_decision_used": 0.0,
+      "p4_ddi_window_used": 6.45,
+      "p4_post_birth_used": 1.65,
+      "role_unused_delta": {
+        "TRANSPORT_ESCORT": 0.0,
+        "SURGEON": -0.85,
+        "SCRUB_NURSE": -0.6,
+        "CIRC_NURSE": -1.25,
+        "ANAESTHETIST": -0.05,
+        "ANAES_ASSISTANT": -0.45,
+        "MIDWIFE_COORDINATOR": -0.45,
+        "NEONATAL_TEAM": 0.0,
+        "RADIOLOGY_TECH": 0.35
+      },
+      "matched_reserve_regime": "DELAY_PRODUCING"
+    }
+  },
+  "WC01_SUDDEN_ZERO_LEAD_DAY": {
+    "archetype": "ARCH_P1_MINIMAL_CRASH",
+    "comparability_class": "COMPARABLE_FEASIBLE",
+    "p1_status": "OPTIMAL",
+    "p1_t_incision": 1.6,
+    "p1_t_delivery": 2.0,
+    "p1_violations": [],
+    "p1_schedule": [
+      {
+        "task_id": "BLOOD_READY",
+        "role": "ANAES_ASSISTANT",
+        "start": 0.0,
+        "end": 0.2
+      },
+      {
+        "task_id": "NEONATAL_READY",
+        "role": "NEONATAL_TEAM",
+        "start": 0.0,
+        "end": 0.4
+      },
+      {
+        "task_id": "TRANSFER",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.0,
+        "end": 0.9
+      },
+      {
+        "task_id": "POSITIONING",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "INDUCTION",
+        "role": "ANAESTHETIST",
+        "start": 1.0,
+        "end": 1.5
+      },
+      {
+        "task_id": "ANAES_CONTINUOUS_CARE",
+        "role": "ANAESTHETIST",
+        "start": 1.5,
+        "end": 2.6
+      },
+      {
+        "task_id": "SKIN_PREP_DRAPE",
+        "role": "SURGEON",
+        "start": 1.5,
+        "end": 1.6
+      },
+      {
+        "task_id": "DELIVERY",
+        "role": "SURGEON",
+        "start": 1.6,
+        "end": 2.0
+      },
+      {
+        "task_id": "FINAL_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 2.0,
+        "end": 2.3
+      },
+      {
+        "task_id": "CLOSURE",
+        "role": "SURGEON",
+        "start": 2.3,
+        "end": 2.6
+      },
+      {
+        "task_id": "DEBRIEF_VTE",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 2.6,
+        "end": 2.75
+      },
+      {
+        "task_id": "RADIOGRAPH_FALLBACK",
+        "role": "RADIOLOGY_TECH",
+        "start": 4.1,
+        "end": 4.45
+      }
+    ],
+    "p4_status": "OPTIMAL",
+    "p4_t_incision": 1.6,
+    "p4_t_delivery": 2.0,
+    "p4_delta_ddi": 0.0,
+    "p4_recovered_count": 6,
+    "p4_denominator_count": 7,
+    "p4_recovered_functions": [
+      "F01",
+      "F03",
+      "F04",
+      "F06",
+      "F11",
+      "F14"
+    ],
+    "p4_objective_bound": 6.0,
+    "p4_mip_gap": 0.0,
+    "p4_grid_resolution": 0.05,
+    "p4_violations": [],
+    "p4_schedule": [
+      {
+        "task_id": "ABX_PREP",
+        "role": "ANAESTHETIST",
+        "start": 0.0,
+        "end": 0.05
+      },
+      {
+        "task_id": "INIT_COUNT_CIRC",
+        "role": "CIRC_NURSE",
+        "start": 0.0,
+        "end": 0.6
+      },
+      {
+        "task_id": "INIT_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 0.0,
+        "end": 0.6
+      },
+      {
+        "task_id": "NEONATAL_READY",
+        "role": "NEONATAL_TEAM",
+        "start": 0.0,
+        "end": 0.4
+      },
+      {
+        "task_id": "SCRUB",
+        "role": "SURGEON",
+        "start": 0.0,
+        "end": 0.8
+      },
+      {
+        "task_id": "TRANSFER",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.0,
+        "end": 0.9
+      },
+      {
+        "task_id": "BLOOD_READY",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 0.05,
+        "end": 0.25
+      },
+      {
+        "task_id": "PRE_HANDOVER_RECV",
+        "role": "ANAES_ASSISTANT",
+        "start": 0.25,
+        "end": 0.5
+      },
+      {
+        "task_id": "PRE_HANDOVER_SEND",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 0.25,
+        "end": 0.5
+      },
+      {
+        "task_id": "DELTA_RECHECK",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "POSITIONING",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "SIGNIN_ANAES",
+        "role": "ANAES_ASSISTANT",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "SIGNIN_COORD",
+        "role": "CIRC_NURSE",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "INDUCTION",
+        "role": "ANAESTHETIST",
+        "start": 1.0,
+        "end": 1.5
+      },
+      {
+        "task_id": "WARMING",
+        "role": "ANAES_ASSISTANT",
+        "start": 1.1,
+        "end": 1.3
+      },
+      {
+        "task_id": "ABX_ALLERGY_CHECK",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 1.2,
+        "end": 1.25
+      },
+      {
+        "task_id": "ABX_ADMIN",
+        "role": "ANAES_ASSISTANT",
+        "start": 1.4,
+        "end": 1.5
+      },
+      {
+        "task_id": "ANAES_CONTINUOUS_CARE",
+        "role": "ANAESTHETIST",
+        "start": 1.5,
+        "end": 2.6
+      },
+      {
+        "task_id": "SKIN_PREP_DRAPE",
+        "role": "SURGEON",
+        "start": 1.5,
+        "end": 1.6
+      },
+      {
+        "task_id": "DELIVERY",
+        "role": "SURGEON",
+        "start": 1.6,
+        "end": 2.0
+      },
+      {
+        "task_id": "FINAL_COUNT_CIRC",
+        "role": "CIRC_NURSE",
+        "start": 2.0,
+        "end": 2.3
+      },
+      {
+        "task_id": "FINAL_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 2.0,
+        "end": 2.3
+      },
+      {
+        "task_id": "CLOSURE",
+        "role": "SURGEON",
+        "start": 2.3,
+        "end": 2.6
+      },
+      {
+        "task_id": "DEBRIEF_VTE",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 2.6,
+        "end": 2.75
+      }
+    ],
+    "attention_vs_p1": {
+      "common_horizon_start": 0.0,
+      "common_horizon_end": 4.45,
+      "p1_available_person_time": 40.05,
+      "p1_used_person_time": 4.8,
+      "p1_unused_qualified_capacity": 35.25,
+      "p4_available_person_time": 40.05,
+      "p4_used_person_time": 7.95,
+      "p4_unused_qualified_capacity": 32.1,
+      "delta_used_person_time": 3.15,
+      "delta_unused_qualified_capacity": -3.15,
+      "p1_pre_induction_reserve": 8.0,
+      "p4_pre_induction_reserve": 5.0,
+      "delta_pre_induction_reserve": -3.0,
+      "p1_pre_incision_reserve": 7.0,
+      "p4_pre_incision_reserve": 7.0,
+      "delta_pre_incision_reserve": 0.0,
+      "p4_pre_decision_used": 0.0,
+      "p4_ddi_window_used": 6.3,
+      "p4_post_birth_used": 1.65,
+      "role_unused_delta": {
+        "TRANSPORT_ESCORT": 0.0,
+        "SURGEON": -0.8,
+        "SCRUB_NURSE": -0.6,
+        "CIRC_NURSE": -1.0,
+        "ANAESTHETIST": -0.05,
+        "ANAES_ASSISTANT": -0.45,
+        "MIDWIFE_COORDINATOR": -0.6,
+        "NEONATAL_TEAM": 0.0,
+        "RADIOLOGY_TECH": 0.35
+      },
+      "matched_reserve_regime": "ZERO_DELAY_RESERVE_LOSS"
+    }
+  },
+  "WC02_OFFHOURS_LEAN_STAFF": {
+    "archetype": "ARCH_P1_MINIMAL_CRASH",
+    "comparability_class": "COMPARABLE_FEASIBLE",
+    "p1_status": "OPTIMAL",
+    "p1_t_incision": 1.6,
+    "p1_t_delivery": 2.0,
+    "p1_violations": [],
+    "p1_schedule": [
+      {
+        "task_id": "BLOOD_READY",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 0.0,
+        "end": 0.2
+      },
+      {
+        "task_id": "NEONATAL_READY",
+        "role": "NEONATAL_TEAM",
+        "start": 0.0,
+        "end": 0.4
+      },
+      {
+        "task_id": "TRANSFER",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.0,
+        "end": 0.9
+      },
+      {
+        "task_id": "POSITIONING",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "INDUCTION",
+        "role": "ANAESTHETIST",
+        "start": 1.0,
+        "end": 1.5
+      },
+      {
+        "task_id": "ANAES_CONTINUOUS_CARE",
+        "role": "ANAESTHETIST",
+        "start": 1.5,
+        "end": 2.6
+      },
+      {
+        "task_id": "SKIN_PREP_DRAPE",
+        "role": "SURGEON",
+        "start": 1.5,
+        "end": 1.6
+      },
+      {
+        "task_id": "DELIVERY",
+        "role": "SURGEON",
+        "start": 1.6,
+        "end": 2.0
+      },
+      {
+        "task_id": "FINAL_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 2.0,
+        "end": 2.3
+      },
+      {
+        "task_id": "CLOSURE",
+        "role": "SURGEON",
+        "start": 2.3,
+        "end": 2.6
+      },
+      {
+        "task_id": "DEBRIEF_VTE",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 2.6,
+        "end": 2.75
+      },
+      {
+        "task_id": "RADIOGRAPH_FALLBACK",
+        "role": "RADIOLOGY_TECH",
+        "start": 3.95,
+        "end": 4.3
+      }
+    ],
+    "p4_status": "OPTIMAL",
+    "p4_t_incision": 1.6,
+    "p4_t_delivery": 2.0,
+    "p4_delta_ddi": 0.0,
+    "p4_recovered_count": 2,
+    "p4_denominator_count": 7,
+    "p4_recovered_functions": [
+      "F03",
+      "F04"
+    ],
+    "p4_objective_bound": 2.0,
+    "p4_mip_gap": 0.0,
+    "p4_grid_resolution": 0.05,
+    "p4_violations": [],
+    "p4_schedule": [
+      {
+        "task_id": "NEONATAL_READY",
+        "role": "NEONATAL_TEAM",
+        "start": 0.0,
+        "end": 0.4
+      },
+      {
+        "task_id": "SCRUB",
+        "role": "SURGEON",
+        "start": 0.0,
+        "end": 0.8
+      },
+      {
+        "task_id": "TRANSFER",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.0,
+        "end": 0.9
+      },
+      {
+        "task_id": "BLOOD_READY",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 0.05,
+        "end": 0.25
+      },
+      {
+        "task_id": "POSITIONING",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "SIGNIN_ANAES",
+        "role": "ANAESTHETIST",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "SIGNIN_COORD",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "INDUCTION",
+        "role": "ANAESTHETIST",
+        "start": 1.0,
+        "end": 1.5
+      },
+      {
+        "task_id": "ANAES_CONTINUOUS_CARE",
+        "role": "ANAESTHETIST",
+        "start": 1.5,
+        "end": 2.6
+      },
+      {
+        "task_id": "SKIN_PREP_DRAPE",
+        "role": "SURGEON",
+        "start": 1.5,
+        "end": 1.6
+      },
+      {
+        "task_id": "DELIVERY",
+        "role": "SURGEON",
+        "start": 1.6,
+        "end": 2.0
+      },
+      {
+        "task_id": "FINAL_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 2.0,
+        "end": 2.3
+      },
+      {
+        "task_id": "CLOSURE",
+        "role": "SURGEON",
+        "start": 2.3,
+        "end": 2.6
+      },
+      {
+        "task_id": "DEBRIEF_VTE",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 2.6,
+        "end": 2.75
+      },
+      {
+        "task_id": "RADIOGRAPH_FALLBACK",
+        "role": "RADIOLOGY_TECH",
+        "start": 2.9,
+        "end": 3.25
+      }
+    ],
+    "attention_vs_p1": {
+      "common_horizon_start": 0.0,
+      "common_horizon_end": 4.3,
+      "p1_available_person_time": 30.1,
+      "p1_used_person_time": 4.8,
+      "p1_unused_qualified_capacity": 25.3,
+      "p4_available_person_time": 30.1,
+      "p4_used_person_time": 5.8,
+      "p4_unused_qualified_capacity": 24.3,
+      "delta_used_person_time": 1.0,
+      "delta_unused_qualified_capacity": -1.0,
+      "p1_pre_induction_reserve": 6.0,
+      "p4_pre_induction_reserve": 4.0,
+      "delta_pre_induction_reserve": -2.0,
+      "p1_pre_incision_reserve": 5.0,
+      "p4_pre_incision_reserve": 5.0,
+      "delta_pre_incision_reserve": 0.0,
+      "p4_pre_decision_used": 0.0,
+      "p4_ddi_window_used": 4.1,
+      "p4_post_birth_used": 1.7,
+      "role_unused_delta": {
+        "TRANSPORT_ESCORT": 0.0,
+        "SURGEON": -0.8,
+        "SCRUB_NURSE": 0.0,
+        "CIRC_NURSE": 0.0,
+        "ANAESTHETIST": -0.1,
+        "ANAES_ASSISTANT": 0.0,
+        "MIDWIFE_COORDINATOR": -0.1,
+        "NEONATAL_TEAM": 0.0,
+        "RADIOLOGY_TECH": 0.0
+      },
+      "matched_reserve_regime": "ZERO_DELAY_RESERVE_LOSS"
+    }
+  },
+  "WC03_ROOM_NOT_READY_NO_BACKUP": {
+    "archetype": "ARCH_P1_MINIMAL_CRASH",
+    "comparability_class": "UNCHANGED_INFEASIBLE",
+    "p1_status": "INFEASIBLE",
+    "p1_t_incision": null,
+    "p1_t_delivery": null,
+    "p1_violations": [],
+    "p1_schedule": [],
+    "p4_status": "INFEASIBLE",
+    "p4_t_incision": null,
+    "p4_t_delivery": null,
+    "p4_delta_ddi": null,
+    "p4_recovered_count": 0,
+    "p4_denominator_count": 0,
+    "p4_recovered_functions": [],
+    "p4_objective_bound": null,
+    "p4_mip_gap": null,
+    "p4_grid_resolution": 0.05,
+    "p4_violations": [],
+    "p4_schedule": [],
+    "attention_vs_p1": null
+  },
+  "WC04_ROOM_IN_RESET_050": {
+    "archetype": "ARCH_P1_MINIMAL_CRASH",
+    "comparability_class": "COMPARABLE_FEASIBLE",
+    "p1_status": "OPTIMAL",
+    "p1_t_incision": 1.6,
+    "p1_t_delivery": 2.0,
+    "p1_violations": [],
+    "p1_schedule": [
+      {
+        "task_id": "BLOOD_READY",
+        "role": "ANAES_ASSISTANT",
+        "start": 0.0,
+        "end": 0.2
+      },
+      {
+        "task_id": "TRANSFER",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.0,
+        "end": 0.9
+      },
+      {
+        "task_id": "NEONATAL_READY",
+        "role": "NEONATAL_TEAM",
+        "start": 0.5,
+        "end": 0.9
+      },
+      {
+        "task_id": "POSITIONING",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "INDUCTION",
+        "role": "ANAESTHETIST",
+        "start": 1.0,
+        "end": 1.5
+      },
+      {
+        "task_id": "ANAES_CONTINUOUS_CARE",
+        "role": "ANAESTHETIST",
+        "start": 1.5,
+        "end": 2.6
+      },
+      {
+        "task_id": "SKIN_PREP_DRAPE",
+        "role": "SURGEON",
+        "start": 1.5,
+        "end": 1.6
+      },
+      {
+        "task_id": "DELIVERY",
+        "role": "SURGEON",
+        "start": 1.6,
+        "end": 2.0
+      },
+      {
+        "task_id": "FINAL_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 2.0,
+        "end": 2.3
+      },
+      {
+        "task_id": "CLOSURE",
+        "role": "SURGEON",
+        "start": 2.3,
+        "end": 2.6
+      },
+      {
+        "task_id": "DEBRIEF_VTE",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 2.6,
+        "end": 2.75
+      },
+      {
+        "task_id": "RADIOGRAPH_FALLBACK",
+        "role": "RADIOLOGY_TECH",
+        "start": 3.85,
+        "end": 4.2
+      }
+    ],
+    "p4_status": "OPTIMAL",
+    "p4_t_incision": 1.6,
+    "p4_t_delivery": 2.0,
+    "p4_delta_ddi": 0.0,
+    "p4_recovered_count": 6,
+    "p4_denominator_count": 7,
+    "p4_recovered_functions": [
+      "F01",
+      "F03",
+      "F04",
+      "F06",
+      "F11",
+      "F14"
+    ],
+    "p4_objective_bound": 6.0,
+    "p4_mip_gap": 0.0,
+    "p4_grid_resolution": 0.05,
+    "p4_violations": [],
+    "p4_schedule": [
+      {
+        "task_id": "SCRUB",
+        "role": "SURGEON",
+        "start": 0.0,
+        "end": 0.8
+      },
+      {
+        "task_id": "TRANSFER",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.0,
+        "end": 0.9
+      },
+      {
+        "task_id": "BLOOD_READY",
+        "role": "ANAES_ASSISTANT",
+        "start": 0.05,
+        "end": 0.25
+      },
+      {
+        "task_id": "ABX_PREP",
+        "role": "CIRC_NURSE",
+        "start": 0.1,
+        "end": 0.15
+      },
+      {
+        "task_id": "PRE_HANDOVER_RECV",
+        "role": "CIRC_NURSE",
+        "start": 0.15,
+        "end": 0.4
+      },
+      {
+        "task_id": "PRE_HANDOVER_SEND",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 0.15,
+        "end": 0.4
+      },
+      {
+        "task_id": "NEONATAL_READY",
+        "role": "NEONATAL_TEAM",
+        "start": 0.5,
+        "end": 0.9
+      },
+      {
+        "task_id": "DELTA_RECHECK",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "POSITIONING",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "SIGNIN_ANAES",
+        "role": "ANAES_ASSISTANT",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "SIGNIN_COORD",
+        "role": "CIRC_NURSE",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "INDUCTION",
+        "role": "ANAESTHETIST",
+        "start": 1.0,
+        "end": 1.5
+      },
+      {
+        "task_id": "INIT_COUNT_CIRC",
+        "role": "CIRC_NURSE",
+        "start": 1.0,
+        "end": 1.6
+      },
+      {
+        "task_id": "INIT_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 1.0,
+        "end": 1.6
+      },
+      {
+        "task_id": "WARMING",
+        "role": "ANAES_ASSISTANT",
+        "start": 1.05,
+        "end": 1.25
+      },
+      {
+        "task_id": "ABX_ALLERGY_CHECK",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 1.2,
+        "end": 1.25
+      },
+      {
+        "task_id": "ABX_ADMIN",
+        "role": "ANAES_ASSISTANT",
+        "start": 1.4,
+        "end": 1.5
+      },
+      {
+        "task_id": "ANAES_CONTINUOUS_CARE",
+        "role": "ANAESTHETIST",
+        "start": 1.5,
+        "end": 2.6
+      },
+      {
+        "task_id": "SKIN_PREP_DRAPE",
+        "role": "SURGEON",
+        "start": 1.5,
+        "end": 1.6
+      },
+      {
+        "task_id": "DELIVERY",
+        "role": "SURGEON",
+        "start": 1.6,
+        "end": 2.0
+      },
+      {
+        "task_id": "FINAL_COUNT_CIRC",
+        "role": "CIRC_NURSE",
+        "start": 2.0,
+        "end": 2.3
+      },
+      {
+        "task_id": "FINAL_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 2.0,
+        "end": 2.3
+      },
+      {
+        "task_id": "CLOSURE",
+        "role": "SURGEON",
+        "start": 2.3,
+        "end": 2.6
+      },
+      {
+        "task_id": "DEBRIEF_VTE",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 2.6,
+        "end": 2.75
+      }
+    ],
+    "attention_vs_p1": {
+      "common_horizon_start": 0.0,
+      "common_horizon_end": 4.2,
+      "p1_available_person_time": 37.8,
+      "p1_used_person_time": 4.8,
+      "p1_unused_qualified_capacity": 33.0,
+      "p4_available_person_time": 37.8,
+      "p4_used_person_time": 7.95,
+      "p4_unused_qualified_capacity": 29.85,
+      "delta_used_person_time": 3.15,
+      "delta_unused_qualified_capacity": -3.15,
+      "p1_pre_induction_reserve": 8.0,
+      "p4_pre_induction_reserve": 5.0,
+      "delta_pre_induction_reserve": -3.0,
+      "p1_pre_incision_reserve": 7.0,
+      "p4_pre_incision_reserve": 5.0,
+      "delta_pre_incision_reserve": -2.0,
+      "p4_pre_decision_used": 0.0,
+      "p4_ddi_window_used": 6.3,
+      "p4_post_birth_used": 1.65,
+      "role_unused_delta": {
+        "TRANSPORT_ESCORT": 0.0,
+        "SURGEON": -0.8,
+        "SCRUB_NURSE": -0.6,
+        "CIRC_NURSE": -1.3,
+        "ANAESTHETIST": 0.0,
+        "ANAES_ASSISTANT": -0.4,
+        "MIDWIFE_COORDINATOR": -0.4,
+        "NEONATAL_TEAM": 0.0,
+        "RADIOLOGY_TECH": 0.35
+      },
+      "matched_reserve_regime": "ZERO_DELAY_RESERVE_LOSS"
+    }
+  },
+  "WC05_STOCKOUT_MISSING_TRAY": {
+    "archetype": "ARCH_P1_MINIMAL_CRASH",
+    "comparability_class": "UNCHANGED_INFEASIBLE",
+    "p1_status": "INFEASIBLE",
+    "p1_t_incision": null,
+    "p1_t_delivery": null,
+    "p1_violations": [],
+    "p1_schedule": [],
+    "p4_status": "INFEASIBLE",
+    "p4_t_incision": null,
+    "p4_t_delivery": null,
+    "p4_delta_ddi": null,
+    "p4_recovered_count": 0,
+    "p4_denominator_count": 0,
+    "p4_recovered_functions": [],
+    "p4_objective_bound": null,
+    "p4_mip_gap": null,
+    "p4_grid_resolution": 0.05,
+    "p4_violations": [],
+    "p4_schedule": [],
+    "attention_vs_p1": null
+  },
+  "WC06_SURGEON_ESCORT_LOCKED": {
+    "archetype": "ARCH_P1_MINIMAL_CRASH",
+    "comparability_class": "COMPARABLE_FEASIBLE",
+    "p1_status": "OPTIMAL",
+    "p1_t_incision": 1.6,
+    "p1_t_delivery": 2.0,
+    "p1_violations": [],
+    "p1_schedule": [
+      {
+        "task_id": "BLOOD_READY",
+        "role": "ANAES_ASSISTANT",
+        "start": 0.0,
+        "end": 0.2
+      },
+      {
+        "task_id": "NEONATAL_READY",
+        "role": "NEONATAL_TEAM",
+        "start": 0.0,
+        "end": 0.4
+      },
+      {
+        "task_id": "TRANSFER",
+        "role": "SURGEON",
+        "start": 0.0,
+        "end": 0.9
+      },
+      {
+        "task_id": "POSITIONING",
+        "role": "SURGEON",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "INDUCTION",
+        "role": "ANAESTHETIST",
+        "start": 1.0,
+        "end": 1.5
+      },
+      {
+        "task_id": "ANAES_CONTINUOUS_CARE",
+        "role": "ANAESTHETIST",
+        "start": 1.5,
+        "end": 2.6
+      },
+      {
+        "task_id": "SKIN_PREP_DRAPE",
+        "role": "SURGEON",
+        "start": 1.5,
+        "end": 1.6
+      },
+      {
+        "task_id": "DELIVERY",
+        "role": "SURGEON",
+        "start": 1.6,
+        "end": 2.0
+      },
+      {
+        "task_id": "FINAL_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 2.0,
+        "end": 2.3
+      },
+      {
+        "task_id": "CLOSURE",
+        "role": "SURGEON",
+        "start": 2.3,
+        "end": 2.6
+      },
+      {
+        "task_id": "DEBRIEF_VTE",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 2.6,
+        "end": 2.75
+      },
+      {
+        "task_id": "RADIOGRAPH_FALLBACK",
+        "role": "RADIOLOGY_TECH",
+        "start": 3.95,
+        "end": 4.3
+      }
+    ],
+    "p4_status": "OPTIMAL",
+    "p4_t_incision": 1.6,
+    "p4_t_delivery": 2.0,
+    "p4_delta_ddi": 0.0,
+    "p4_recovered_count": 5,
+    "p4_denominator_count": 7,
+    "p4_recovered_functions": [
+      "F01",
+      "F04",
+      "F06",
+      "F11",
+      "F14"
+    ],
+    "p4_objective_bound": 5.0,
+    "p4_mip_gap": 0.0,
+    "p4_grid_resolution": 0.05,
+    "p4_violations": [],
+    "p4_schedule": [
+      {
+        "task_id": "INIT_COUNT_CIRC",
+        "role": "CIRC_NURSE",
+        "start": 0.0,
+        "end": 0.6
+      },
+      {
+        "task_id": "INIT_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 0.0,
+        "end": 0.6
+      },
+      {
+        "task_id": "NEONATAL_READY",
+        "role": "NEONATAL_TEAM",
+        "start": 0.0,
+        "end": 0.4
+      },
+      {
+        "task_id": "TRANSFER",
+        "role": "SURGEON",
+        "start": 0.0,
+        "end": 0.9
+      },
+      {
+        "task_id": "BLOOD_READY",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 0.05,
+        "end": 0.25
+      },
+      {
+        "task_id": "ABX_PREP",
+        "role": "ANAES_ASSISTANT",
+        "start": 0.1,
+        "end": 0.15
+      },
+      {
+        "task_id": "PRE_HANDOVER_RECV",
+        "role": "ANAES_ASSISTANT",
+        "start": 0.25,
+        "end": 0.5
+      },
+      {
+        "task_id": "PRE_HANDOVER_SEND",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 0.25,
+        "end": 0.5
+      },
+      {
+        "task_id": "DELTA_RECHECK",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "POSITIONING",
+        "role": "SURGEON",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "SIGNIN_ANAES",
+        "role": "ANAES_ASSISTANT",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "SIGNIN_COORD",
+        "role": "CIRC_NURSE",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "INDUCTION",
+        "role": "ANAESTHETIST",
+        "start": 1.0,
+        "end": 1.5
+      },
+      {
+        "task_id": "ABX_ALLERGY_CHECK",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 1.05,
+        "end": 1.1
+      },
+      {
+        "task_id": "WARMING",
+        "role": "CIRC_NURSE",
+        "start": 1.05,
+        "end": 1.25
+      },
+      {
+        "task_id": "ABX_ADMIN",
+        "role": "ANAES_ASSISTANT",
+        "start": 1.45,
+        "end": 1.55
+      },
+      {
+        "task_id": "ANAES_CONTINUOUS_CARE",
+        "role": "ANAESTHETIST",
+        "start": 1.5,
+        "end": 2.6
+      },
+      {
+        "task_id": "SKIN_PREP_DRAPE",
+        "role": "SURGEON",
+        "start": 1.5,
+        "end": 1.6
+      },
+      {
+        "task_id": "DELIVERY",
+        "role": "SURGEON",
+        "start": 1.6,
+        "end": 2.0
+      },
+      {
+        "task_id": "FINAL_COUNT_CIRC",
+        "role": "CIRC_NURSE",
+        "start": 2.0,
+        "end": 2.3
+      },
+      {
+        "task_id": "FINAL_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 2.0,
+        "end": 2.3
+      },
+      {
+        "task_id": "CLOSURE",
+        "role": "SURGEON",
+        "start": 2.3,
+        "end": 2.6
+      },
+      {
+        "task_id": "DEBRIEF_VTE",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 2.6,
+        "end": 2.75
+      }
+    ],
+    "attention_vs_p1": {
+      "common_horizon_start": 0.0,
+      "common_horizon_end": 4.3,
+      "p1_available_person_time": 34.4,
+      "p1_used_person_time": 4.8,
+      "p1_unused_qualified_capacity": 29.6,
+      "p4_available_person_time": 34.4,
+      "p4_used_person_time": 7.15,
+      "p4_unused_qualified_capacity": 27.25,
+      "delta_used_person_time": 2.35,
+      "delta_unused_qualified_capacity": -2.35,
+      "p1_pre_induction_reserve": 7.0,
+      "p4_pre_induction_reserve": 4.0,
+      "delta_pre_induction_reserve": -3.0,
+      "p1_pre_incision_reserve": 6.0,
+      "p4_pre_incision_reserve": 6.0,
+      "delta_pre_incision_reserve": 0.0,
+      "p4_pre_decision_used": 0.0,
+      "p4_ddi_window_used": 5.5,
+      "p4_post_birth_used": 1.65,
+      "role_unused_delta": {
+        "TRANSPORT_ESCORT": 0.0,
+        "SURGEON": 0.0,
+        "SCRUB_NURSE": -0.6,
+        "CIRC_NURSE": -1.2,
+        "ANAESTHETIST": 0.0,
+        "ANAES_ASSISTANT": -0.3,
+        "MIDWIFE_COORDINATOR": -0.6,
+        "NEONATAL_TEAM": 0.0,
+        "RADIOLOGY_TECH": 0.35
+      },
+      "matched_reserve_regime": "ZERO_DELAY_RESERVE_LOSS"
+    }
+  },
+  "WC07_SIMULTANEOUS_EMERGENCY_COMPETING": {
+    "archetype": "ARCH_P1_MINIMAL_CRASH",
+    "comparability_class": "COMPARABLE_FEASIBLE",
+    "p1_status": "OPTIMAL",
+    "p1_t_incision": 1.6,
+    "p1_t_delivery": 2.0,
+    "p1_violations": [],
+    "p1_schedule": [
+      {
+        "task_id": "BLOOD_READY",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 0.0,
+        "end": 0.2
+      },
+      {
+        "task_id": "NEONATAL_READY",
+        "role": "NEONATAL_TEAM",
+        "start": 0.0,
+        "end": 0.4
+      },
+      {
+        "task_id": "TRANSFER",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.0,
+        "end": 0.9
+      },
+      {
+        "task_id": "POSITIONING",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "INDUCTION",
+        "role": "ANAESTHETIST",
+        "start": 1.0,
+        "end": 1.5
+      },
+      {
+        "task_id": "ANAES_CONTINUOUS_CARE",
+        "role": "ANAESTHETIST",
+        "start": 1.5,
+        "end": 2.6
+      },
+      {
+        "task_id": "SKIN_PREP_DRAPE",
+        "role": "SURGEON",
+        "start": 1.5,
+        "end": 1.6
+      },
+      {
+        "task_id": "DELIVERY",
+        "role": "SURGEON",
+        "start": 1.6,
+        "end": 2.0
+      },
+      {
+        "task_id": "FINAL_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 2.0,
+        "end": 2.3
+      },
+      {
+        "task_id": "CLOSURE",
+        "role": "SURGEON",
+        "start": 2.3,
+        "end": 2.6
+      },
+      {
+        "task_id": "DEBRIEF_VTE",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 2.6,
+        "end": 2.75
+      },
+      {
+        "task_id": "RADIOGRAPH_FALLBACK",
+        "role": "RADIOLOGY_TECH",
+        "start": 4.05,
+        "end": 4.4
+      }
+    ],
+    "p4_status": "OPTIMAL",
+    "p4_t_incision": 1.6,
+    "p4_t_delivery": 2.0,
+    "p4_delta_ddi": 0.0,
+    "p4_recovered_count": 2,
+    "p4_denominator_count": 7,
+    "p4_recovered_functions": [
+      "F03",
+      "F04"
+    ],
+    "p4_objective_bound": 2.0,
+    "p4_mip_gap": 0.0,
+    "p4_grid_resolution": 0.05,
+    "p4_violations": [],
+    "p4_schedule": [
+      {
+        "task_id": "NEONATAL_READY",
+        "role": "NEONATAL_TEAM",
+        "start": 0.0,
+        "end": 0.4
+      },
+      {
+        "task_id": "SCRUB",
+        "role": "SURGEON",
+        "start": 0.0,
+        "end": 0.8
+      },
+      {
+        "task_id": "TRANSFER",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.0,
+        "end": 0.9
+      },
+      {
+        "task_id": "POSITIONING",
+        "role": "TRANSPORT_ESCORT",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "SIGNIN_ANAES",
+        "role": "ANAESTHETIST",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "SIGNIN_COORD",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 0.9,
+        "end": 1.0
+      },
+      {
+        "task_id": "INDUCTION",
+        "role": "ANAESTHETIST",
+        "start": 1.0,
+        "end": 1.5
+      },
+      {
+        "task_id": "BLOOD_READY",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 1.35,
+        "end": 1.55
+      },
+      {
+        "task_id": "ANAES_CONTINUOUS_CARE",
+        "role": "ANAESTHETIST",
+        "start": 1.5,
+        "end": 2.6
+      },
+      {
+        "task_id": "SKIN_PREP_DRAPE",
+        "role": "SURGEON",
+        "start": 1.5,
+        "end": 1.6
+      },
+      {
+        "task_id": "DELIVERY",
+        "role": "SURGEON",
+        "start": 1.6,
+        "end": 2.0
+      },
+      {
+        "task_id": "FINAL_COUNT_SCRUB",
+        "role": "SCRUB_NURSE",
+        "start": 2.0,
+        "end": 2.3
+      },
+      {
+        "task_id": "CLOSURE",
+        "role": "SURGEON",
+        "start": 2.3,
+        "end": 2.6
+      },
+      {
+        "task_id": "DEBRIEF_VTE",
+        "role": "MIDWIFE_COORDINATOR",
+        "start": 2.6,
+        "end": 2.75
+      },
+      {
+        "task_id": "RADIOGRAPH_FALLBACK",
+        "role": "RADIOLOGY_TECH",
+        "start": 2.9,
+        "end": 3.25
+      }
+    ],
+    "attention_vs_p1": {
+      "common_horizon_start": 0.0,
+      "common_horizon_end": 4.4,
+      "p1_available_person_time": 35.6,
+      "p1_used_person_time": 4.8,
+      "p1_unused_qualified_capacity": 30.8,
+      "p4_available_person_time": 35.6,
+      "p4_used_person_time": 5.8,
+      "p4_unused_qualified_capacity": 29.8,
+      "delta_used_person_time": 1.0,
+      "delta_unused_qualified_capacity": -1.0,
+      "p1_pre_induction_reserve": 6.0,
+      "p4_pre_induction_reserve": 4.0,
+      "delta_pre_induction_reserve": -2.0,
+      "p1_pre_incision_reserve": 5.0,
+      "p4_pre_incision_reserve": 5.0,
+      "delta_pre_incision_reserve": 0.0,
+      "p4_pre_decision_used": 0.0,
+      "p4_ddi_window_used": 4.1,
+      "p4_post_birth_used": 1.7,
+      "role_unused_delta": {
+        "TRANSPORT_ESCORT": 0.0,
+        "SURGEON": -0.8,
+        "SCRUB_NURSE": 0.0,
+        "CIRC_NURSE": 0.0,
+        "ANAESTHETIST": -0.1,
+        "ANAES_ASSISTANT": 0.0,
+        "MIDWIFE_COORDINATOR": -0.1,
+        "NEONATAL_TEAM": 0.0,
+        "RADIOLOGY_TECH": 0.0
+      },
+      "matched_reserve_regime": "ZERO_DELAY_RESERVE_LOSS"
+    }
+  },
+  "WC08_HAS_CODE_ROUGE_OFFHOURS_LEAN": {
+    "archetype": "ARCH_P1_HAS_CODE_ROUGE",
+    "comparability_class": "UNCHANGED_INFEASIBLE",
+    "p1_status": "INFEASIBLE",
+    "p1_t_incision": null,
+    "p1_t_delivery": null,
+    "p1_violations": [],
+    "p1_schedule": [],
+    "p4_status": "INFEASIBLE",
+    "p4_t_incision": null,
+    "p4_t_delivery": null,
+    "p4_delta_ddi": null,
+    "p4_recovered_count": 0,
+    "p4_denominator_count": 0,
+    "p4_recovered_functions": [],
+    "p4_objective_bound": null,
+    "p4_mip_gap": null,
+    "p4_grid_resolution": 0.05,
+    "p4_violations": [],
+    "p4_schedule": [],
+    "attention_vs_p1": null
+  }
+}

@@ -1,0 +1,107 @@
+# Preregistered Gate 2A / 2A.1 Parametric Configuration
+# IMPORTANT: All dimensionless ratios are expressed relative to the transfer+positioning interval T_transfer = 1.0.
+# Where illustrative minutes are shown in swim-lane examples, they are explicitly HYPOTHETICAL
+# and NOT empirical clinical measurements.
+
+gate2a:
+  version: "2A.1-1.1.0"
+  preregistered_date: "2026-12-27"
+  authorization_scope: "DOCUMENTARY_AND_PARAMETRIC_FEASIBILITY_ONLY"
+  gate2b_authorized: false
+  deterministic_seed: 20261227
+  time_scale_default: 20          # 1 transfer unit = 20 exact integer ticks (0.05 resolution)
+  time_scale_sensitivity: [10, 20, 40]
+  milp_time_limit_sec: 5.0
+  tolerance: 1.0e-7
+
+# Frozen Gate 1 clinical constraints & hard exclusions
+frozen_constraints:
+  hard_constraints: [C01, C02, C03, C04, C05, C06, C07, C08, C09, C10, C11, C12]
+  hard_excluded_tasks: [T12, T14]
+  pathway_lock_enforced: true
+  manual_count_mandate_primary: true
+  modeled_pathway_scope: "GA_ARCHETYPE_ONLY"
+  unmodeled_functions_excluded_from_ga_denominator: [F08, F09]
+
+# Dimensionless baseline phase parameters (relative to T_transfer_total = 1.0 = 0.90 transit + 0.10 positioning)
+# Notice: T_induction = 0.50, T_skin_prep = 0.10, T_incision_to_birth = 0.40 => T_incision = 1.60, T_delivery = 2.00
+# (Illustrative scale factor 5.0 min / transfer unit maps [1.0, 0.6, 0.4] -> [5.0m, 3.0m, 2.0m], DDI=10.0m)
+dimensionless_baseline:
+  t_transfer_transit: 0.90
+  t_positioning: 0.10
+  t_induction: 0.50
+  t_skin_prep: 0.10
+  t_incision_to_birth: 0.40
+  illustrative_minutes_per_unit: 5.0
+
+# Systematic positive plausible dimensionless parameter grids (zero-duration degeneracies excluded)
+sweeps:
+  tau_scrub_grid: [0.20, 0.40, 0.60, 0.80, 1.00, 1.20, 1.50, 1.80]
+  tau_count_grid: [0.20, 0.40, 0.60, 0.80, 1.00, 1.20, 1.50]
+  tau_signin_grid: [0.05, 0.10, 0.15]
+  tau_timeout_grid: [0.05, 0.10, 0.15]
+  tau_handover_overhead_grid: [0.0, 0.05, 0.10]
+  tau_recheck_grid: [0.05, 0.10]
+  tau_abx_grid: [0.10, 0.20, 0.30]
+  tau_warming_grid: [0.10, 0.20, 0.40]
+  tau_reset_grid: [0.0, 0.20, 0.50, 1.00]
+  lead_time_grid: [0.0, 0.25, 0.50, 1.00]          # 0.0 = sudden unheralded emergency
+  uncertainty_halfwidth_grid: [0.0, 0.10, 0.25, 0.40]
+
+# Explicitly hypothetical staffing capacity patterns (NOT observed institutional headcounts)
+staffing_patterns:
+  FULL_DAY_HYPOTHETICAL:
+    description: "Hypothetical well-staffed daytime obstetric OR team (equal-resource reference)"
+    capacities:
+      TRANSPORT_ESCORT: 1
+      SURGEON: 1
+      SCRUB_NURSE: 1
+      CIRC_NURSE: 1
+      ANAESTHETIST: 1
+      ANAES_ASSISTANT: 1
+      MIDWIFE_COORDINATOR: 1
+      NEONATAL_TEAM: 1
+      RADIOLOGY_TECH: 1
+  LEAN_OFFHOURS_HYPOTHETICAL:
+    description: "Hypothetical lean off-hours team (single OR nurse, no separate anaesthetic assistant)"
+    capacities:
+      TRANSPORT_ESCORT: 1
+      SURGEON: 1
+      SCRUB_NURSE: 1
+      CIRC_NURSE: 0
+      ANAESTHETIST: 1
+      ANAES_ASSISTANT: 0
+      MIDWIFE_COORDINATOR: 1
+      NEONATAL_TEAM: 1
+      RADIOLOGY_TECH: 1
+  SURGEON_ESCORT_LOCKED_HYPOTHETICAL:
+    description: "Hypothetical shared-resource counterexample: surgeon required for clinical rescue during transfer (e.g., cord prolapse)"
+    capacities:
+      TRANSPORT_ESCORT: 0
+      SURGEON: 1
+      SCRUB_NURSE: 1
+      CIRC_NURSE: 1
+      ANAESTHETIST: 1
+      ANAES_ASSISTANT: 1
+      MIDWIFE_COORDINATOR: 1
+      NEONATAL_TEAM: 1
+      RADIOLOGY_TECH: 1
+  ADDITIONAL_RESOURCE_HYPOTHETICAL:
+    description: "Hypothetical additional-staff comparison (+1 circulating nurse & +1 anaesthetic assistant; reported SEPARATELY from equal-resource)"
+    capacities:
+      TRANSPORT_ESCORT: 1
+      SURGEON: 1
+      SCRUB_NURSE: 1
+      CIRC_NURSE: 2
+      ANAESTHETIST: 1
+      ANAES_ASSISTANT: 2
+      MIDWIFE_COORDINATOR: 1
+      NEONATAL_TEAM: 1
+      RADIOLOGY_TECH: 1
+
+# Experimental P5 RFID what-if bounds (STRICTLY SEPARATED from primary P2-P4 results)
+p5_rfid_whatif:
+  read_failure_rate_grid: [0.0, 0.02, 0.05, 0.15, 0.30]
+  exception_resolution_duration_grid: [0.10, 0.30, 0.60, 1.00]
+  common_cause_correlation_grid: [0.0, 0.25, 0.50]
+  manual_count_still_mandatory: true

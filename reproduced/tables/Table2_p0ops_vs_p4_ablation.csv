@@ -1,0 +1,15 @@
+Staffing (Hyp.),Ablation Arm,Completed,Gain vs P0ops,Interaction I,Completed IDs
+Day (9u),No operators (P0ops),2,0,NA,"F01, F06"
+Lean (7u),No operators (P0ops),0,0,NA,—
+Day (9u),Op A: Role separation only,4,2,NA,"F01, F03, F06, F11"
+Lean (7u),Op A: Role separation only,1,1,NA,F03
+Day (9u),Op B: Temporal shift only,2,0,NA,"F01, F06"
+Lean (7u),Op B: Temporal shift only,0,0,NA,—
+Day (9u),Op C: Spatial relocation only,3,1,NA,"F01, F06, F14"
+Lean (7u),Op C: Spatial relocation only,0,0,NA,—
+Day (9u),Op D: Task decomposition only,3,1,NA,"F01, F04, F06"
+Lean (7u),Op D: Task decomposition only,0,0,NA,—
+Day (9u),Op E: Preparatory readiness only,2,0,NA,"F01, F06"
+Lean (7u),Op E: Preparatory readiness only,0,0,NA,—
+Day (9u),Joint P4 (all operators A–E),6,4,0,"F01, F03, F04, F06, F11, F14"
+Lean (7u),Joint P4 (all operators A–E),2,2,1,"F03, F04"

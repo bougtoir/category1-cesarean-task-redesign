@@ -1,0 +1,6 @@
+Model Component,Illustrative Specification (Dimensionless Relative to T_transfer = 1.0)
+Time grid & horizon,"Uniform tick Delta_t = 0.05; corridor transfer 0.90 + in-OR positioning 0.10 = 1.00; nominal Minimal Crash incision = 1.60, delivery = 2.00, closure end = 2.60."
+Mandatory GA chain,"TRANSFER (0.90) -> POSITIONING (0.10) -> INDUCTION (0.50, ANAESTHETIST) -> SKIN_PREP_DRAPE (0.10, SURGEON) -> DELIVERY (0.40, SURGEON) -> CLOSURE (0.30, SURGEON); plus gap-free ANAES_CONTINUOUS_CARE (C13) through CLOSURE end."
+Candidate functions B(s),F01 Handover (send 0.25 + recv 0.25 + delta-recheck 0.10); F03 IFU Scrub (0.80 incl. 0.05 setup); F04 Two-role Sign-In (0.10 pre-induction); F05 Three-role Time-Out (0.05 post-prep); F06 Two-person Counts (init 0.60 + final 0.30; else mandatory radiograph fallback C09); F11 Antibiotics (prep 0.05 + allergy 0.05 + admin 0.10); F14 Warming setup proxy (0.20).
+Hypothetical staffing units,"Full Day (9 units): 1 each of SURGEON, ANAESTHETIST, SCRUB_NURSE, CIRC_NURSE, ANAES_ASSISTANT, MIDWIFE_COORD, TRANSPORT_ESCORT, NEONATAL_TEAM, ASSISTANT_SURGEON. Lean Off-Hours (7 units): CIRC_NURSE = 0, ANAES_ASSISTANT = 0."
+Hard exclusions & scope,GA-only pathway lock; F08 (neuraxial) and F09 (catheterization) unmodeled; T12 and T14 hard-excluded (C10); C14+C13 restricted to single-unit continuous-care roles.

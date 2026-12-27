@@ -1,0 +1,11 @@
+parameter_id,entity,empirical_evidence_status,observed_reference,dimensionless_grid,identifiability_note
+T_transfer_transit,F02 (T03 transit),PHASE_MEDIAN_ONLY,Kuroki 2021 DORI post-protocol median 7.0 min (IQR 5.0-10.3),0.90 (of 1.00 total arrival),Corridor transit separated from in-OR positioning (0.10).
+T_positioning,F02 (in-OR positioning),UNOBSERVED_HYPOTHETICAL,Waitaha GLM0040 concurrent SIGN IN during positioning,"0.10 (arrival window [0.90, 1.00])",Prevents corridor overlap; SIGNIN/DELTA_RECHECK run strictly post-TRANSFER.
+T_induction,F13 (GA RSI induction),PHASE_MEDIAN_ONLY,Kuroki 2021 ORII post-protocol median 6.0 min (IQR 4.8-9.3),0.50 (+ 0.10 SKIN_PREP_DRAPE),Continuous ANAESTHETIST monitoring maintained through DELIVERY.
+T_incision_to_birth,DELIVERY,PHASE_MEDIAN_ONLY,Kuroki 2021 IDI post-protocol median 3.5 min (IQR 2.0-4.0),0.40,Requires READY room + sterile tray stock.
+tau_scrub,F03 (T04 full IFU antisepsis),IFU_RANGE_ONLY_NO_CAT1_OBS,WHO/ABHR 1.5-3.0 min IFU (strictly positive > 0),"[0.20, 0.40, 0.60, 0.80, 1.00, 1.20, 1.50, 1.80]",Zero-duration degeneracy excluded from clinical sweeps.
+tau_count,F06 (T07/T08 two-person count),UNOBSERVED_HYPOTHETICAL,HAS Code rouge mandatory textiles count; no Cat-1 timing obs,"[0.20, 0.40, 0.60, 0.80, 1.00, 1.20, 1.50]",Omission triggers mandatory post-closure RADIOGRAPH_FALLBACK (0.35).
+tau_signin,F04 (T05 pre-induction sign-in),UNOBSERVED_HYPOTHETICAL,Waitaha concurrent positioning SIGN IN,"[0.05, 0.10, 0.15]",Must finish after TRANSFER and before INDUCTION.
+tau_timeout,F05 (T06 3-role team time-out),UNOBSERVED_HYPOTHETICAL,Kuroki p.128 explicit omission; WHO/HAS pre-incision pause,"[0.05, 0.10, 0.15]",Requires simultaneous SURGEON+ANAESTHETIST+COORDINATOR post-SKIN_PREP.
+tau_handover_overhead,F01 (T01/T02 handover overhead),UNOBSERVED_HYPOTHETICAL,No empirical Cat-1 handover overhead timing,"[0.0, 0.05, 0.10]",Consumes actual qualified participant schedule time.
+tau_reset,F07 (T10 OR reset),UNOBSERVED_HYPOTHETICAL,Room readiness state machine READY/RESET/NOT_READY,"[0.0, 0.20, 0.50, 1.00]",Blocks room-dependent tasks until reset completion.

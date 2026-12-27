@@ -1,0 +1,9 @@
+worst_case_id,archetype,comparability_class,p1_status,p1_t_delivery,p4_status,p4_t_delivery,delta_ddi,recovered_count,denominator_count,recovered_functions,boundary_finding
+WC01_SUDDEN_ZERO_LEAD_DAY,ARCH_P1_MINIMAL_CRASH,COMPARABLE_FEASIBLE,OPTIMAL,2.0,OPTIMAL,2.0,0.0,6,7,F01;F03;F04;F06;F11;F14,Comparable zero-delay recovery under resource boundary
+WC02_OFFHOURS_LEAN_STAFF,ARCH_P1_MINIMAL_CRASH,COMPARABLE_FEASIBLE,OPTIMAL,2.0,OPTIMAL,2.0,0.0,2,7,F03;F04,Comparable zero-delay recovery under resource boundary
+WC03_ROOM_NOT_READY_NO_BACKUP,ARCH_P1_MINIMAL_CRASH,UNCHANGED_INFEASIBLE,INFEASIBLE,NA,INFEASIBLE,NA,NA,0,7,,Both arms infeasible without backup OR/stock/staff
+WC04_ROOM_IN_RESET_050,ARCH_P1_MINIMAL_CRASH,COMPARABLE_FEASIBLE,OPTIMAL,2.0,OPTIMAL,2.0,0.0,6,7,F01;F03;F04;F06;F11;F14,Comparable zero-delay recovery under resource boundary
+WC05_STOCKOUT_MISSING_TRAY,ARCH_P1_MINIMAL_CRASH,UNCHANGED_INFEASIBLE,INFEASIBLE,NA,INFEASIBLE,NA,NA,0,7,,Both arms infeasible without backup OR/stock/staff
+WC06_SURGEON_ESCORT_LOCKED,ARCH_P1_MINIMAL_CRASH,COMPARABLE_FEASIBLE,OPTIMAL,2.0,OPTIMAL,2.0,0.0,5,7,F01;F04;F06;F11;F14,Comparable zero-delay recovery under resource boundary
+WC07_SIMULTANEOUS_EMERGENCY_COMPETING,ARCH_P1_MINIMAL_CRASH,COMPARABLE_FEASIBLE,OPTIMAL,2.0,OPTIMAL,2.0,0.0,2,7,F03;F04,Comparable zero-delay recovery under resource boundary
+WC08_HAS_CODE_ROUGE_OFFHOURS_LEAN,ARCH_P1_HAS_CODE_ROUGE,UNCHANGED_INFEASIBLE,INFEASIBLE,NA,INFEASIBLE,NA,NA,0,5,,Both arms infeasible without backup OR/stock/staff

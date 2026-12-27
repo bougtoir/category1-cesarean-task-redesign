@@ -1,0 +1,77 @@
+schema_version: "1.0.0"
+table: "gate1/task_atlas.csv"
+description: "Atomic clinical function and task-variant atlas for Category-1 vs routine caesarean delivery. Undocumented factual fields MUST be coded as UNKNOWN rather than invented."
+primary_key: "task_id"
+foreign_keys:
+  - field: "baseline_function_id"
+    references: "gate1/omission_recovery_matrix.csv#baseline_function_id"
+  - field: "document_id"
+    references: "gate0/source_registry.csv#source_id"
+enumerations:
+  evidence_type:
+    - guideline_protocol
+    - observational_clinical
+    - rct
+    - systematic_review
+    - simulation
+    - engineering_validation
+    - expert_opinion
+    - author_hypothesis
+  patient_dependence:
+    - patient_dependent
+    - patient_independent
+    - hybrid
+  action_modality:
+    - information_dependent
+    - physical_action
+    - hybrid
+  evidence_grade_status:
+    - established_standard
+    - protocol_supported
+    - preliminary_empirical
+    - engineering_prototype
+    - candidate_hypothesis
+    - EXCLUDED_UNVALIDATED_HYPOTHESIS
+  redesign_operations: [A, B, C, D, E, F, G, H]
+fields:
+  - {name: task_id, type: string, required: true, desc: "Unique atomic task variant identifier (T01..T28)"}
+  - {name: baseline_function_id, type: string, required: true, desc: "Normalized clinical function ID (F01..F16) to prevent subtask count inflation"}
+  - {name: task_label, type: string, required: true, desc: "Concise atomic task name"}
+  - {name: subtask_or_dependency_ids, type: string, required: true, desc: "Upstream task_id prerequisites or NONE"}
+  - {name: clinical_purpose, type: string, required: true, desc: "Clinical safety or care objective"}
+  - {name: target_patient_pathway, type: string, required: true, desc: "Maternal, fetal/neonatal, or dual; GA, neuraxial, or all"}
+  - {name: triggering_condition, type: string, required: true, desc: "Event or clinical state initiating task"}
+  - {name: urgency_definition, type: string, required: true, desc: "Category-1 / Grade-A / Code rouge / Routine scope"}
+  - {name: usual_care_status, type: string, required: true, desc: "Execution under P0 routine CS"}
+  - {name: time_critical_status, type: string, required: true, desc: "Observed/documented execution under P1 Cat-1 CS"}
+  - {name: explicit_difference, type: string, required: true, desc: "Verified contrast (omission, abbreviation, relocation, deferral, retention)"}
+  - {name: document_id, type: string, required: true, desc: "Source ID(s) from gate0/source_registry.csv"}
+  - {name: page_section_locator, type: string, required: true, desc: "Exact page, section, or PMID locator"}
+  - {name: evidence_type, type: enum, required: true, desc: "Evidence taxonomy code"}
+  - {name: exact_source_scope, type: string, required: true, desc: "Jurisdiction, institution, and clinical scope"}
+  - {name: earliest_feasible_start, type: string, required: true, desc: "Earliest time phase (PH01..PH13)"}
+  - {name: latest_clinically_acceptable_completion, type: string, required: true, desc: "Latest clinically safe deadline phase"}
+  - {name: location_constraints, type: string, required: true, desc: "Ward/LDR, transfer corridor, anaesthetic bay, OR, sterile processing"}
+  - {name: task_specific_prerequisites, type: string, required: true, desc: "Clinical/information/physical prerequisites"}
+  - {name: effect_duration_expiry, type: string, required: true, desc: "How long task result/state remains valid before expiry"}
+  - {name: need_for_recheck, type: string, required: true, desc: "Mandatory final recheck condition if performed early"}
+  - {name: required_qualified_roles, type: string, required: true, desc: "Qualified clinician roles allowed to perform task"}
+  - {name: qualification_supervision_restrictions, type: string, required: true, desc: "Licensing/supervision hard constraints"}
+  - {name: staff_capacity, type: string, required: true, desc: "Staff count needed (or UNKNOWN if site-dependent)"}
+  - {name: equipment_and_space, type: string, required: true, desc: "Required equipment, kits, or room footprint"}
+  - {name: simultaneous_resource_requirements, type: string, required: true, desc: "Co-execution or exclusive-resource constraints"}
+  - {name: patient_dependence, type: enum, required: true, desc: "patient_dependent, patient_independent, or hybrid"}
+  - {name: action_modality, type: enum, required: true, desc: "information_dependent, physical_action, or hybrid"}
+  - {name: reversibility, type: string, required: true, desc: "Whether early action can be undone safely if CS is cancelled"}
+  - {name: additional_burden, type: string, required: true, desc: "Workload or resource cost added"}
+  - {name: false_activation_cost, type: string, required: true, desc: "Cost if pre-alerted/prepared patient delivers vaginally"}
+  - {name: applicability_non_cs, type: string, required: true, desc: "Value or harm for patients not ultimately delivered by CS"}
+  - {name: candidate_redesign_operations, type: string, required: true, desc: "Applicable A..H redesign operation codes"}
+  - {name: evidence_grade_status, type: enum, required: true, desc: "Current clinical/engineering validation status"}
+  - {name: residual_hazards, type: string, required: true, desc: "Failure modes, error risks, or clinical hazards"}
+  - {name: validation_requirement, type: string, required: true, desc: "What evidence/governance is required before clinical adoption"}
+  - {name: potentially_on_critical_path, type: string, required: true, desc: "YES, NO, or CONDITIONAL"}
+  - {name: duration_vs_marginal_delay_note, type: string, required: true, desc: "Explicit distinction between execution duration and marginal DDI delay"}
+  - {name: routine_care_transfer_potential, type: string, required: true, desc: "HIGH, MODERATE, LOW, or NONE_DO_NOT_EXPORT"}
+  - {name: routine_transfer_requirements, type: string, required: true, desc: "Prerequisites for safe adoption in routine care"}
+  - {name: expected_benefit_type, type: string, required: true, desc: "Safety, attention reserve, reduced interruption, readiness, or NONE"}

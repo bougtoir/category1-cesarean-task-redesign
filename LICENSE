@@ -1,0 +1,35 @@
+# Licensing
+
+This repository contains two classes of author-owned materials, licensed separately as below:
+
+## 1. Software and Analysis Code — MIT License
+
+Applies to all author-written source code and scripts (`src/`, `scripts/`, `tests/`, `Makefile.reproduce`, `requirements.txt`).
+
+Copyright (c) 2026 Onishi Tatsuki
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+## 2. Synthetic Configuration, Structured Tables, and Reproducibility Documentation — CC-BY-4.0
+
+Applies to author-created synthetic configurations (`config/`), task-network specifications (`gate1/`), structured documentary provenance metadata (`gate0/`, `gate2a/`, `gate2c/`), generated figures/tables (`figures/`, `reproduced/`), and `README.md`, licensed under the Creative Commons Attribution 4.0 International License (CC-BY-4.0; https://creativecommons.org/licenses/by/4.0/).
+
+## 3. Third-Party Materials Excluded
+
+Third-party institutional guidelines and copyrighted publications referenced in `gate0/source_registry.csv` remain the property of their respective copyright holders, are NOT relicensed under this repository, and are NOT redistributed here. Only bibliographic metadata, public URLs, version/access dates, and structured provenance classifications are provided.
